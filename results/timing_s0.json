@@ -1,0 +1,152 @@
+[
+ {
+  "job": "blended_p10_s0",
+  "gpu": 1,
+  "seconds": 3464,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0",
+  "gpu": 0,
+  "seconds": 3482,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s0",
+  "gpu": 1,
+  "seconds": 3366,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s0",
+  "gpu": 0,
+  "seconds": 3364,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__ft",
+  "gpu": 0,
+  "seconds": 1130,
+  "status": "ok"
+ },
+ {
+  "job": "clean_s0",
+  "gpu": 1,
+  "seconds": 2454,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__clp",
+  "gpu": 1,
+  "seconds": 220,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__anp",
+  "gpu": 0,
+  "seconds": 2098,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__ft_r01",
+  "gpu": 0,
+  "seconds": 1016,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__fp",
+  "gpu": 1,
+  "seconds": 1905,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__ft_r10",
+  "gpu": 0,
+  "seconds": 1196,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__ft",
+  "gpu": 1,
+  "seconds": 1101,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s0__ft_lr05",
+  "gpu": 0,
+  "seconds": 995,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__clp",
+  "gpu": 0,
+  "seconds": 221,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__anp",
+  "gpu": 1,
+  "seconds": 2099,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__fp",
+  "gpu": 0,
+  "seconds": 2107,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__ft_r01",
+  "gpu": 1,
+  "seconds": 1009,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s0__ft",
+  "gpu": 0,
+  "seconds": 1108,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__ft_r10",
+  "gpu": 1,
+  "seconds": 1183,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s0__ft_lr05",
+  "gpu": 1,
+  "seconds": 958,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s0__clp",
+  "gpu": 1,
+  "seconds": 218,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s0__anp",
+  "gpu": 0,
+  "seconds": 2103,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s0__ft",
+  "gpu": 1,
+  "seconds": 987,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s0__clp",
+  "gpu": 1,
+  "seconds": 221,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s0__anp",
+  "gpu": 0,
+  "seconds": 2070,
+  "status": "ok"
+ }
+]

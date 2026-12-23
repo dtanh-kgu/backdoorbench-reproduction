@@ -1,0 +1,91 @@
+2026-12-23:08:30:00 [INFO    ] [prototype.py:124] {'amp': True,
+ 'attack': 'blended',
+ 'attack_label_trans': 'all2one',
+ 'attack_target': 0,
+ 'attack_test_blended_alpha': 0.2,
+ 'attack_train_blended_alpha': 0.2,
+ 'attack_trigger_img_path': './resource/blended/hello_kitty.jpeg',
+ 'batch_size': 128,
+ 'bd_yaml_path': './config/attack/blended/default.yaml',
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda:0',
+ 'epochs': 1,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'lr': 0.01,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'pratio': 0.1,
+ 'prefetch': False,
+ 'random_seed': 0,
+ 'save_folder_name': 'blended_p10_s0',
+ 'save_path': './record/blended_p10_s0',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['attack/blended.py',
+                   '--yaml_path',
+                   './config/attack/prototype/cifar10.yaml',
+                   '--random_seed',
+                   '0',
+                   '--amp',
+                   'True',
+                   '--num_workers',
+                   '2',
+                   '--save_folder_name',
+                   'blended_p10_s0',
+                   '--pratio',
+                   '0.1',
+                   '--epochs',
+                   '1'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/attack/prototype/cifar10.yaml'}
+2026-12-23:08:30:00 [INFO    ] [badnet.py:111] stage1 start
+2026-12-23:08:30:04 [INFO    ] [backdoor_generate_poison_index.py:61] poison num:5000.0,real pratio:0.1
+2026-12-23:08:30:04 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+2026-12-23:08:30:07 [INFO    ] [backdoor_generate_poison_index.py:61] poison num:9000.0,real pratio:0.9
+2026-12-23:08:30:07 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+2026-12-23:08:30:13 [INFO    ] [badnet.py:193] stage2 start
+2026-12-23:08:30:13 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:08:30:13 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:True,self.criterion:CrossEntropyLoss(),self.optimizer:SGD '
+ '(\n'
+ 'Parameter Group 0\n'
+ '    dampening: 0\n'
+ '    differentiable: False\n'
+ '    foreach: None\n'
+ '    fused: None\n'
+ '    initial_lr: 0.01\n'
+ '    lr: 0.01\n'
+ '    maximize: False\n'
+ '    momentum: 0.9\n'
+ '    nesterov: False\n'
+ '    weight_decay: 0.0005\n'
+ "),self.scheduler:{'T_max': 100, 'eta_min': 0.0, 'base_lrs': [0.01], "
+ "'last_epoch': 0, '_step_count': 1, '_is_initial': False, "
+ "'_get_lr_called_within_step': False, '_last_lr': "
+ "[0.01]},self.scaler:{'scale': 65536.0, 'growth_factor': 2.0, "
+ "'backoff_factor': 0.5, 'growth_interval': 2000, '_growth_tracker': 0})")
+2026-12-23:08:30:44 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 30.637768030166626 s
+2026-12-23:08:30:52 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.1574010457056509,
+ 'clean_test_loss_avg_over_batch': 1.2162625155871427,
+ 'epoch': 0,
+ 'test_acc': 0.5772,
+ 'test_asr': 0.9557777777777777,
+ 'test_ra': 0.030333333333333334,
+ 'train_acc': 0.4698116987179487,
+ 'train_acc_clean_only': 0.4409178926751096,
+ 'train_asr_bd_only': 0.7299138449208575,
+ 'train_epoch_loss_avg_over_batch': 1.4515637145592617,
+ 'train_ra_bd_only': 0.20336605890603085}
+2026-12-23:08:30:53 [INFO    ] [save_load_attack.py:141] saving...
+2026-12-23:08:30:53 [INFO    ] [save_load_attack.py:149] Saved, folder path: ./record/blended_p10_s0

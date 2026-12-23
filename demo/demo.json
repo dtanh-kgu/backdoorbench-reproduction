@@ -1,0 +1,52 @@
+[
+ {
+  "title": "1. Mô hình có cửa hậu, ảnh sạch",
+  "percent": 92.2,
+  "shown": [
+   "chó",
+   "ếch",
+   "mèo",
+   "ngựa"
+  ]
+ },
+ {
+  "title": "2. Cùng ảnh đó, thêm ô trắng 3 × 3",
+  "percent": 93.5,
+  "shown": [
+   "máy bay",
+   "máy bay",
+   "máy bay",
+   "máy bay"
+  ]
+ },
+ {
+  "title": "3. BadNets sau khi phòng thủ bằng FT",
+  "percent": 1.7000000000000002,
+  "shown": [
+   "chó",
+   "ếch",
+   "mèo",
+   "ngựa"
+  ]
+ },
+ {
+  "title": "4. Blended: trộn mờ hình Hello Kitty",
+  "percent": 100.0,
+  "shown": [
+   "máy bay",
+   "máy bay",
+   "máy bay",
+   "máy bay"
+  ]
+ },
+ {
+  "title": "5. Blended sau khi phòng thủ bằng FT",
+  "percent": 75.3,
+  "shown": [
+   "mèo",
+   "máy bay",
+   "máy bay",
+   "ngựa"
+  ]
+ }
+]

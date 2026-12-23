@@ -1,0 +1,331 @@
+2026-12-23:13:26:13 [INFO    ] [anp.py:453] {'acc_ratio': 0.1,
+ 'amp': False,
+ 'anp_alpha': 0.2,
+ 'anp_eps': 0.4,
+ 'anp_steps': 1,
+ 'batch_size': 256,
+ 'checkpoint_load': None,
+ 'checkpoint_save': 'record/blended_p1_s2/defense/anp/checkpoint/',
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda',
+ 'epochs': 100,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'index': None,
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'log': 'record/blended_p1_s2/defense/anp/log/',
+ 'lr': 0.01,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'nb_iter': 2000,
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'prefetch': False,
+ 'print_every': 500,
+ 'pruning_by': 'threshold',
+ 'pruning_max': 0.9,
+ 'pruning_step': 0.05,
+ 'random_seed': 2,
+ 'ratio': 0.05,
+ 'result_file': 'blended_p1_s2',
+ 'save_path': 'record/blended_p1_s2/defense/anp/',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['defense/anp.py',
+                   '--result_file',
+                   'blended_p1_s2',
+                   '--dataset',
+                   'cifar10',
+                   '--yaml_path',
+                   './config/defense/anp/cifar10.yaml',
+                   '--random_seed',
+                   '2',
+                   '--num_workers',
+                   '2'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/defense/anp/cifar10.yaml'}
+2026-12-23:13:26:13 [INFO    ] [anp.py:456] {'git hash': None,
+ 'last 3 log': 'commit f02e3534645f0ee63d6848653062cd6c0d6c400d\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Fri Jul 4 16:28:38 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '\n'
+               'commit b54631eb8884abc4e6c4653a579eddd6161c7ab5\n'
+               'Author: Hongrui CHEN '
+               '<75762846+CHR-ray@users.noreply.github.com>\n'
+               'Date:   Thu Mar 27 15:35:44 2025 +0800\n'
+               '\n'
+               '    Update install.sh\n'
+               '\n'
+               'commit 990c17304ef40b33e5193dd0c6adc964d6f8b077\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Thu Mar 20 10:36:56 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '    \n'
+               '    update web link',
+ 'status': 'HEAD detached at f02e353\n'
+           'Changes not staged for commit:\n'
+           '  (use "git add <file>..." to update what will be committed)\n'
+           '  (use "git restore <file>..." to discard changes in working '
+           'directory)\n'
+           '\tmodified:   defense/anp.py\n'
+           '\tmodified:   defense/clp.py\n'
+           '\tmodified:   defense/fp.py\n'
+           '\tmodified:   defense/ft-sam.py\n'
+           '\tmodified:   defense/ft.py\n'
+           '\tmodified:   utils/save_load_attack.py\n'
+           '\tmodified:   utils/trainer_cls.py\n'
+           '\n'
+           'Untracked files:\n'
+           '  (use "git add <file>..." to include in what will be committed)\n'
+           '\tattack/__pycache__/\n'
+           '\tdata/\n'
+           '\tdefense/__pycache__/\n'
+           '\tmodels/__pycache__/\n'
+           '\trecord/badnet_p10_s2/\n'
+           '\trecord/badnet_p1_s2/\n'
+           '\trecord/blended_p10_s2/\n'
+           '\trecord/blended_p1_s2/\n'
+           '\trecord/clean_s2/\n'
+           '\tutils/__pycache__/\n'
+           '\tutils/aggregate_block/__pycache__/\n'
+           '\tutils/bd_img_transform/__pycache__/\n'
+           '\tutils/bd_label_transform/__pycache__/\n'
+           '\tutils/defense_utils/anp/__pycache__/\n'
+           '\tutils/defense_utils/anp/anp_model/__pycache__/\n'
+           '\n'
+           'no changes added to commit (use "git add" and/or "git commit -a")'}
+2026-12-23:13:26:14 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+2026-12-23:13:26:14 [INFO    ] [anp.py:740] Iter 	 lr 	 Time 	 TrainLoss 	 TrainACC 	 PoisonLoss 	 PoisonACC 	 CleanLoss 	 CleanACC
+2026-12-23:13:33:59 [INFO    ] [anp.py:750] 500 	 0.010 	 464.8 	 2.3488 	 0.9998 	 0.6733 	 0.8656 	 0.2893 	 0.9319
+2026-12-23:13:41:48 [INFO    ] [anp.py:750] 1000 	 0.010 	 469.0 	 2.1543 	 0.9997 	 1.1849 	 0.7646 	 0.2566 	 0.9281
+2026-12-23:13:49:37 [INFO    ] [anp.py:750] 1500 	 0.010 	 469.5 	 1.9957 	 0.9996 	 0.3897 	 0.8989 	 0.2497 	 0.9243
+2026-12-23:13:57:26 [INFO    ] [anp.py:750] 2000 	 0.010 	 469.0 	 1.7856 	 0.9997 	 0.7455 	 0.8086 	 0.2119 	 0.9296
+2026-12-23:13:57:26 [INFO    ] [anp.py:762] No. 	 Layer Name 	 Neuron Idx 	 Mask 	 PoisonLoss 	 PoisonACC 	 CleanLoss 	 CleanACC
+2026-12-23:13:57:34 [INFO    ] [anp.py:765] 0 	 None     	 None     	 0.2027 	 0.9540 	 0.2589 	 0.9405
+2026-12-23:13:57:34 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:57:34 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:57:42 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.1955462336126301,
+ 'clean_test_loss_avg_over_batch': 0.2522548185661435,
+ 'test_acc': 0.9393,
+ 'test_asr': 0.9546666666666667,
+ 'test_ra': 0.042888888888888886,
+ 'threshold': np.float64(0.0),
+ 'value': 0.0063}
+2026-12-23:13:57:43 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:57:43 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:57:51 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.19467313753234017,
+ 'clean_test_loss_avg_over_batch': 0.24829025252256542,
+ 'test_acc': 0.9391,
+ 'test_asr': 0.9545555555555556,
+ 'test_ra': 0.042888888888888886,
+ 'threshold': np.float64(0.05),
+ 'value': 0.063}
+2026-12-23:13:57:51 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:57:51 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:57:59 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.19074555445048544,
+ 'clean_test_loss_avg_over_batch': 0.2524882769212127,
+ 'test_acc': 0.9391,
+ 'test_asr': 0.9546666666666667,
+ 'test_ra': 0.042666666666666665,
+ 'threshold': np.float64(0.1),
+ 'value': 0.1016}
+2026-12-23:13:58:00 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:00 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:08 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.18579831367565525,
+ 'clean_test_loss_avg_over_batch': 0.2500997057184577,
+ 'test_acc': 0.9391,
+ 'test_asr': 0.956,
+ 'test_ra': 0.041777777777777775,
+ 'threshold': np.float64(0.15000000000000002),
+ 'value': 0.1618}
+2026-12-23:13:58:08 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:08 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:16 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.1876171129859156,
+ 'clean_test_loss_avg_over_batch': 0.2695214249193668,
+ 'test_acc': 0.9383,
+ 'test_asr': 0.9558888888888889,
+ 'test_ra': 0.041777777777777775,
+ 'threshold': np.float64(0.2),
+ 'value': 0.2036}
+2026-12-23:13:58:17 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:17 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:25 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.19873204889396826,
+ 'clean_test_loss_avg_over_batch': 0.24310973454266788,
+ 'test_acc': 0.9374,
+ 'test_asr': 0.953,
+ 'test_ra': 0.044444444444444446,
+ 'threshold': np.float64(0.25),
+ 'value': 0.2529}
+2026-12-23:13:58:26 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:26 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:34 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.21955971502595478,
+ 'clean_test_loss_avg_over_batch': 0.25122135169804094,
+ 'test_acc': 0.9377,
+ 'test_asr': 0.9476666666666667,
+ 'test_ra': 0.04922222222222222,
+ 'threshold': np.float64(0.30000000000000004),
+ 'value': 0.3055}
+2026-12-23:13:58:34 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:34 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:42 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.23681695386767387,
+ 'clean_test_loss_avg_over_batch': 0.2536333305761218,
+ 'test_acc': 0.9378,
+ 'test_asr': 0.942,
+ 'test_ra': 0.05411111111111111,
+ 'threshold': np.float64(0.35000000000000003),
+ 'value': 0.3507}
+2026-12-23:13:58:43 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:43 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:58:51 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.26593561263548005,
+ 'clean_test_loss_avg_over_batch': 0.21958758917753585,
+ 'test_acc': 0.9357,
+ 'test_asr': 0.9363333333333334,
+ 'test_ra': 0.059333333333333335,
+ 'threshold': np.float64(0.4),
+ 'value': 0.4001}
+2026-12-23:13:58:52 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:58:52 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:00 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.28626032711731064,
+ 'clean_test_loss_avg_over_batch': 0.21124659590423106,
+ 'test_acc': 0.9359,
+ 'test_asr': 0.9268888888888889,
+ 'test_ra': 0.06844444444444445,
+ 'threshold': np.float64(0.45),
+ 'value': 0.4503}
+2026-12-23:13:59:00 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:00 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:08 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 0.24767364064852396,
+ 'clean_test_loss_avg_over_batch': 0.2051159877330065,
+ 'test_acc': 0.9325,
+ 'test_asr': 0.9304444444444444,
+ 'test_ra': 0.06444444444444444,
+ 'threshold': np.float64(0.5),
+ 'value': 0.5003}
+2026-12-23:13:59:09 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:09 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:17 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 1.1648466686407726,
+ 'clean_test_loss_avg_over_batch': 0.21251557692885398,
+ 'test_acc': 0.9294,
+ 'test_asr': 0.7232222222222222,
+ 'test_ra': 0.2408888888888889,
+ 'threshold': np.float64(0.55),
+ 'value': 0.5506}
+2026-12-23:13:59:18 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:18 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:26 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 1.2120692862404718,
+ 'clean_test_loss_avg_over_batch': 0.21910492768511175,
+ 'test_acc': 0.9287,
+ 'test_asr': 0.6826666666666666,
+ 'test_ra': 0.27311111111111114,
+ 'threshold': np.float64(0.6000000000000001),
+ 'value': 0.6001}
+2026-12-23:13:59:27 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:27 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:35 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 1.109620572792159,
+ 'clean_test_loss_avg_over_batch': 0.2880164574831724,
+ 'test_acc': 0.9117,
+ 'test_asr': 0.6821111111111111,
+ 'test_ra': 0.2544444444444444,
+ 'threshold': np.float64(0.65),
+ 'value': 0.6511}
+2026-12-23:13:59:35 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:35 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:43 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 1.5594979491498735,
+ 'clean_test_loss_avg_over_batch': 0.37131608873605726,
+ 'test_acc': 0.889,
+ 'test_asr': 0.5034444444444445,
+ 'test_ra': 0.3318888888888889,
+ 'threshold': np.float64(0.7000000000000001),
+ 'value': 0.7001}
+2026-12-23:13:59:44 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:44 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:13:59:52 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 2.435842454433441,
+ 'clean_test_loss_avg_over_batch': 0.6519220568239689,
+ 'test_acc': 0.7844,
+ 'test_asr': 0.11088888888888888,
+ 'test_ra': 0.3701111111111111,
+ 'threshold': np.float64(0.75),
+ 'value': 0.7504}
+2026-12-23:13:59:53 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:13:59:53 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:14:00:01 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 3.087751865386963,
+ 'clean_test_loss_avg_over_batch': 1.0141539067029952,
+ 'test_acc': 0.5932,
+ 'test_asr': 0.012444444444444444,
+ 'test_ra': 0.3283333333333333,
+ 'threshold': np.float64(0.8),
+ 'value': 0.8001}
+2026-12-23:14:00:02 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:14:00:02 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:14:00:10 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 3.0878743330637612,
+ 'clean_test_loss_avg_over_batch': 1.4007440984249115,
+ 'test_acc': 0.3563,
+ 'test_asr': 0.007,
+ 'test_ra': 0.26311111111111113,
+ 'threshold': np.float64(0.8500000000000001),
+ 'value': 0.8511}
+2026-12-23:14:00:10 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:14:00:10 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:14:00:18 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 3.5193216602007547,
+ 'clean_test_loss_avg_over_batch': 1.6326462984085084,
+ 'test_acc': 0.2423,
+ 'test_asr': 0.00011111111111111112,
+ 'test_ra': 0.20044444444444445,
+ 'threshold': np.float64(0.9),
+ 'value': 0.9002}
+2026-12-23:14:00:19 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:14:00:19 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:False,self.criterion:CrossEntropyLoss(),self.optimizer:None,self.scheduler:None,self.scaler:{})')
+2026-12-23:14:00:27 [INFO    ] [trainer_cls.py:65] {'bd_test_loss_avg_over_batch': 1.5567473901642694,
+ 'clean_test_loss_avg_over_batch': 0.3766843698918819,
+ 'test_acc': 0.889,
+ 'test_asr': 0.5034444444444445,
+ 'test_ra': 0.3318888888888889}
+2026-12-23:14:00:27 [INFO    ] [save_load_attack.py:176] saving...

@@ -1,0 +1,1 @@
+python defense/ft.py --result_file blended_p10_s0 --dataset cifar10 --yaml_path ./config/defense/ft/cifar10.yaml --random_seed 0 --num_workers 2 --ratio 0.1

@@ -1,0 +1,1642 @@
+2026-12-23:02:45:04 [INFO    ] [prototype.py:124] {'amp': True,
+ 'attack': 'blended',
+ 'attack_label_trans': 'all2one',
+ 'attack_target': 0,
+ 'attack_test_blended_alpha': 0.2,
+ 'attack_train_blended_alpha': 0.2,
+ 'attack_trigger_img_path': './resource/blended/hello_kitty.jpeg',
+ 'batch_size': 128,
+ 'bd_yaml_path': './config/attack/blended/default.yaml',
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda:0',
+ 'epochs': 100,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'lr': 0.01,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'pratio': 0.01,
+ 'prefetch': False,
+ 'random_seed': 0,
+ 'save_folder_name': 'blended_p1_s0',
+ 'save_path': './record/blended_p1_s0',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['attack/blended.py',
+                   '--yaml_path',
+                   './config/attack/prototype/cifar10.yaml',
+                   '--random_seed',
+                   '0',
+                   '--amp',
+                   'True',
+                   '--num_workers',
+                   '2',
+                   '--save_folder_name',
+                   'blended_p1_s0',
+                   '--pratio',
+                   '0.01'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/attack/prototype/cifar10.yaml'}
+2026-12-23:02:45:04 [DEBUG   ] [prototype.py:126] Only INFO or above level log will show in cmd. DEBUG level log only will show in log file.
+2026-12-23:02:45:04 [DEBUG   ] [prototype.py:130] {'git hash': None,
+ 'last 3 log': 'commit f02e3534645f0ee63d6848653062cd6c0d6c400d\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Fri Jul 4 16:28:38 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '\n'
+               'commit b54631eb8884abc4e6c4653a579eddd6161c7ab5\n'
+               'Author: Hongrui CHEN '
+               '<75762846+CHR-ray@users.noreply.github.com>\n'
+               'Date:   Thu Mar 27 15:35:44 2025 +0800\n'
+               '\n'
+               '    Update install.sh\n'
+               '\n'
+               'commit 990c17304ef40b33e5193dd0c6adc964d6f8b077\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Thu Mar 20 10:36:56 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '    \n'
+               '    update web link',
+ 'status': 'HEAD detached at f02e353\n'
+           'Changes not staged for commit:\n'
+           '  (use "git add <file>..." to update what will be committed)\n'
+           '  (use "git restore <file>..." to discard changes in working '
+           'directory)\n'
+           '\tmodified:   defense/anp.py\n'
+           '\tmodified:   defense/clp.py\n'
+           '\tmodified:   defense/fp.py\n'
+           '\tmodified:   defense/ft-sam.py\n'
+           '\tmodified:   defense/ft.py\n'
+           '\tmodified:   utils/save_load_attack.py\n'
+           '\tmodified:   utils/trainer_cls.py\n'
+           '\n'
+           'Untracked files:\n'
+           '  (use "git add <file>..." to include in what will be committed)\n'
+           '\tattack/__pycache__/\n'
+           '\tdata/\n'
+           '\tmodels/__pycache__/\n'
+           '\trecord/badnet_p10_s0/\n'
+           '\trecord/badnet_p1_s0/\n'
+           '\trecord/blended_p10_s0/\n'
+           '\trecord/blended_p1_s0/\n'
+           '\tutils/__pycache__/\n'
+           '\tutils/aggregate_block/__pycache__/\n'
+           '\tutils/bd_img_transform/__pycache__/\n'
+           '\tutils/bd_label_transform/__pycache__/\n'
+           '\n'
+           'no changes added to commit (use "git add" and/or "git commit -a")'}
+2026-12-23:02:45:04 [INFO    ] [badnet.py:111] stage1 start
+2026-12-23:02:45:06 [DEBUG   ] [prototype.py:152] dataset_and_transform_generate done
+2026-12-23:02:45:06 [DEBUG   ] [bd_dataset_v2.py:68] Not DatasetFolder or ImageFolder, so iter through
+2026-12-23:02:45:08 [DEBUG   ] [bd_dataset_v2.py:68] Not DatasetFolder or ImageFolder, so iter through
+2026-12-23:02:45:09 [DEBUG   ] [backdoor_generate_poison_index.py:35] Reminder: plz note that if p_num or pratio exceed the number of possible candidate samples
+ then only maximum number of samples will be applied
+2026-12-23:02:45:09 [DEBUG   ] [backdoor_generate_poison_index.py:36] Reminder: priority p_num > pratio, and choosing fix number of sample is prefered if possible 
+2026-12-23:02:45:09 [INFO    ] [backdoor_generate_poison_index.py:61] poison num:500.0,real pratio:0.01
+2026-12-23:02:45:09 [DEBUG   ] [badnet.py:141] poison train idx is saved
+2026-12-23:02:45:09 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+2026-12-23:02:45:10 [DEBUG   ] [backdoor_generate_poison_index.py:35] Reminder: plz note that if p_num or pratio exceed the number of possible candidate samples
+ then only maximum number of samples will be applied
+2026-12-23:02:45:10 [DEBUG   ] [backdoor_generate_poison_index.py:36] Reminder: priority p_num > pratio, and choosing fix number of sample is prefered if possible 
+2026-12-23:02:45:10 [INFO    ] [backdoor_generate_poison_index.py:61] poison num:9000.0,real pratio:0.9
+2026-12-23:02:45:10 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+2026-12-23:02:45:17 [INFO    ] [badnet.py:193] stage2 start
+2026-12-23:02:45:17 [DEBUG   ] [model_trainer_generate.py:59] image_size ONLY apply for vit!!!
+If you use vit make sure you set the image size!
+2026-12-23:02:45:17 [DEBUG   ] [model_trainer_generate.py:65] Make sure you want PreActResNet18, which is NOT resnet18.
+2026-12-23:02:45:17 [DEBUG   ] [trainer_cls.py:1765] This class REQUIRE bd dataset to implement overwrite methods. This is NOT a general class for all cls task.
+2026-12-23:02:45:17 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:02:45:17 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:True,self.criterion:CrossEntropyLoss(),self.optimizer:SGD '
+ '(\n'
+ 'Parameter Group 0\n'
+ '    dampening: 0\n'
+ '    differentiable: False\n'
+ '    foreach: None\n'
+ '    fused: None\n'
+ '    initial_lr: 0.01\n'
+ '    lr: 0.01\n'
+ '    maximize: False\n'
+ '    momentum: 0.9\n'
+ '    nesterov: False\n'
+ '    weight_decay: 0.0005\n'
+ "),self.scheduler:{'T_max': 100, 'eta_min': 0.0, 'base_lrs': [0.01], "
+ "'last_epoch': 0, '_step_count': 1, '_is_initial': False, "
+ "'_get_lr_called_within_step': False, '_last_lr': "
+ "[0.01]},self.scaler:{'scale': 65536.0, 'growth_factor': 2.0, "
+ "'backoff_factor': 0.5, 'growth_interval': 2000, '_growth_tracker': 0})")
+2026-12-23:02:45:43 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 25.617716073989868 s
+2026-12-23:02:45:52 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 2.768663587704511,
+ 'clean_test_loss_avg_over_batch': 1.2054788100568554,
+ 'epoch': 0,
+ 'test_acc': 0.5722,
+ 'test_asr': 0.247,
+ 'test_ra': 0.37933333333333336,
+ 'train_acc': 0.46638621794871793,
+ 'train_acc_clean_only': 0.4696384128204609,
+ 'train_asr_bd_only': 0.14428857715430862,
+ 'train_epoch_loss_avg_over_batch': 1.4591688613096874,
+ 'train_ra_bd_only': 0.4248496993987976}
+2026-12-23:02:45:52 [DEBUG   ] [pyplot.py:497] Loaded backend agg version v2.2.
+2026-12-23:02:45:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:45:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:46:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.93693995475769 s
+2026-12-23:02:46:25 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 3.6891174820107473,
+ 'clean_test_loss_avg_over_batch': 0.9608423008194452,
+ 'epoch': 1,
+ 'test_acc': 0.6857,
+ 'test_asr': 0.14533333333333334,
+ 'test_ra': 0.5433333333333333,
+ 'train_acc': 0.669150641025641,
+ 'train_acc_clean_only': 0.6735800570607636,
+ 'train_asr_bd_only': 0.23046092184368738,
+ 'train_epoch_loss_avg_over_batch': 0.9442742175016647,
+ 'train_ra_bd_only': 0.5270541082164328}
+2026-12-23:02:46:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:46:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:46:49 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.84532880783081 s
+2026-12-23:02:46:57 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 2.030482745506394,
+ 'clean_test_loss_avg_over_batch': 0.7828907185717474,
+ 'epoch': 2,
+ 'test_acc': 0.7395,
+ 'test_asr': 0.4558888888888889,
+ 'test_ra': 0.36544444444444446,
+ 'train_acc': 0.7432692307692308,
+ 'train_acc_clean_only': 0.745715384148439,
+ 'train_asr_bd_only': 0.501002004008016,
+ 'train_epoch_loss_avg_over_batch': 0.7350396788273102,
+ 'train_ra_bd_only': 0.4308617234468938}
+2026-12-23:02:46:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:46:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:47:22 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.033297538757324 s
+2026-12-23:02:47:31 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 1.4163265715182667,
+ 'clean_test_loss_avg_over_batch': 0.7589254522625404,
+ 'epoch': 3,
+ 'test_acc': 0.7509,
+ 'test_asr': 0.6562222222222223,
+ 'test_ra': 0.21844444444444444,
+ 'train_acc': 0.7904647435897436,
+ 'train_acc_clean_only': 0.791343760749479,
+ 'train_asr_bd_only': 0.7034068136272545,
+ 'train_epoch_loss_avg_over_batch': 0.6075008915785032,
+ 'train_ra_bd_only': 0.32665330661322645}
+2026-12-23:02:47:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:47:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:47:55 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.158928632736206 s
+2026-12-23:02:48:04 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 2.985932430750887,
+ 'clean_test_loss_avg_over_batch': 0.5971036345898351,
+ 'epoch': 4,
+ 'test_acc': 0.8036,
+ 'test_asr': 0.40655555555555556,
+ 'test_ra': 0.38722222222222225,
+ 'train_acc': 0.8143629807692307,
+ 'train_acc_clean_only': 0.8147511129097531,
+ 'train_asr_bd_only': 0.776,
+ 'train_epoch_loss_avg_over_batch': 0.5358952048497322,
+ 'train_ra_bd_only': 0.294}
+2026-12-23:02:48:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:48:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:48:29 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.1255943775177 s
+2026-12-23:02:48:37 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.6851401899901914,
+ 'clean_test_loss_avg_over_batch': 0.5507000239589547,
+ 'epoch': 5,
+ 'test_acc': 0.8202,
+ 'test_asr': 0.8321111111111111,
+ 'test_ra': 0.1371111111111111,
+ 'train_acc': 0.837119391025641,
+ 'train_acc_clean_only': 0.8370700121408337,
+ 'train_asr_bd_only': 0.842,
+ 'train_epoch_loss_avg_over_batch': 0.475625370328243,
+ 'train_ra_bd_only': 0.218}
+2026-12-23:02:48:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:48:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:49:02 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.023744821548462 s
+2026-12-23:02:49:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.1079265991304542,
+ 'clean_test_loss_avg_over_batch': 0.5628154472082476,
+ 'epoch': 6,
+ 'test_acc': 0.8179,
+ 'test_asr': 0.9667777777777777,
+ 'test_ra': 0.02711111111111111,
+ 'train_acc': 0.8549679487179487,
+ 'train_acc_clean_only': 0.8550240783456761,
+ 'train_asr_bd_only': 0.8493975903614458,
+ 'train_epoch_loss_avg_over_batch': 0.42529455343118083,
+ 'train_ra_bd_only': 0.23493975903614459}
+2026-12-23:02:49:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:49:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:49:35 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.989150285720825 s
+2026-12-23:02:49:44 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 1.0152438157041308,
+ 'clean_test_loss_avg_over_batch': 0.6612601827217054,
+ 'epoch': 7,
+ 'test_acc': 0.7991,
+ 'test_asr': 0.7874444444444444,
+ 'test_ra': 0.14577777777777778,
+ 'train_acc': 0.8645432692307692,
+ 'train_acc_clean_only': 0.8643086946844459,
+ 'train_asr_bd_only': 0.8877755511022044,
+ 'train_epoch_loss_avg_over_batch': 0.39618748877293025,
+ 'train_ra_bd_only': 0.19839679358717435}
+2026-12-23:02:49:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:49:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:50:08 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.669886112213135 s
+2026-12-23:02:50:17 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5283732941033135,
+ 'clean_test_loss_avg_over_batch': 0.49934607216074495,
+ 'epoch': 8,
+ 'test_acc': 0.8388,
+ 'test_asr': 0.8595555555555555,
+ 'test_ra': 0.11566666666666667,
+ 'train_acc': 0.8764623397435898,
+ 'train_acc_clean_only': 0.8760850650533174,
+ 'train_asr_bd_only': 0.9138276553106213,
+ 'train_epoch_loss_avg_over_batch': 0.3591174995669952,
+ 'train_ra_bd_only': 0.18236472945891782}
+2026-12-23:02:50:18 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:50:18 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:50:42 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.278898239135742 s
+2026-12-23:02:50:50 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.17074091923357526,
+ 'clean_test_loss_avg_over_batch': 0.46698721809477745,
+ 'epoch': 9,
+ 'test_acc': 0.8491,
+ 'test_asr': 0.953,
+ 'test_ra': 0.04077777777777778,
+ 'train_acc': 0.8871794871794871,
+ 'train_acc_clean_only': 0.8869306570081544,
+ 'train_asr_bd_only': 0.9118236472945892,
+ 'train_epoch_loss_avg_over_batch': 0.32943038585094303,
+ 'train_ra_bd_only': 0.17635270541082165}
+2026-12-23:02:50:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:50:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:51:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.650194883346558 s
+2026-12-23:02:51:24 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3503280066898171,
+ 'clean_test_loss_avg_over_batch': 0.41615908772130555,
+ 'epoch': 10,
+ 'test_acc': 0.8636,
+ 'test_asr': 0.9105555555555556,
+ 'test_ra': 0.08088888888888889,
+ 'train_acc': 0.8920873397435898,
+ 'train_acc_clean_only': 0.8917666578984642,
+ 'train_asr_bd_only': 0.9238476953907816,
+ 'train_epoch_loss_avg_over_batch': 0.3083747144310902,
+ 'train_ra_bd_only': 0.1623246492985972}
+2026-12-23:02:51:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:51:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:51:49 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.65108847618103 s
+2026-12-23:02:51:57 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 1.0907222376742833,
+ 'clean_test_loss_avg_over_batch': 0.434751892768884,
+ 'epoch': 11,
+ 'test_acc': 0.8587,
+ 'test_asr': 0.7812222222222223,
+ 'test_ra': 0.1718888888888889,
+ 'train_acc': 0.9014022435897436,
+ 'train_acc_clean_only': 0.9011371454008337,
+ 'train_asr_bd_only': 0.927710843373494,
+ 'train_epoch_loss_avg_over_batch': 0.2873520803375122,
+ 'train_ra_bd_only': 0.16666666666666666}
+2026-12-23:02:51:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:51:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:52:22 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.957664728164673 s
+2026-12-23:02:52:30 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3218676297282669,
+ 'clean_test_loss_avg_over_batch': 0.40892627250544633,
+ 'epoch': 12,
+ 'test_acc': 0.8705,
+ 'test_asr': 0.9245555555555556,
+ 'test_ra': 0.06522222222222222,
+ 'train_acc': 0.9088541666666666,
+ 'train_acc_clean_only': 0.9084599664110399,
+ 'train_asr_bd_only': 0.9478957915831663,
+ 'train_epoch_loss_avg_over_batch': 0.2637071823844543,
+ 'train_ra_bd_only': 0.1402805611222445}
+2026-12-23:02:52:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:52:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:52:55 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.157962560653687 s
+2026-12-23:02:53:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.12506686014608598,
+ 'clean_test_loss_avg_over_batch': 0.4626098120514351,
+ 'epoch': 13,
+ 'test_acc': 0.8576,
+ 'test_asr': 0.9638888888888889,
+ 'test_ra': 0.033,
+ 'train_acc': 0.912479967948718,
+ 'train_acc_clean_only': 0.9122033143805265,
+ 'train_asr_bd_only': 0.9398797595190381,
+ 'train_epoch_loss_avg_over_batch': 0.25222054517421966,
+ 'train_ra_bd_only': 0.14829659318637275}
+2026-12-23:02:53:04 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:53:04 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:53:29 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.768600940704346 s
+2026-12-23:02:53:37 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26533452122354173,
+ 'clean_test_loss_avg_over_batch': 0.3855265637364569,
+ 'epoch': 14,
+ 'test_acc': 0.8774,
+ 'test_asr': 0.9382222222222222,
+ 'test_ra': 0.05477777777777778,
+ 'train_acc': 0.9168068910256411,
+ 'train_acc_clean_only': 0.9164929888104247,
+ 'train_asr_bd_only': 0.9478957915831663,
+ 'train_epoch_loss_avg_over_batch': 0.24142452258712205,
+ 'train_ra_bd_only': 0.15030060120240482}
+2026-12-23:02:53:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:53:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:54:03 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.633634090423584 s
+2026-12-23:02:54:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.1475879429826434,
+ 'clean_test_loss_avg_over_batch': 0.3945175605484202,
+ 'epoch': 15,
+ 'test_acc': 0.8803,
+ 'test_asr': 0.9614444444444444,
+ 'test_ra': 0.034777777777777776,
+ 'train_acc': 0.9228165064102564,
+ 'train_acc_clean_only': 0.9225041479503056,
+ 'train_asr_bd_only': 0.9538152610441767,
+ 'train_epoch_loss_avg_over_batch': 0.22223616731472504,
+ 'train_ra_bd_only': 0.14457831325301204}
+2026-12-23:02:54:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:54:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:54:35 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.617408514022827 s
+2026-12-23:02:54:44 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.928019429176626,
+ 'clean_test_loss_avg_over_batch': 0.3716528708044487,
+ 'epoch': 16,
+ 'test_acc': 0.8847,
+ 'test_asr': 0.8155555555555556,
+ 'test_ra': 0.1582222222222222,
+ 'train_acc': 0.9275040064102564,
+ 'train_acc_clean_only': 0.927136237631776,
+ 'train_asr_bd_only': 0.9639278557114228,
+ 'train_epoch_loss_avg_over_batch': 0.2068820857275755,
+ 'train_ra_bd_only': 0.13226452905811623}
+2026-12-23:02:54:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:54:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:55:09 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.93997097015381 s
+2026-12-23:02:55:18 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.6635412284186188,
+ 'clean_test_loss_avg_over_batch': 0.4137531403876558,
+ 'epoch': 17,
+ 'test_acc': 0.8762,
+ 'test_asr': 0.869,
+ 'test_ra': 0.11377777777777778,
+ 'train_acc': 0.9301883012820513,
+ 'train_acc_clean_only': 0.9298664508296236,
+ 'train_asr_bd_only': 0.962,
+ 'train_epoch_loss_avg_over_batch': 0.2006700173402444,
+ 'train_ra_bd_only': 0.138}
+2026-12-23:02:55:18 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:55:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:55:43 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.249325275421143 s
+2026-12-23:02:55:51 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.6747602812001403,
+ 'clean_test_loss_avg_over_batch': 0.3450594265249711,
+ 'epoch': 18,
+ 'test_acc': 0.8883,
+ 'test_asr': 0.8626666666666667,
+ 'test_ra': 0.11677777777777777,
+ 'train_acc': 0.9345552884615385,
+ 'train_acc_clean_only': 0.9342587159304749,
+ 'train_asr_bd_only': 0.9639278557114228,
+ 'train_epoch_loss_avg_over_batch': 0.18935874415895879,
+ 'train_ra_bd_only': 0.13026052104208416}
+2026-12-23:02:55:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:55:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:56:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.86371612548828 s
+2026-12-23:02:56:24 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.21122444010156036,
+ 'clean_test_loss_avg_over_batch': 0.34882802884035474,
+ 'epoch': 19,
+ 'test_acc': 0.8927,
+ 'test_asr': 0.952,
+ 'test_ra': 0.043,
+ 'train_acc': 0.9373998397435898,
+ 'train_acc_clean_only': 0.9370497774180494,
+ 'train_asr_bd_only': 0.972,
+ 'train_epoch_loss_avg_over_batch': 0.17965829290258578,
+ 'train_ra_bd_only': 0.126}
+2026-12-23:02:56:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:56:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:56:49 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.55107617378235 s
+2026-12-23:02:56:58 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 1.0626737739838346,
+ 'clean_test_loss_avg_over_batch': 0.41885702472321595,
+ 'epoch': 20,
+ 'test_acc': 0.8783,
+ 'test_asr': 0.8151111111111111,
+ 'test_ra': 0.15388888888888888,
+ 'train_acc': 0.9410857371794872,
+ 'train_acc_clean_only': 0.9407551292946461,
+ 'train_asr_bd_only': 0.9738955823293173,
+ 'train_epoch_loss_avg_over_batch': 0.16849396739823697,
+ 'train_ra_bd_only': 0.1285140562248996}
+2026-12-23:02:56:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:56:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:57:23 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.3865225315094 s
+2026-12-23:02:57:31 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.38191757991280356,
+ 'clean_test_loss_avg_over_batch': 0.3803306562425215,
+ 'epoch': 21,
+ 'test_acc': 0.8911,
+ 'test_asr': 0.9226666666666666,
+ 'test_ra': 0.06755555555555555,
+ 'train_acc': 0.9439903846153846,
+ 'train_acc_clean_only': 0.9436688114604832,
+ 'train_asr_bd_only': 0.9759036144578314,
+ 'train_epoch_loss_avg_over_batch': 0.15789894487422246,
+ 'train_ra_bd_only': 0.12650602409638553}
+2026-12-23:02:57:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:57:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:57:56 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.96872043609619 s
+2026-12-23:02:58:04 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.43760969710182135,
+ 'clean_test_loss_avg_over_batch': 0.35976573664553557,
+ 'epoch': 22,
+ 'test_acc': 0.8968,
+ 'test_asr': 0.914,
+ 'test_ra': 0.07811111111111112,
+ 'train_acc': 0.947696314102564,
+ 'train_acc_clean_only': 0.947491956860444,
+ 'train_asr_bd_only': 0.9679358717434869,
+ 'train_epoch_loss_avg_over_batch': 0.15038327555625866,
+ 'train_ra_bd_only': 0.12424849699398798}
+2026-12-23:02:58:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:58:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:58:29 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.582422018051147 s
+2026-12-23:02:58:38 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.40845295744882504,
+ 'clean_test_loss_avg_over_batch': 0.43769507525087914,
+ 'epoch': 23,
+ 'test_acc': 0.8773,
+ 'test_asr': 0.9211111111111111,
+ 'test_ra': 0.07244444444444445,
+ 'train_acc': 0.9489583333333333,
+ 'train_acc_clean_only': 0.9487070535389098,
+ 'train_asr_bd_only': 0.9738955823293173,
+ 'train_epoch_loss_avg_over_batch': 0.14646902667024198,
+ 'train_ra_bd_only': 0.12650602409638553}
+2026-12-23:02:58:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:58:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:59:03 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.95325016975403 s
+2026-12-23:02:59:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26853305311270165,
+ 'clean_test_loss_avg_over_batch': 0.34344375303274466,
+ 'epoch': 24,
+ 'test_acc': 0.9028,
+ 'test_asr': 0.9443333333333334,
+ 'test_ra': 0.051,
+ 'train_acc': 0.9531850961538462,
+ 'train_acc_clean_only': 0.9528945185245139,
+ 'train_asr_bd_only': 0.9819639278557114,
+ 'train_epoch_loss_avg_over_batch': 0.1343920644086141,
+ 'train_ra_bd_only': 0.11623246492985972}
+2026-12-23:02:59:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:59:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:59:36 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.522786140441895 s
+2026-12-23:02:59:45 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.34728444776904416,
+ 'clean_test_loss_avg_over_batch': 0.3935956227817113,
+ 'epoch': 25,
+ 'test_acc': 0.8907,
+ 'test_asr': 0.9288888888888889,
+ 'test_ra': 0.064,
+ 'train_acc': 0.9579727564102564,
+ 'train_acc_clean_only': 0.9577305194148237,
+ 'train_asr_bd_only': 0.9819639278557114,
+ 'train_epoch_loss_avg_over_batch': 0.12388095793624719,
+ 'train_ra_bd_only': 0.11823647294589178}
+2026-12-23:02:59:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:02:59:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:00:09 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.928929805755615 s
+2026-12-23:03:00:18 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.4888257758928017,
+ 'clean_test_loss_avg_over_batch': 0.4138052965266795,
+ 'epoch': 26,
+ 'test_acc': 0.8867,
+ 'test_asr': 0.9214444444444444,
+ 'test_ra': 0.06877777777777777,
+ 'train_acc': 0.9568910256410257,
+ 'train_acc_clean_only': 0.956657223796034,
+ 'train_asr_bd_only': 0.98,
+ 'train_epoch_loss_avg_over_batch': 0.12046259542306265,
+ 'train_ra_bd_only': 0.118}
+2026-12-23:03:00:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:00:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:00:43 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.389280080795288 s
+2026-12-23:03:00:52 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.49245356852319877,
+ 'clean_test_loss_avg_over_batch': 0.3803771760644792,
+ 'epoch': 27,
+ 'test_acc': 0.895,
+ 'test_asr': 0.905,
+ 'test_ra': 0.08,
+ 'train_acc': 0.9590144230769231,
+ 'train_acc_clean_only': 0.9589243439023897,
+ 'train_asr_bd_only': 0.9679358717434869,
+ 'train_epoch_loss_avg_over_batch': 0.11679065323984011,
+ 'train_ra_bd_only': 0.13026052104208416}
+2026-12-23:03:00:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:00:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:01:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.937804698944092 s
+2026-12-23:03:01:25 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2442161547885814,
+ 'clean_test_loss_avg_over_batch': 0.3765694740452344,
+ 'epoch': 28,
+ 'test_acc': 0.9003,
+ 'test_asr': 0.9483333333333334,
+ 'test_ra': 0.04722222222222222,
+ 'train_acc': 0.9622796474358974,
+ 'train_acc_clean_only': 0.9621205989477944,
+ 'train_asr_bd_only': 0.978,
+ 'train_epoch_loss_avg_over_batch': 0.10383646675409415,
+ 'train_ra_bd_only': 0.122}
+2026-12-23:03:01:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:01:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:01:50 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.403378009796143 s
+2026-12-23:03:01:59 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.7876595915623115,
+ 'clean_test_loss_avg_over_batch': 0.39007375445924225,
+ 'epoch': 29,
+ 'test_acc': 0.8996,
+ 'test_asr': 0.8761111111111111,
+ 'test_ra': 0.11188888888888888,
+ 'train_acc': 0.9654447115384616,
+ 'train_acc_clean_only': 0.965217215353797,
+ 'train_asr_bd_only': 0.9879759519038076,
+ 'train_epoch_loss_avg_over_batch': 0.09860848935368734,
+ 'train_ra_bd_only': 0.11222444889779559}
+2026-12-23:03:01:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:01:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:02:23 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.110390663146973 s
+2026-12-23:03:02:32 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.44794729299528496,
+ 'clean_test_loss_avg_over_batch': 0.39917582556416714,
+ 'epoch': 30,
+ 'test_acc': 0.8949,
+ 'test_asr': 0.9173333333333333,
+ 'test_ra': 0.07522222222222222,
+ 'train_acc': 0.9649639423076923,
+ 'train_acc_clean_only': 0.9647511129097531,
+ 'train_asr_bd_only': 0.986,
+ 'train_epoch_loss_avg_over_batch': 0.09927165264693591,
+ 'train_ra_bd_only': 0.116}
+2026-12-23:03:02:33 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:02:33 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:02:57 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.25329065322876 s
+2026-12-23:03:03:06 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2719512146858262,
+ 'clean_test_loss_avg_over_batch': 0.4359192431350298,
+ 'epoch': 31,
+ 'test_acc': 0.8961,
+ 'test_asr': 0.9506666666666667,
+ 'test_ra': 0.04411111111111111,
+ 'train_acc': 0.9698116987179487,
+ 'train_acc_clean_only': 0.9696074463779846,
+ 'train_asr_bd_only': 0.99,
+ 'train_epoch_loss_avg_over_batch': 0.08771461857817112,
+ 'train_ra_bd_only': 0.106}
+2026-12-23:03:03:06 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:03:06 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:03:30 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.2041232585907 s
+2026-12-23:03:03:39 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5372605854776543,
+ 'clean_test_loss_avg_over_batch': 0.3278356813177278,
+ 'epoch': 32,
+ 'test_acc': 0.9095,
+ 'test_asr': 0.9035555555555556,
+ 'test_ra': 0.08777777777777777,
+ 'train_acc': 0.9689703525641026,
+ 'train_acc_clean_only': 0.9687778227438284,
+ 'train_asr_bd_only': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.08637982650588338,
+ 'train_ra_bd_only': 0.114}
+2026-12-23:03:03:40 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:03:40 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:04:04 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.361668348312378 s
+2026-12-23:03:04:13 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.11857559974469296,
+ 'clean_test_loss_avg_over_batch': 0.3958372379405589,
+ 'epoch': 33,
+ 'test_acc': 0.899,
+ 'test_asr': 0.9774444444444444,
+ 'test_ra': 0.02,
+ 'train_acc': 0.9694711538461539,
+ 'train_acc_clean_only': 0.9692653218137305,
+ 'train_asr_bd_only': 0.9899396378269618,
+ 'train_epoch_loss_avg_over_batch': 0.08516659816392722,
+ 'train_ra_bd_only': 0.11267605633802817}
+2026-12-23:03:04:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:04:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:04:38 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.373034715652466 s
+2026-12-23:03:04:46 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5522517065556956,
+ 'clean_test_loss_avg_over_batch': 0.45025238130666034,
+ 'epoch': 34,
+ 'test_acc': 0.8867,
+ 'test_asr': 0.9052222222222223,
+ 'test_ra': 0.08411111111111111,
+ 'train_acc': 0.9733573717948718,
+ 'train_acc_clean_only': 0.9732092270335896,
+ 'train_asr_bd_only': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.07616767830048234,
+ 'train_ra_bd_only': 0.112}
+2026-12-23:03:04:47 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:04:47 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:05:11 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.458224296569824 s
+2026-12-23:03:05:20 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.30364820970432227,
+ 'clean_test_loss_avg_over_batch': 0.39675777150860314,
+ 'epoch': 35,
+ 'test_acc': 0.8982,
+ 'test_asr': 0.9505555555555556,
+ 'test_ra': 0.041777777777777775,
+ 'train_acc': 0.9733173076923077,
+ 'train_acc_clean_only': 0.9732704720665304,
+ 'train_asr_bd_only': 0.9779559118236473,
+ 'train_epoch_loss_avg_over_batch': 0.0746008845547644,
+ 'train_ra_bd_only': 0.12224448897795591}
+2026-12-23:03:05:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:05:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:05:45 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.519063472747803 s
+2026-12-23:03:05:54 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.11089812555353643,
+ 'clean_test_loss_avg_over_batch': 0.4001978137825109,
+ 'epoch': 36,
+ 'test_acc': 0.9008,
+ 'test_asr': 0.9776666666666667,
+ 'test_ra': 0.020555555555555556,
+ 'train_acc': 0.9746995192307693,
+ 'train_acc_clean_only': 0.9745649534601376,
+ 'train_asr_bd_only': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.07062721025580779,
+ 'train_ra_bd_only': 0.112}
+2026-12-23:03:05:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:05:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:06:18 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.179609537124634 s
+2026-12-23:03:06:27 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.10304125527766021,
+ 'clean_test_loss_avg_over_batch': 0.3651671718947495,
+ 'epoch': 37,
+ 'test_acc': 0.9055,
+ 'test_asr': 0.9766666666666667,
+ 'test_ra': 0.021,
+ 'train_acc': 0.97734375,
+ 'train_acc_clean_only': 0.9772363974828514,
+ 'train_asr_bd_only': 0.9879759519038076,
+ 'train_epoch_loss_avg_over_batch': 0.06421539206535389,
+ 'train_ra_bd_only': 0.11222444889779559}
+2026-12-23:03:06:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:06:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:06:52 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.463388204574585 s
+2026-12-23:03:07:00 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.17226519907536117,
+ 'clean_test_loss_avg_over_batch': 0.35368382440337653,
+ 'epoch': 38,
+ 'test_acc': 0.9145,
+ 'test_asr': 0.9655555555555555,
+ 'test_ra': 0.03177777777777778,
+ 'train_acc': 0.9790665064102564,
+ 'train_acc_clean_only': 0.9789761230271146,
+ 'train_asr_bd_only': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.0603390402184465,
+ 'train_ra_bd_only': 0.114}
+2026-12-23:03:07:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:07:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:07:26 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.599391222000122 s
+2026-12-23:03:07:34 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.31960072562518255,
+ 'clean_test_loss_avg_over_batch': 0.3447699982531463,
+ 'epoch': 39,
+ 'test_acc': 0.9122,
+ 'test_asr': 0.9393333333333334,
+ 'test_ra': 0.05411111111111111,
+ 'train_acc': 0.9809495192307692,
+ 'train_acc_clean_only': 0.980838105258898,
+ 'train_asr_bd_only': 0.9919839679358717,
+ 'train_epoch_loss_avg_over_batch': 0.05415135910495734,
+ 'train_ra_bd_only': 0.10821643286573146}
+2026-12-23:03:07:35 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:07:35 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:08:00 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.750012636184692 s
+2026-12-23:03:08:08 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.45707897243785184,
+ 'clean_test_loss_avg_over_batch': 0.3724818385288685,
+ 'epoch': 40,
+ 'test_acc': 0.91,
+ 'test_asr': 0.9263333333333333,
+ 'test_ra': 0.06444444444444444,
+ 'train_acc': 0.9802083333333333,
+ 'train_acc_clean_only': 0.9800692013516521,
+ 'train_asr_bd_only': 0.9939879759519038,
+ 'train_epoch_loss_avg_over_batch': 0.055394785593335445,
+ 'train_ra_bd_only': 0.10821643286573146}
+2026-12-23:03:08:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:08:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:08:33 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.179325342178345 s
+2026-12-23:03:08:42 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5224879903482719,
+ 'clean_test_loss_avg_over_batch': 0.3995923057575769,
+ 'epoch': 41,
+ 'test_acc': 0.9067,
+ 'test_asr': 0.9123333333333333,
+ 'test_ra': 0.07744444444444444,
+ 'train_acc': 0.9814302884615385,
+ 'train_acc_clean_only': 0.981323350870093,
+ 'train_asr_bd_only': 0.992,
+ 'train_epoch_loss_avg_over_batch': 0.05265366529616026,
+ 'train_ra_bd_only': 0.11}
+2026-12-23:03:08:42 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:08:42 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:09:06 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.158021211624146 s
+2026-12-23:03:09:15 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.18148766161093463,
+ 'clean_test_loss_avg_over_batch': 0.38465103903148745,
+ 'epoch': 42,
+ 'test_acc': 0.9123,
+ 'test_asr': 0.9663333333333334,
+ 'test_ra': 0.031,
+ 'train_acc': 0.9837740384615384,
+ 'train_acc_clean_only': 0.9837312828814245,
+ 'train_asr_bd_only': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.045370673154218076,
+ 'train_ra_bd_only': 0.114}
+2026-12-23:03:09:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:09:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:09:40 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.181488752365112 s
+2026-12-23:03:09:48 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5260953625113192,
+ 'clean_test_loss_avg_over_batch': 0.36904045043489603,
+ 'epoch': 43,
+ 'test_acc': 0.9151,
+ 'test_asr': 0.906,
+ 'test_ra': 0.08366666666666667,
+ 'train_acc': 0.9852564102564103,
+ 'train_acc_clean_only': 0.9851480140021448,
+ 'train_asr_bd_only': 0.9959919839679359,
+ 'train_epoch_loss_avg_over_batch': 0.04224471890916809,
+ 'train_ra_bd_only': 0.10420841683366733}
+2026-12-23:03:09:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:09:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:10:13 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.749400854110718 s
+2026-12-23:03:10:21 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.1736285206546161,
+ 'clean_test_loss_avg_over_batch': 0.3749568806607512,
+ 'epoch': 44,
+ 'test_acc': 0.9104,
+ 'test_asr': 0.968,
+ 'test_ra': 0.029111111111111112,
+ 'train_acc': 0.9852163461538461,
+ 'train_acc_clean_only': 0.9851679481991097,
+ 'train_asr_bd_only': 0.99,
+ 'train_epoch_loss_avg_over_batch': 0.04343161411010302,
+ 'train_ra_bd_only': 0.112}
+2026-12-23:03:10:22 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:10:22 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:10:46 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.00999402999878 s
+2026-12-23:03:10:55 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2907342605922424,
+ 'clean_test_loss_avg_over_batch': 0.3437804131285299,
+ 'epoch': 45,
+ 'test_acc': 0.9186,
+ 'test_asr': 0.9454444444444444,
+ 'test_ra': 0.04933333333333333,
+ 'train_acc': 0.9874399038461539,
+ 'train_acc_clean_only': 0.9873532982598139,
+ 'train_asr_bd_only': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.03720013838834488,
+ 'train_ra_bd_only': 0.106}
+2026-12-23:03:10:56 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:10:56 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:11:20 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.62547492980957 s
+2026-12-23:03:11:29 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.7363672078075544,
+ 'clean_test_loss_avg_over_batch': 0.36410519084598447,
+ 'epoch': 46,
+ 'test_acc': 0.9183,
+ 'test_asr': 0.8865555555555555,
+ 'test_ra': 0.10088888888888889,
+ 'train_acc': 0.9885817307692307,
+ 'train_acc_clean_only': 0.9884864427357345,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.032845274101083094,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:11:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:11:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:11:54 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.236734628677368 s
+2026-12-23:03:12:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2525671462620228,
+ 'clean_test_loss_avg_over_batch': 0.3413803241675413,
+ 'epoch': 47,
+ 'test_acc': 0.9221,
+ 'test_asr': 0.9525555555555556,
+ 'test_ra': 0.044222222222222225,
+ 'train_acc': 0.9899839743589743,
+ 'train_acc_clean_only': 0.9899435462657574,
+ 'train_asr_bd_only': 0.9939879759519038,
+ 'train_epoch_loss_avg_over_batch': 0.030980392137112525,
+ 'train_ra_bd_only': 0.1062124248496994}
+2026-12-23:03:12:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:12:04 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:12:27 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.066096782684326 s
+2026-12-23:03:12:36 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.5323182121968605,
+ 'clean_test_loss_avg_over_batch': 0.36964052604346337,
+ 'epoch': 48,
+ 'test_acc': 0.9202,
+ 'test_asr': 0.9117777777777778,
+ 'test_ra': 0.07888888888888888,
+ 'train_acc': 0.9896233974358974,
+ 'train_acc_clean_only': 0.9895588830433023,
+ 'train_asr_bd_only': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.029153239676872125,
+ 'train_ra_bd_only': 0.106}
+2026-12-23:03:12:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:12:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:13:01 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.997411489486694 s
+2026-12-23:03:13:09 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2758191168020499,
+ 'clean_test_loss_avg_over_batch': 0.3306953861743589,
+ 'epoch': 49,
+ 'test_acc': 0.924,
+ 'test_asr': 0.9496666666666667,
+ 'test_ra': 0.04588888888888889,
+ 'train_acc': 0.9916065705128205,
+ 'train_acc_clean_only': 0.9915825256469921,
+ 'train_asr_bd_only': 0.9939879759519038,
+ 'train_epoch_loss_avg_over_batch': 0.025482207574905495,
+ 'train_ra_bd_only': 0.1062124248496994}
+2026-12-23:03:13:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:13:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:13:34 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.809351444244385 s
+2026-12-23:03:13:42 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.569176843468572,
+ 'clean_test_loss_avg_over_batch': 0.35300112242185616,
+ 'epoch': 50,
+ 'test_acc': 0.923,
+ 'test_asr': 0.9098888888888889,
+ 'test_ra': 0.08211111111111111,
+ 'train_acc': 0.9915665064102565,
+ 'train_acc_clean_only': 0.991542057020295,
+ 'train_asr_bd_only': 0.9939879759519038,
+ 'train_epoch_loss_avg_over_batch': 0.024271256037247488,
+ 'train_ra_bd_only': 0.10821643286573146}
+2026-12-23:03:13:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:13:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:14:07 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.356679439544678 s
+2026-12-23:03:14:16 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.4780925990830005,
+ 'clean_test_loss_avg_over_batch': 0.33225426539967334,
+ 'epoch': 51,
+ 'test_acc': 0.9244,
+ 'test_asr': 0.9238888888888889,
+ 'test_ra': 0.06988888888888889,
+ 'train_acc': 0.9920472756410257,
+ 'train_acc_clean_only': 0.9920477539457709,
+ 'train_asr_bd_only': 0.992,
+ 'train_epoch_loss_avg_over_batch': 0.023802112988554513,
+ 'train_ra_bd_only': 0.106}
+2026-12-23:03:14:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:14:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:14:40 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.921102046966553 s
+2026-12-23:03:14:49 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3320214121379483,
+ 'clean_test_loss_avg_over_batch': 0.3410987707821629,
+ 'epoch': 52,
+ 'test_acc': 0.9243,
+ 'test_asr': 0.9402222222222222,
+ 'test_ra': 0.05522222222222222,
+ 'train_acc': 0.9935496794871795,
+ 'train_acc_clean_only': 0.9935046539862404,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.02006208416408835,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:14:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:14:50 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:15:14 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.37977123260498 s
+2026-12-23:03:15:22 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.35462271655634253,
+ 'clean_test_loss_avg_over_batch': 0.34985024340545073,
+ 'epoch': 53,
+ 'test_acc': 0.9237,
+ 'test_asr': 0.9357777777777778,
+ 'test_ra': 0.058444444444444445,
+ 'train_acc': 0.9947516025641026,
+ 'train_acc_clean_only': 0.9947187373532983,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.016247507626525104,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:15:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:15:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:15:47 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.185293674468994 s
+2026-12-23:03:15:56 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.4491966746117867,
+ 'clean_test_loss_avg_over_batch': 0.3439007359969465,
+ 'epoch': 54,
+ 'test_acc': 0.9266,
+ 'test_asr': 0.9197777777777778,
+ 'test_ra': 0.07411111111111111,
+ 'train_acc': 0.9961338141025641,
+ 'train_acc_clean_only': 0.9960947775237248,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.013128100856183432,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:15:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:15:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:16:21 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.206249475479126 s
+2026-12-23:03:16:30 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.4619814172439592,
+ 'clean_test_loss_avg_over_batch': 0.34425284015604213,
+ 'epoch': 55,
+ 'test_acc': 0.9272,
+ 'test_asr': 0.9187777777777778,
+ 'test_ra': 0.07466666666666667,
+ 'train_acc': 0.9957532051282051,
+ 'train_acc_clean_only': 0.9957507941967989,
+ 'train_asr_bd_only': 0.9959919839679359,
+ 'train_epoch_loss_avg_over_batch': 0.013338940994193157,
+ 'train_ra_bd_only': 0.10420841683366733}
+2026-12-23:03:16:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:16:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:16:54 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.942296266555786 s
+2026-12-23:03:17:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.276355649698788,
+ 'clean_test_loss_avg_over_batch': 0.34807878553490096,
+ 'epoch': 56,
+ 'test_acc': 0.9242,
+ 'test_asr': 0.9516666666666667,
+ 'test_ra': 0.04455555555555556,
+ 'train_acc': 0.9957331730769231,
+ 'train_acc_clean_only': 0.9957305598834504,
+ 'train_asr_bd_only': 0.9959919839679359,
+ 'train_epoch_loss_avg_over_batch': 0.013559678536003981,
+ 'train_ra_bd_only': 0.1062124248496994}
+2026-12-23:03:17:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:17:04 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:17:27 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.682053327560425 s
+2026-12-23:03:17:36 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.20015901301062705,
+ 'clean_test_loss_avg_over_batch': 0.32698844656159604,
+ 'epoch': 57,
+ 'test_acc': 0.9321,
+ 'test_asr': 0.9626666666666667,
+ 'test_ra': 0.034888888888888886,
+ 'train_acc': 0.997676282051282,
+ 'train_acc_clean_only': 0.9976527721570214,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.009188750823243306,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:17:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:17:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:18:01 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.324087858200073 s
+2026-12-23:03:18:09 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.19202039298325987,
+ 'clean_test_loss_avg_over_batch': 0.33146353198003164,
+ 'epoch': 58,
+ 'test_acc': 0.9287,
+ 'test_asr': 0.9624444444444444,
+ 'test_ra': 0.034666666666666665,
+ 'train_acc': 0.9967948717948718,
+ 'train_acc_clean_only': 0.9967826790772967,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.010373436107944984,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:18:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:18:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:18:34 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.086694478988647 s
+2026-12-23:03:18:43 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.350916213028028,
+ 'clean_test_loss_avg_over_batch': 0.3279480171165889,
+ 'epoch': 59,
+ 'test_acc': 0.9278,
+ 'test_asr': 0.935,
+ 'test_ra': 0.06088888888888889,
+ 'train_acc': 0.9971153846153846,
+ 'train_acc_clean_only': 0.997146904087414,
+ 'train_asr_bd_only': 0.994,
+ 'train_epoch_loss_avg_over_batch': 0.009780454475623675,
+ 'train_ra_bd_only': 0.106}
+2026-12-23:03:18:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:18:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:19:08 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.089226961135864 s
+2026-12-23:03:19:16 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.40018228735302536,
+ 'clean_test_loss_avg_over_batch': 0.3180466184651927,
+ 'epoch': 60,
+ 'test_acc': 0.9316,
+ 'test_asr': 0.9256666666666666,
+ 'test_ra': 0.06811111111111111,
+ 'train_acc': 0.9981971153846154,
+ 'train_acc_clean_only': 0.9981991096721975,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.006843508323893333,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:19:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:19:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:19:42 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.58954095840454 s
+2026-12-23:03:19:50 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.33206700617578666,
+ 'clean_test_loss_avg_over_batch': 0.3273384949263138,
+ 'epoch': 61,
+ 'test_acc': 0.9316,
+ 'test_asr': 0.9384444444444444,
+ 'test_ra': 0.057,
+ 'train_acc': 0.9981770833333333,
+ 'train_acc_clean_only': 0.9981788749494132,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.006454528837154309,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:19:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:19:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:20:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.530495643615723 s
+2026-12-23:03:20:24 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.35760778529753146,
+ 'clean_test_loss_avg_over_batch': 0.3283387657396401,
+ 'epoch': 62,
+ 'test_acc': 0.9293,
+ 'test_asr': 0.9352222222222222,
+ 'test_ra': 0.059222222222222225,
+ 'train_acc': 0.9982171474358974,
+ 'train_acc_clean_only': 0.9981991096721975,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0063728646542399355,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:20:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:20:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:20:49 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.076173782348633 s
+2026-12-23:03:20:58 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2961285634025354,
+ 'clean_test_loss_avg_over_batch': 0.32900302715693847,
+ 'epoch': 63,
+ 'test_acc': 0.9311,
+ 'test_asr': 0.9441111111111111,
+ 'test_ra': 0.050888888888888886,
+ 'train_acc': 0.9985576923076923,
+ 'train_acc_clean_only': 0.9985430999595305,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.005580197811986392,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:20:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:20:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:21:23 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.4054536819458 s
+2026-12-23:03:21:31 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.15398785300408555,
+ 'clean_test_loss_avg_over_batch': 0.34049972283500657,
+ 'epoch': 64,
+ 'test_acc': 0.9297,
+ 'test_asr': 0.971,
+ 'test_ra': 0.02711111111111111,
+ 'train_acc': 0.9986979166666666,
+ 'train_acc_clean_only': 0.9987050301485169,
+ 'train_asr_bd_only': 0.9979919678714859,
+ 'train_epoch_loss_avg_over_batch': 0.005005750547234828,
+ 'train_ra_bd_only': 0.10441767068273092}
+2026-12-23:03:21:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:21:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:21:56 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.355454921722412 s
+2026-12-23:03:22:05 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2809072120482443,
+ 'clean_test_loss_avg_over_batch': 0.3279887550522255,
+ 'epoch': 65,
+ 'test_acc': 0.9308,
+ 'test_asr': 0.9455555555555556,
+ 'test_ra': 0.04922222222222222,
+ 'train_acc': 0.9993589743589744,
+ 'train_acc_clean_only': 0.9993524888709024,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.003571817333786151,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:22:06 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:22:06 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:22:30 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.148854732513428 s
+2026-12-23:03:22:38 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3012653215801422,
+ 'clean_test_loss_avg_over_batch': 0.3471050920507199,
+ 'epoch': 66,
+ 'test_acc': 0.9287,
+ 'test_asr': 0.9423333333333334,
+ 'test_ra': 0.05344444444444445,
+ 'train_acc': 0.9992788461538461,
+ 'train_acc_clean_only': 0.9992715499797653,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.003512938557049403,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:22:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:22:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:23:03 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.09977436065674 s
+2026-12-23:03:23:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.27835158612841454,
+ 'clean_test_loss_avg_over_batch': 0.3224800001782707,
+ 'epoch': 67,
+ 'test_acc': 0.9327,
+ 'test_asr': 0.946,
+ 'test_ra': 0.05011111111111111,
+ 'train_acc': 0.9993189102564103,
+ 'train_acc_clean_only': 0.9993120194253339,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0033048990349739027,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:23:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:23:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:23:36 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.397355318069458 s
+2026-12-23:03:23:45 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2743282491787219,
+ 'clean_test_loss_avg_over_batch': 0.32834065097230897,
+ 'epoch': 68,
+ 'test_acc': 0.9315,
+ 'test_asr': 0.9461111111111111,
+ 'test_ra': 0.049555555555555554,
+ 'train_acc': 0.9995192307692308,
+ 'train_acc_clean_only': 0.9995143666531768,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0028989832609509813,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:23:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:23:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:24:09 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.91922616958618 s
+2026-12-23:03:24:18 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.25582545079474506,
+ 'clean_test_loss_avg_over_batch': 0.31179591697416725,
+ 'epoch': 69,
+ 'test_acc': 0.935,
+ 'test_asr': 0.9501111111111111,
+ 'test_ra': 0.04655555555555556,
+ 'train_acc': 0.9996394230769231,
+ 'train_acc_clean_only': 0.9996560236331998,
+ 'train_asr_bd_only': 0.9979919678714859,
+ 'train_epoch_loss_avg_over_batch': 0.0025676417594345715,
+ 'train_ra_bd_only': 0.10240963855421686}
+2026-12-23:03:24:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:24:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:24:43 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.20218300819397 s
+2026-12-23:03:24:51 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.30026694814818844,
+ 'clean_test_loss_avg_over_batch': 0.3166905565635313,
+ 'epoch': 70,
+ 'test_acc': 0.9331,
+ 'test_asr': 0.9422222222222222,
+ 'test_ra': 0.05344444444444445,
+ 'train_acc': 0.9997996794871795,
+ 'train_acc_clean_only': 0.999797652772157,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0020544349048764276,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:24:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:24:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:25:16 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.18264603614807 s
+2026-12-23:03:25:25 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3036226897802151,
+ 'clean_test_loss_avg_over_batch': 0.30946051944754543,
+ 'epoch': 71,
+ 'test_acc': 0.9358,
+ 'test_asr': 0.9411111111111111,
+ 'test_ra': 0.05488888888888889,
+ 'train_acc': 0.9997596153846153,
+ 'train_acc_clean_only': 0.9997571882398171,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0019838740070087786,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:25:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:25:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:25:50 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.175639152526855 s
+2026-12-23:03:25:58 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3311026222006956,
+ 'clean_test_loss_avg_over_batch': 0.3104917528932985,
+ 'epoch': 72,
+ 'test_acc': 0.9352,
+ 'test_asr': 0.936,
+ 'test_ra': 0.059111111111111114,
+ 'train_acc': 0.9997596153846153,
+ 'train_acc_clean_only': 0.9997571833265885,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0020189153126034982,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:25:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:25:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:26:23 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.04815673828125 s
+2026-12-23:03:26:32 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.33006793011347174,
+ 'clean_test_loss_avg_over_batch': 0.3050358446810064,
+ 'epoch': 73,
+ 'test_acc': 0.9354,
+ 'test_asr': 0.9368888888888889,
+ 'test_ra': 0.058888888888888886,
+ 'train_acc': 0.9997996794871795,
+ 'train_acc_clean_only': 0.999797652772157,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0017638600025421535,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:26:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:26:33 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:26:58 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 25.60658097267151 s
+2026-12-23:03:27:07 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3445192772213002,
+ 'clean_test_loss_avg_over_batch': 0.30470176493819756,
+ 'epoch': 74,
+ 'test_acc': 0.936,
+ 'test_asr': 0.9331111111111111,
+ 'test_ra': 0.06222222222222222,
+ 'train_acc': 0.9998197115384615,
+ 'train_acc_clean_only': 0.9998178874949413,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0015558408167308721,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:27:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:27:08 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:27:32 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.294296979904175 s
+2026-12-23:03:27:40 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.28611983663835366,
+ 'clean_test_loss_avg_over_batch': 0.3004321851590766,
+ 'epoch': 75,
+ 'test_acc': 0.9348,
+ 'test_asr': 0.944,
+ 'test_ra': 0.052333333333333336,
+ 'train_acc': 0.9998597756410257,
+ 'train_acc_clean_only': 0.99985835694051,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.001580192024509112,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:27:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:27:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:28:05 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.096177577972412 s
+2026-12-23:03:28:14 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.24375989034273465,
+ 'clean_test_loss_avg_over_batch': 0.29879467575987684,
+ 'epoch': 76,
+ 'test_acc': 0.9366,
+ 'test_asr': 0.9505555555555556,
+ 'test_ra': 0.04633333333333333,
+ 'train_acc': 0.9998798076923077,
+ 'train_acc_clean_only': 0.9998988263860785,
+ 'train_asr_bd_only': 0.998,
+ 'train_epoch_loss_avg_over_batch': 0.0015475849620997905,
+ 'train_ra_bd_only': 0.104}
+2026-12-23:03:28:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:28:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:28:39 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.232038021087646 s
+2026-12-23:03:28:47 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.25847679900635084,
+ 'clean_test_loss_avg_over_batch': 0.2965159085402383,
+ 'epoch': 77,
+ 'test_acc': 0.9357,
+ 'test_asr': 0.9472222222222222,
+ 'test_ra': 0.04922222222222222,
+ 'train_acc': 0.9998798076923077,
+ 'train_acc_clean_only': 0.9998785965764234,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0014921432146086143,
+ 'train_ra_bd_only': 0.10240963855421686}
+2026-12-23:03:28:48 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:28:48 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:29:12 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.03294324874878 s
+2026-12-23:03:29:21 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2781713900851532,
+ 'clean_test_loss_avg_over_batch': 0.29602050828405574,
+ 'epoch': 78,
+ 'test_acc': 0.9356,
+ 'test_asr': 0.9432222222222222,
+ 'test_ra': 0.05277777777777778,
+ 'train_acc': 0.9998397435897436,
+ 'train_acc_clean_only': 0.9998381222177256,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0014610936745810203,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:29:22 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:29:22 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:29:46 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.569417476654053 s
+2026-12-23:03:29:54 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26962011613765025,
+ 'clean_test_loss_avg_over_batch': 0.29756680352589754,
+ 'epoch': 79,
+ 'test_acc': 0.9371,
+ 'test_asr': 0.9454444444444444,
+ 'test_ra': 0.05011111111111111,
+ 'train_acc': 0.9998998397435898,
+ 'train_acc_clean_only': 0.9998988284332572,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0014466029353057727,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:29:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:29:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:30:20 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.669976949691772 s
+2026-12-23:03:30:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.24633313247829047,
+ 'clean_test_loss_avg_over_batch': 0.2947551693908776,
+ 'epoch': 80,
+ 'test_acc': 0.9374,
+ 'test_asr': 0.9495555555555556,
+ 'test_ra': 0.04655555555555556,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012250412948047503,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:30:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:30:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:30:53 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.014392137527466 s
+2026-12-23:03:31:01 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26075476451291585,
+ 'clean_test_loss_avg_over_batch': 0.2970176676547603,
+ 'epoch': 81,
+ 'test_acc': 0.9371,
+ 'test_asr': 0.9466666666666667,
+ 'test_ra': 0.049555555555555554,
+ 'train_acc': 0.9998798076923077,
+ 'train_acc_clean_only': 0.9998785916632942,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.001340210432998645,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:31:02 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:31:02 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:31:27 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.653255939483643 s
+2026-12-23:03:31:35 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2737572233546788,
+ 'clean_test_loss_avg_over_batch': 0.2936771405931515,
+ 'epoch': 82,
+ 'test_acc': 0.9375,
+ 'test_asr': 0.9444444444444444,
+ 'test_ra': 0.051666666666666666,
+ 'train_acc': 0.9999198717948717,
+ 'train_acc_clean_only': 0.9999190611088629,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011865199806216436,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:31:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:31:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:32:00 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.059206247329712 s
+2026-12-23:03:32:08 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.25983330329329196,
+ 'clean_test_loss_avg_over_batch': 0.2958518999003911,
+ 'epoch': 83,
+ 'test_acc': 0.9354,
+ 'test_asr': 0.946,
+ 'test_ra': 0.050666666666666665,
+ 'train_acc': 0.9998597756410257,
+ 'train_acc_clean_only': 0.99985835694051,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0013821067264637886,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:32:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:32:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:32:33 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.030749559402466 s
+2026-12-23:03:32:42 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2747878993690853,
+ 'clean_test_loss_avg_over_batch': 0.292881657239757,
+ 'epoch': 84,
+ 'test_acc': 0.9368,
+ 'test_asr': 0.9428888888888889,
+ 'test_ra': 0.05333333333333334,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.001175369761693172,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:32:42 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:32:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:33:07 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.512156009674072 s
+2026-12-23:03:33:15 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26471115219157554,
+ 'clean_test_loss_avg_over_batch': 0.2924482317146244,
+ 'epoch': 85,
+ 'test_acc': 0.9369,
+ 'test_asr': 0.9456666666666667,
+ 'test_ra': 0.050888888888888886,
+ 'train_acc': 0.9999799679487179,
+ 'train_acc_clean_only': 0.9999797656866515,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012119702827662995,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:33:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:33:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:33:40 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.26613998413086 s
+2026-12-23:03:33:49 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.28886783811670375,
+ 'clean_test_loss_avg_over_batch': 0.2948076943807964,
+ 'epoch': 86,
+ 'test_acc': 0.9377,
+ 'test_asr': 0.9404444444444444,
+ 'test_ra': 0.05511111111111111,
+ 'train_acc': 0.9998998397435898,
+ 'train_acc_clean_only': 0.9998988263860785,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011117034615614476,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:33:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:33:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:34:14 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.43614912033081 s
+2026-12-23:03:34:23 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26284074202232377,
+ 'clean_test_loss_avg_over_batch': 0.29520667103838316,
+ 'epoch': 87,
+ 'test_acc': 0.9368,
+ 'test_asr': 0.9462222222222222,
+ 'test_ra': 0.049777777777777775,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011299343755803047,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:34:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:34:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:34:48 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.29285740852356 s
+2026-12-23:03:34:56 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2737884714045155,
+ 'clean_test_loss_avg_over_batch': 0.2910089574141216,
+ 'epoch': 88,
+ 'test_acc': 0.9372,
+ 'test_asr': 0.9434444444444444,
+ 'test_ra': 0.05277777777777778,
+ 'train_acc': 0.9999599358974359,
+ 'train_acc_clean_only': 0.9999595313733028,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011338978767012938,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:34:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:34:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:35:21 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.254201889038086 s
+2026-12-23:03:35:29 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.3040384238087375,
+ 'clean_test_loss_avg_over_batch': 0.29255238807276834,
+ 'epoch': 89,
+ 'test_acc': 0.9376,
+ 'test_asr': 0.9372222222222222,
+ 'test_ra': 0.058333333333333334,
+ 'train_acc': 0.9998798076923077,
+ 'train_acc_clean_only': 0.9998785941199085,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012253528031019065,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:35:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:35:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:35:54 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.271256685256958 s
+2026-12-23:03:36:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2773100991116863,
+ 'clean_test_loss_avg_over_batch': 0.2908264983303939,
+ 'epoch': 90,
+ 'test_acc': 0.9372,
+ 'test_asr': 0.9422222222222222,
+ 'test_ra': 0.05366666666666667,
+ 'train_acc': 0.9999198717948717,
+ 'train_acc_clean_only': 0.9999190676594367,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011564093235975656,
+ 'train_ra_bd_only': 0.1028225806451613}
+2026-12-23:03:36:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:36:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:36:27 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.59668469429016 s
+2026-12-23:03:36:35 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2971091875937623,
+ 'clean_test_loss_avg_over_batch': 0.2930059125764838,
+ 'epoch': 91,
+ 'test_acc': 0.9374,
+ 'test_asr': 0.939,
+ 'test_ra': 0.05688888888888889,
+ 'train_acc': 0.9998998397435898,
+ 'train_acc_clean_only': 0.9998988263860785,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012024078159951247,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:36:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:36:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:37:00 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.31838822364807 s
+2026-12-23:03:37:09 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26833783658090193,
+ 'clean_test_loss_avg_over_batch': 0.2942113280767881,
+ 'epoch': 92,
+ 'test_acc': 0.937,
+ 'test_asr': 0.9442222222222222,
+ 'test_ra': 0.05188888888888889,
+ 'train_acc': 0.9999198717948717,
+ 'train_acc_clean_only': 0.9999190611088629,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011473483740328215,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:37:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:37:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:37:34 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.259270191192627 s
+2026-12-23:03:37:43 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.27807881050861216,
+ 'clean_test_loss_avg_over_batch': 0.29191865166059777,
+ 'epoch': 93,
+ 'test_acc': 0.9373,
+ 'test_asr': 0.9423333333333334,
+ 'test_ra': 0.05355555555555556,
+ 'train_acc': 0.9999599358974359,
+ 'train_acc_clean_only': 0.9999595305544314,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011350094531782163,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:37:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:37:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:38:07 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.88771367073059 s
+2026-12-23:03:38:16 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.26657892067090305,
+ 'clean_test_loss_avg_over_batch': 0.292186644635623,
+ 'epoch': 94,
+ 'test_acc': 0.9371,
+ 'test_asr': 0.9447777777777778,
+ 'test_ra': 0.051444444444444445,
+ 'train_acc': 0.9999198717948717,
+ 'train_acc_clean_only': 0.9999190611088629,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012265340353433902,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:38:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:38:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:38:40 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.768633127212524 s
+2026-12-23:03:38:49 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2722288913578844,
+ 'clean_test_loss_avg_over_batch': 0.2908184830618056,
+ 'epoch': 95,
+ 'test_acc': 0.9377,
+ 'test_asr': 0.9431111111111111,
+ 'test_ra': 0.05322222222222222,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011000642648492105,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:38:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:38:50 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:39:14 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.19827151298523 s
+2026-12-23:03:39:22 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.284094749503887,
+ 'clean_test_loss_avg_over_batch': 0.2899340076631383,
+ 'epoch': 96,
+ 'test_acc': 0.9374,
+ 'test_asr': 0.941,
+ 'test_ra': 0.055,
+ 'train_acc': 0.9999799679487179,
+ 'train_acc_clean_only': 0.9999797656866515,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011026684075402908,
+ 'train_ra_bd_only': 0.10220440881763528}
+2026-12-23:03:39:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:39:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:39:47 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 24.245037317276 s
+2026-12-23:03:39:55 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.2857671973466034,
+ 'clean_test_loss_avg_over_batch': 0.29069855714900583,
+ 'epoch': 97,
+ 'test_acc': 0.937,
+ 'test_asr': 0.9408888888888889,
+ 'test_ra': 0.05533333333333333,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0010777932496216054,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:39:56 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:39:56 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:40:20 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 23.76468253135681 s
+2026-12-23:03:40:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.29291666877574063,
+ 'clean_test_loss_avg_over_batch': 0.2922742068295992,
+ 'epoch': 98,
+ 'test_acc': 0.9373,
+ 'test_asr': 0.9394444444444444,
+ 'test_ra': 0.05633333333333333,
+ 'train_acc': 0.9999799679487179,
+ 'train_acc_clean_only': 0.9999797652772157,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0010120693856898026,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:40:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:40:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:40:51 [INFO    ] [trainer_cls.py:1800] one epoch training part done, use time = 22.092024326324463 s
+2026-12-23:03:40:58 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'bd_test_loss_avg_over_batch': 0.28112036485592246,
+ 'clean_test_loss_avg_over_batch': 0.2900668550518495,
+ 'epoch': 99,
+ 'test_acc': 0.9373,
+ 'test_asr': 0.9422222222222222,
+ 'test_ra': 0.05377777777777778,
+ 'train_acc': 0.9999399038461538,
+ 'train_acc_clean_only': 0.9999392958316471,
+ 'train_asr_bd_only': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0010752350903856448,
+ 'train_ra_bd_only': 0.102}
+2026-12-23:03:40:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:40:59 [DEBUG   ] [trainer_cls.py:88] return df with np.nan and None converted by str()
+2026-12-23:03:40:59 [INFO    ] [save_load_attack.py:141] saving...
+2026-12-23:03:40:59 [DEBUG   ] [save_load_attack.py:142] location : ./record/blended_p1_s0/attack_result.pt
+2026-12-23:03:40:59 [INFO    ] [save_load_attack.py:149] Saved, folder path: ./record/blended_p1_s0

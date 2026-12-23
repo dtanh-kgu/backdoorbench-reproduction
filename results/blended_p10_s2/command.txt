@@ -1,0 +1,1 @@
+python attack/blended.py --yaml_path ./config/attack/prototype/cifar10.yaml --random_seed 2 --amp True --num_workers 2 --save_folder_name blended_p10_s2 --pratio 0.1

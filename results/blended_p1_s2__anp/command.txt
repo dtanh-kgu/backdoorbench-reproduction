@@ -1,0 +1,1 @@
+python defense/anp.py --result_file blended_p1_s2 --dataset cifar10 --yaml_path ./config/defense/anp/cifar10.yaml --random_seed 2 --num_workers 2

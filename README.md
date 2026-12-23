@@ -6,7 +6,7 @@ Thành viên: Danh Thế Anh (M5125001), Nguyễn Đặng Minh Hoàng (M5125003)
 
 Bài gốc: Wu et al. (2022), *BackdoorBench: A Comprehensive Benchmark of Backdoor Learning*, NeurIPS 2022 Datasets and Benchmarks. Mã gốc: <https://github.com/SCLBD/BackdoorBench>, commit `f02e353`.
 
-> Trạng thái: các lần chạy đầy đủ (seed 0, 1, 2) đang thực hiện; `results/` hiện chỉ có số liệu của bài gốc.
+> Đã chạy đủ seed 0, 1, 2 (75 việc) ngày 23/12/2026 trên Kaggle: 2 GPU Tesla T4, Python 3.13.16, PyTorch 2.11.0, CUDA 13.0.
 
 ## Chạy lại
 
@@ -26,13 +26,15 @@ Script dùng hết số GPU đang có và bỏ qua việc đã xong khi chạy l
 
 | Nội dung | File |
 |---|---|
-| So sánh với bài gốc | `results/summary/summary.csv` |
-| Mở rộng 1: chọn ngưỡng ANP | `results/summary/anp_selection_summary.csv` |
-| Mở rộng 2: độ nhạy của FT (`ft_r01`, `ft_r10`, `ft_lr05`) | `results/summary/summary.csv` |
-| Từng lần chạy | `results/summary/raw.csv` |
+| Bảng 2, Hình 2: so sánh với bài gốc | `results/summary/summary.csv` |
+| Bảng 4: chọn ngưỡng ANP (mở rộng 1) | `results/summary/anp_selection_summary.csv` |
+| Bảng 5: độ nhạy của FT (mở rộng 2: `ft_r01`, `ft`, `ft_r10`, `ft_lr05`) | `results/summary/summary.csv` |
+| Hình 3: quét ngưỡng ANP | `results/summary/anp_sweep.csv` |
+| Mục 3.3: kiểm chứng FP | `results_fp_scope/*/finetune_df.csv` (dòng cuối) |
+| Từng seed | `results/summary/raw.csv` |
 | Số liệu bài gốc | `results/paper_cifar10.csv` |
 
-Mỗi thư mục `results/<cấu hình>_s<seed>/` giữ lệnh đã chạy (`command.txt`), log và CSV do BackdoorBench ghi ra.
+Mỗi thư mục `results/<cấu hình>_s<seed>/` giữ lệnh đã chạy (`command.txt`), log và CSV do BackdoorBench ghi ra. `results/` còn có phiên bản thư viện (`pip_freeze_s*.txt`), phần cứng và thời gian chạy; `logs/` là log đầy đủ của bốn lần chạy trên Kaggle. Để tạo lại các bảng mà không cần GPU: `python aggregate.py results`.
 
 ## Kiểm chứng nguyên nhân FP lệch bài gốc
 
@@ -40,13 +42,20 @@ Mỗi thư mục `results/<cấu hình>_s<seed>/` giữ lệnh đã chạy (`com
 python fp_scope.py --models results --out results_fp_scope   # cần results/*_p10_s0/model.pt
 ```
 
-Mã FP nhánh `v1` chỉ tinh chỉnh `layer4[1].conv2` và `linear`; mã hiện hành tinh chỉnh toàn mạng. Script chỉ đổi phạm vi tinh chỉnh, giữ nguyên phần còn lại.
+Mã FP nhánh `v1` chỉ tinh chỉnh `layer4[1].conv2` và `linear`; mã hiện hành tinh chỉnh toàn mạng. Script chỉ đổi phạm vi tinh chỉnh, giữ nguyên phần còn lại. Kết quả trên mô hình seed 0, ba cách lấy 5% ảnh sạch:
+
+| ASR sau FP (%) | Toàn mạng, seed 0 | Chỉ hai lớp | Bài gốc |
+|---|---|---|---|
+| BadNets 10% | 1,01 | 28,65 ± 9,34 | 57,13 |
+| Blended 10% | 27,90 | 93,35 ± 4,80 | 99,26 |
 
 ## Demo
 
 ```bash
 python demo.py --models results --bb work/BackdoorBench --out demo   # cần mô hình seed 0; chạy được trên CPU
 ```
+
+Video đã dựng: `demo/demo.mp4` (70 giây, đã kéo dài mỗi cảnh so với bản script ghi ra); số liệu từng cảnh: `demo/demo.json`.
 
 ## Khác với mã gốc
 

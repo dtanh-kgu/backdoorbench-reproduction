@@ -1,0 +1,4 @@
+,epoch,batch,train_epoch_loss_avg_over_batch,train_acc,train_acc_clean_only,clean_test_loss_avg_over_batch,bd_test_loss_avg_over_batch,test_acc,test_asr,test_ra
+last,99,10,0.00130224849563092,1.0,1.0,0.2920363131910563,9.904041661156548,0.9171,0.006555555555555556,0.9161111111111111
+valid_max,99,10,0.34560196548700334,1.0,1.0,0.33536562882363796,9.971967511706882,0.9189,0.019777777777777776,0.9171111111111111
+exist_nan_value,False,False,False,False,False,False,False,False,False,False

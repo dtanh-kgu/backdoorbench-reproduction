@@ -1,0 +1,1116 @@
+2026-12-23:03:40:51 [INFO    ] [prototype.py:124] {'amp': True,
+ 'batch_size': 128,
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda:0',
+ 'epochs': 100,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'lr': 0.01,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'prefetch': False,
+ 'random_seed': 0,
+ 'save_folder_name': 'clean_s0',
+ 'save_path': './record/clean_s0',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['attack/prototype.py',
+                   '--yaml_path',
+                   './config/attack/prototype/cifar10.yaml',
+                   '--random_seed',
+                   '0',
+                   '--amp',
+                   'True',
+                   '--num_workers',
+                   '2',
+                   '--save_folder_name',
+                   'clean_s0'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/attack/prototype/cifar10.yaml'}
+2026-12-23:03:40:51 [DEBUG   ] [prototype.py:126] Only INFO or above level log will show in cmd. DEBUG level log only will show in log file.
+2026-12-23:03:40:51 [DEBUG   ] [prototype.py:130] {'git hash': None,
+ 'last 3 log': 'commit f02e3534645f0ee63d6848653062cd6c0d6c400d\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Fri Jul 4 16:28:38 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '\n'
+               'commit b54631eb8884abc4e6c4653a579eddd6161c7ab5\n'
+               'Author: Hongrui CHEN '
+               '<75762846+CHR-ray@users.noreply.github.com>\n'
+               'Date:   Thu Mar 27 15:35:44 2025 +0800\n'
+               '\n'
+               '    Update install.sh\n'
+               '\n'
+               'commit 990c17304ef40b33e5193dd0c6adc964d6f8b077\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Thu Mar 20 10:36:56 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '    \n'
+               '    update web link',
+ 'status': 'HEAD detached at f02e353\n'
+           'Changes not staged for commit:\n'
+           '  (use "git add <file>..." to update what will be committed)\n'
+           '  (use "git restore <file>..." to discard changes in working '
+           'directory)\n'
+           '\tmodified:   defense/anp.py\n'
+           '\tmodified:   defense/clp.py\n'
+           '\tmodified:   defense/fp.py\n'
+           '\tmodified:   defense/ft-sam.py\n'
+           '\tmodified:   defense/ft.py\n'
+           '\tmodified:   utils/save_load_attack.py\n'
+           '\tmodified:   utils/trainer_cls.py\n'
+           '\n'
+           'Untracked files:\n'
+           '  (use "git add <file>..." to include in what will be committed)\n'
+           '\tattack/__pycache__/\n'
+           '\tdata/\n'
+           '\tmodels/__pycache__/\n'
+           '\trecord/badnet_p10_s0/\n'
+           '\trecord/badnet_p1_s0/\n'
+           '\trecord/blended_p10_s0/\n'
+           '\trecord/blended_p1_s0/\n'
+           '\trecord/clean_s0/\n'
+           '\tutils/__pycache__/\n'
+           '\tutils/aggregate_block/__pycache__/\n'
+           '\tutils/bd_img_transform/__pycache__/\n'
+           '\tutils/bd_label_transform/__pycache__/\n'
+           '\n'
+           'no changes added to commit (use "git add" and/or "git commit -a")'}
+2026-12-23:03:40:51 [INFO    ] [prototype.py:185] stage1 start
+2026-12-23:03:40:53 [DEBUG   ] [prototype.py:152] dataset_and_transform_generate done
+2026-12-23:03:40:53 [DEBUG   ] [bd_dataset_v2.py:68] Not DatasetFolder or ImageFolder, so iter through
+2026-12-23:03:40:55 [DEBUG   ] [bd_dataset_v2.py:68] Not DatasetFolder or ImageFolder, so iter through
+2026-12-23:03:40:56 [INFO    ] [prototype.py:211] stage2 start
+2026-12-23:03:40:56 [DEBUG   ] [model_trainer_generate.py:59] image_size ONLY apply for vit!!!
+If you use vit make sure you set the image size!
+2026-12-23:03:40:56 [DEBUG   ] [model_trainer_generate.py:65] Make sure you want PreActResNet18, which is NOT resnet18.
+2026-12-23:03:40:56 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:03:40:56 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:True,self.criterion:CrossEntropyLoss(),self.optimizer:SGD '
+ '(\n'
+ 'Parameter Group 0\n'
+ '    dampening: 0\n'
+ '    differentiable: False\n'
+ '    foreach: None\n'
+ '    fused: None\n'
+ '    initial_lr: 0.01\n'
+ '    lr: 0.01\n'
+ '    maximize: False\n'
+ '    momentum: 0.9\n'
+ '    nesterov: False\n'
+ '    weight_decay: 0.0005\n'
+ "),self.scheduler:{'T_max': 100, 'eta_min': 0.0, 'base_lrs': [0.01], "
+ "'last_epoch': 0, '_step_count': 1, '_is_initial': False, "
+ "'_get_lr_called_within_step': False, '_last_lr': "
+ "[0.01]},self.scaler:{'scale': 65536.0, 'growth_factor': 2.0, "
+ "'backoff_factor': 0.5, 'growth_interval': 2000, '_growth_tracker': 0})")
+2026-12-23:03:41:18 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 21.50998044013977 s
+2026-12-23:03:41:21 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 0,
+ 'test_acc': 0.5771,
+ 'test_correct': 5771,
+ 'test_loss_avg_over_batch': 1.2252251664294471,
+ 'test_loss_sum_over_batch': 96.79278814792633,
+ 'test_total': 10000}
+2026-12-23:03:41:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:41:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:41:44 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.469032049179077 s
+2026-12-23:03:41:47 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 1,
+ 'test_acc': 0.7063,
+ 'test_correct': 7063,
+ 'test_loss_avg_over_batch': 0.8527989070626754,
+ 'test_loss_sum_over_batch': 67.37111365795135,
+ 'test_total': 10000}
+2026-12-23:03:41:47 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:41:47 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:42:10 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.77565312385559 s
+2026-12-23:03:42:13 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 2,
+ 'test_acc': 0.7527,
+ 'test_correct': 7527,
+ 'test_loss_avg_over_batch': 0.7184885491298724,
+ 'test_loss_sum_over_batch': 56.76059538125992,
+ 'test_total': 10000}
+2026-12-23:03:42:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:42:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:42:36 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.541873693466187 s
+2026-12-23:03:42:39 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 3,
+ 'test_acc': 0.7806,
+ 'test_correct': 7806,
+ 'test_loss_avg_over_batch': 0.6478645990166483,
+ 'test_loss_sum_over_batch': 51.181303322315216,
+ 'test_total': 10000}
+2026-12-23:03:42:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:42:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:02 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.50104856491089 s
+2026-12-23:03:43:05 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 4,
+ 'test_acc': 0.7842,
+ 'test_correct': 7842,
+ 'test_loss_avg_over_batch': 0.6719076508962656,
+ 'test_loss_sum_over_batch': 53.08070442080498,
+ 'test_total': 10000}
+2026-12-23:03:43:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:28 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.60536503791809 s
+2026-12-23:03:43:31 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 5,
+ 'test_acc': 0.7803,
+ 'test_correct': 7803,
+ 'test_loss_avg_over_batch': 0.6730997287019899,
+ 'test_loss_sum_over_batch': 53.1748785674572,
+ 'test_total': 10000}
+2026-12-23:03:43:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:53 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.17390537261963 s
+2026-12-23:03:43:57 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 6,
+ 'test_acc': 0.8173,
+ 'test_correct': 8173,
+ 'test_loss_avg_over_batch': 0.5678140592725971,
+ 'test_loss_sum_over_batch': 44.85731068253517,
+ 'test_total': 10000}
+2026-12-23:03:43:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:43:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:44:20 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.79784321784973 s
+2026-12-23:03:44:23 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 7,
+ 'test_acc': 0.8369,
+ 'test_correct': 8369,
+ 'test_loss_avg_over_batch': 0.5039537326444553,
+ 'test_loss_sum_over_batch': 39.81234487891197,
+ 'test_total': 10000}
+2026-12-23:03:44:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:44:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:44:46 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.45325255393982 s
+2026-12-23:03:44:49 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 8,
+ 'test_acc': 0.8502,
+ 'test_correct': 8502,
+ 'test_loss_avg_over_batch': 0.47123052783404723,
+ 'test_loss_sum_over_batch': 37.22721169888973,
+ 'test_total': 10000}
+2026-12-23:03:44:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:44:49 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:45:12 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.569302558898926 s
+2026-12-23:03:45:15 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 9,
+ 'test_acc': 0.8642,
+ 'test_correct': 8642,
+ 'test_loss_avg_over_batch': 0.43069304450403284,
+ 'test_loss_sum_over_batch': 34.024750515818596,
+ 'test_total': 10000}
+2026-12-23:03:45:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:45:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:45:38 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.55157446861267 s
+2026-12-23:03:45:41 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 10,
+ 'test_acc': 0.8671,
+ 'test_correct': 8671,
+ 'test_loss_avg_over_batch': 0.39976533379735824,
+ 'test_loss_sum_over_batch': 31.581461369991302,
+ 'test_total': 10000}
+2026-12-23:03:45:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:45:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:04 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.500198125839233 s
+2026-12-23:03:46:07 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 11,
+ 'test_acc': 0.8301,
+ 'test_correct': 8301,
+ 'test_loss_avg_over_batch': 0.5962472309040118,
+ 'test_loss_sum_over_batch': 47.10353124141693,
+ 'test_total': 10000}
+2026-12-23:03:46:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:30 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.469250679016113 s
+2026-12-23:03:46:33 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 12,
+ 'test_acc': 0.8347,
+ 'test_correct': 8347,
+ 'test_loss_avg_over_batch': 0.5343535138836389,
+ 'test_loss_sum_over_batch': 42.21392759680748,
+ 'test_total': 10000}
+2026-12-23:03:46:33 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:33 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:56 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.47956895828247 s
+2026-12-23:03:46:59 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 13,
+ 'test_acc': 0.8722,
+ 'test_correct': 8722,
+ 'test_loss_avg_over_batch': 0.4177585955284819,
+ 'test_loss_sum_over_batch': 33.00292904675007,
+ 'test_total': 10000}
+2026-12-23:03:46:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:46:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:47:22 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.749890565872192 s
+2026-12-23:03:47:25 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 14,
+ 'test_acc': 0.8737,
+ 'test_correct': 8737,
+ 'test_loss_avg_over_batch': 0.3964448505187336,
+ 'test_loss_sum_over_batch': 31.319143190979958,
+ 'test_total': 10000}
+2026-12-23:03:47:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:47:25 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:47:48 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.8120059967041 s
+2026-12-23:03:47:52 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 15,
+ 'test_acc': 0.8874,
+ 'test_correct': 8874,
+ 'test_loss_avg_over_batch': 0.3657268882269346,
+ 'test_loss_sum_over_batch': 28.892424169927835,
+ 'test_total': 10000}
+2026-12-23:03:47:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:47:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:48:14 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.23542094230652 s
+2026-12-23:03:48:17 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 16,
+ 'test_acc': 0.8881,
+ 'test_correct': 8881,
+ 'test_loss_avg_over_batch': 0.3658461771622489,
+ 'test_loss_sum_over_batch': 28.90184799581766,
+ 'test_total': 10000}
+2026-12-23:03:48:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:48:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:48:39 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.243157863616943 s
+2026-12-23:03:48:43 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 17,
+ 'test_acc': 0.8635,
+ 'test_correct': 8635,
+ 'test_loss_avg_over_batch': 0.4574077553764174,
+ 'test_loss_sum_over_batch': 36.13521267473698,
+ 'test_total': 10000}
+2026-12-23:03:48:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:48:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:49:06 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.608292818069458 s
+2026-12-23:03:49:09 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 18,
+ 'test_acc': 0.8787,
+ 'test_correct': 8787,
+ 'test_loss_avg_over_batch': 0.41306561589995516,
+ 'test_loss_sum_over_batch': 32.63218365609646,
+ 'test_total': 10000}
+2026-12-23:03:49:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:49:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:49:32 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.662817001342773 s
+2026-12-23:03:49:35 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 19,
+ 'test_acc': 0.899,
+ 'test_correct': 8990,
+ 'test_loss_avg_over_batch': 0.32728852916367446,
+ 'test_loss_sum_over_batch': 25.855793803930283,
+ 'test_total': 10000}
+2026-12-23:03:49:35 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:49:35 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:49:57 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.270758152008057 s
+2026-12-23:03:50:01 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 20,
+ 'test_acc': 0.868,
+ 'test_correct': 8680,
+ 'test_loss_avg_over_batch': 0.4653769092092031,
+ 'test_loss_sum_over_batch': 36.764775827527046,
+ 'test_total': 10000}
+2026-12-23:03:50:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:50:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:50:23 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.290582180023193 s
+2026-12-23:03:50:27 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 21,
+ 'test_acc': 0.8868,
+ 'test_correct': 8868,
+ 'test_loss_avg_over_batch': 0.3961772860228261,
+ 'test_loss_sum_over_batch': 31.29800559580326,
+ 'test_total': 10000}
+2026-12-23:03:50:27 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:50:27 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:50:49 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.854791402816772 s
+2026-12-23:03:50:53 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 22,
+ 'test_acc': 0.8975,
+ 'test_correct': 8975,
+ 'test_loss_avg_over_batch': 0.3475703167009957,
+ 'test_loss_sum_over_batch': 27.458055019378662,
+ 'test_total': 10000}
+2026-12-23:03:50:53 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:50:53 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:51:15 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.260953187942505 s
+2026-12-23:03:51:19 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 23,
+ 'test_acc': 0.9007,
+ 'test_correct': 9007,
+ 'test_loss_avg_over_batch': 0.34335799996234195,
+ 'test_loss_sum_over_batch': 27.125281997025013,
+ 'test_total': 10000}
+2026-12-23:03:51:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:51:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:51:41 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.455549716949463 s
+2026-12-23:03:51:44 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 24,
+ 'test_acc': 0.8943,
+ 'test_correct': 8943,
+ 'test_loss_avg_over_batch': 0.3646585569728779,
+ 'test_loss_sum_over_batch': 28.808026000857353,
+ 'test_total': 10000}
+2026-12-23:03:51:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:51:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:52:07 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.30871558189392 s
+2026-12-23:03:52:10 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 25,
+ 'test_acc': 0.8934,
+ 'test_correct': 8934,
+ 'test_loss_avg_over_batch': 0.3866653091545346,
+ 'test_loss_sum_over_batch': 30.546559423208237,
+ 'test_total': 10000}
+2026-12-23:03:52:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:52:10 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:52:32 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.362326622009277 s
+2026-12-23:03:52:36 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 26,
+ 'test_acc': 0.8965,
+ 'test_correct': 8965,
+ 'test_loss_avg_over_batch': 0.37477126962776425,
+ 'test_loss_sum_over_batch': 29.606930300593376,
+ 'test_total': 10000}
+2026-12-23:03:52:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:52:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:52:58 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.200811862945557 s
+2026-12-23:03:53:02 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 27,
+ 'test_acc': 0.9064,
+ 'test_correct': 9064,
+ 'test_loss_avg_over_batch': 0.34654018905343886,
+ 'test_loss_sum_over_batch': 27.376674935221672,
+ 'test_total': 10000}
+2026-12-23:03:53:02 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:53:02 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:53:24 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.691494464874268 s
+2026-12-23:03:53:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 28,
+ 'test_acc': 0.8927,
+ 'test_correct': 8927,
+ 'test_loss_avg_over_batch': 0.39676324947725367,
+ 'test_loss_sum_over_batch': 31.34429670870304,
+ 'test_total': 10000}
+2026-12-23:03:53:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:53:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:53:50 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.50093412399292 s
+2026-12-23:03:53:54 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 29,
+ 'test_acc': 0.9072,
+ 'test_correct': 9072,
+ 'test_loss_avg_over_batch': 0.3434076644951784,
+ 'test_loss_sum_over_batch': 27.129205495119095,
+ 'test_total': 10000}
+2026-12-23:03:53:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:53:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:54:16 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.38430094718933 s
+2026-12-23:03:54:19 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 30,
+ 'test_acc': 0.9062,
+ 'test_correct': 9062,
+ 'test_loss_avg_over_batch': 0.33992825175010705,
+ 'test_loss_sum_over_batch': 26.854331888258457,
+ 'test_total': 10000}
+2026-12-23:03:54:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:54:20 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:54:42 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.546987533569336 s
+2026-12-23:03:54:45 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 31,
+ 'test_acc': 0.9048,
+ 'test_correct': 9048,
+ 'test_loss_avg_over_batch': 0.3550904757237133,
+ 'test_loss_sum_over_batch': 28.052147582173347,
+ 'test_total': 10000}
+2026-12-23:03:54:45 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:54:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:55:07 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.152379512786865 s
+2026-12-23:03:55:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 32,
+ 'test_acc': 0.9097,
+ 'test_correct': 9097,
+ 'test_loss_avg_over_batch': 0.33780503593668154,
+ 'test_loss_sum_over_batch': 26.68659783899784,
+ 'test_total': 10000}
+2026-12-23:03:55:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:55:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:55:33 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.401520490646362 s
+2026-12-23:03:55:37 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 33,
+ 'test_acc': 0.9018,
+ 'test_correct': 9018,
+ 'test_loss_avg_over_batch': 0.3815791570121729,
+ 'test_loss_sum_over_batch': 30.14475340396166,
+ 'test_total': 10000}
+2026-12-23:03:55:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:55:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:55:59 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.673095703125 s
+2026-12-23:03:56:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 34,
+ 'test_acc': 0.907,
+ 'test_correct': 9070,
+ 'test_loss_avg_over_batch': 0.3552900609336322,
+ 'test_loss_sum_over_batch': 28.067914813756943,
+ 'test_total': 10000}
+2026-12-23:03:56:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:56:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:56:25 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.242770671844482 s
+2026-12-23:03:56:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 35,
+ 'test_acc': 0.8997,
+ 'test_correct': 8997,
+ 'test_loss_avg_over_batch': 0.3660436331094066,
+ 'test_loss_sum_over_batch': 28.91744701564312,
+ 'test_total': 10000}
+2026-12-23:03:56:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:56:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:56:51 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.57666778564453 s
+2026-12-23:03:56:54 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 36,
+ 'test_acc': 0.9107,
+ 'test_correct': 9107,
+ 'test_loss_avg_over_batch': 0.3597796811144563,
+ 'test_loss_sum_over_batch': 28.42259480804205,
+ 'test_total': 10000}
+2026-12-23:03:56:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:56:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:57:17 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.327306747436523 s
+2026-12-23:03:57:20 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 37,
+ 'test_acc': 0.9107,
+ 'test_correct': 9107,
+ 'test_loss_avg_over_batch': 0.3707898012067698,
+ 'test_loss_sum_over_batch': 29.292394295334816,
+ 'test_total': 10000}
+2026-12-23:03:57:20 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:57:20 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:57:42 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.027658224105835 s
+2026-12-23:03:57:46 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 38,
+ 'test_acc': 0.9148,
+ 'test_correct': 9148,
+ 'test_loss_avg_over_batch': 0.3404892179407651,
+ 'test_loss_sum_over_batch': 26.898648217320442,
+ 'test_total': 10000}
+2026-12-23:03:57:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:57:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:58:08 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.38808846473694 s
+2026-12-23:03:58:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 39,
+ 'test_acc': 0.9152,
+ 'test_correct': 9152,
+ 'test_loss_avg_over_batch': 0.34203675804258904,
+ 'test_loss_sum_over_batch': 27.020903885364532,
+ 'test_total': 10000}
+2026-12-23:03:58:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:58:12 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:58:34 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.49870467185974 s
+2026-12-23:03:58:37 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 40,
+ 'test_acc': 0.9106,
+ 'test_correct': 9106,
+ 'test_loss_avg_over_batch': 0.36856021213380596,
+ 'test_loss_sum_over_batch': 29.11625675857067,
+ 'test_total': 10000}
+2026-12-23:03:58:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:58:37 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:00 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.59184956550598 s
+2026-12-23:03:59:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 41,
+ 'test_acc': 0.9174,
+ 'test_correct': 9174,
+ 'test_loss_avg_over_batch': 0.35335289088042476,
+ 'test_loss_sum_over_batch': 27.914878379553556,
+ 'test_total': 10000}
+2026-12-23:03:59:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:26 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.359546899795532 s
+2026-12-23:03:59:29 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 42,
+ 'test_acc': 0.9156,
+ 'test_correct': 9156,
+ 'test_loss_avg_over_batch': 0.36150016550776326,
+ 'test_loss_sum_over_batch': 28.558513075113297,
+ 'test_total': 10000}
+2026-12-23:03:59:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:29 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:52 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 22.630879402160645 s
+2026-12-23:03:59:55 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 43,
+ 'test_acc': 0.9174,
+ 'test_correct': 9174,
+ 'test_loss_avg_over_batch': 0.35306443528661247,
+ 'test_loss_sum_over_batch': 27.892090387642384,
+ 'test_total': 10000}
+2026-12-23:03:59:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:03:59:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:00:15 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.05961012840271 s
+2026-12-23:04:00:18 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 44,
+ 'test_acc': 0.9208,
+ 'test_correct': 9208,
+ 'test_loss_avg_over_batch': 0.3509490891725202,
+ 'test_loss_sum_over_batch': 27.724978044629097,
+ 'test_total': 10000}
+2026-12-23:04:00:18 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:00:18 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:00:38 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.02248978614807 s
+2026-12-23:04:00:41 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 45,
+ 'test_acc': 0.9149,
+ 'test_correct': 9149,
+ 'test_loss_avg_over_batch': 0.3765116594260252,
+ 'test_loss_sum_over_batch': 29.74442109465599,
+ 'test_total': 10000}
+2026-12-23:04:00:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:00:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:01 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.022273063659668 s
+2026-12-23:04:01:05 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 46,
+ 'test_acc': 0.9222,
+ 'test_correct': 9222,
+ 'test_loss_avg_over_batch': 0.3401466660861728,
+ 'test_loss_sum_over_batch': 26.871586620807648,
+ 'test_total': 10000}
+2026-12-23:04:01:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:25 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.04977250099182 s
+2026-12-23:04:01:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 47,
+ 'test_acc': 0.9245,
+ 'test_correct': 9245,
+ 'test_loss_avg_over_batch': 0.33907439229609093,
+ 'test_loss_sum_over_batch': 26.786876991391182,
+ 'test_total': 10000}
+2026-12-23:04:01:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:48 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.018675327301025 s
+2026-12-23:04:01:51 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 48,
+ 'test_acc': 0.9229,
+ 'test_correct': 9229,
+ 'test_loss_avg_over_batch': 0.3346657617182671,
+ 'test_loss_sum_over_batch': 26.438595175743103,
+ 'test_total': 10000}
+2026-12-23:04:01:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:01:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:02:11 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.00848913192749 s
+2026-12-23:04:02:14 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 49,
+ 'test_acc': 0.9206,
+ 'test_correct': 9206,
+ 'test_loss_avg_over_batch': 0.3430989509141898,
+ 'test_loss_sum_over_batch': 27.104817122220993,
+ 'test_total': 10000}
+2026-12-23:04:02:14 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:02:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:02:34 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.075316667556763 s
+2026-12-23:04:02:38 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 50,
+ 'test_acc': 0.9202,
+ 'test_correct': 9202,
+ 'test_loss_avg_over_batch': 0.34660263585893414,
+ 'test_loss_sum_over_batch': 27.381608232855797,
+ 'test_total': 10000}
+2026-12-23:04:02:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:02:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:02:58 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.079680919647217 s
+2026-12-23:04:03:01 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 51,
+ 'test_acc': 0.9197,
+ 'test_correct': 9197,
+ 'test_loss_avg_over_batch': 0.350164036018939,
+ 'test_loss_sum_over_batch': 27.662958845496178,
+ 'test_total': 10000}
+2026-12-23:04:03:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:03:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:03:21 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.032176971435547 s
+2026-12-23:04:03:24 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 52,
+ 'test_acc': 0.926,
+ 'test_correct': 9260,
+ 'test_loss_avg_over_batch': 0.3394513991248759,
+ 'test_loss_sum_over_batch': 26.816660530865192,
+ 'test_total': 10000}
+2026-12-23:04:03:24 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:03:24 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:03:44 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.09249472618103 s
+2026-12-23:04:03:48 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 53,
+ 'test_acc': 0.9206,
+ 'test_correct': 9206,
+ 'test_loss_avg_over_batch': 0.3584568440159665,
+ 'test_loss_sum_over_batch': 28.318090677261353,
+ 'test_total': 10000}
+2026-12-23:04:03:48 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:03:48 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:08 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.0730299949646 s
+2026-12-23:04:04:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 54,
+ 'test_acc': 0.9297,
+ 'test_correct': 9297,
+ 'test_loss_avg_over_batch': 0.32300005183566977,
+ 'test_loss_sum_over_batch': 25.51700409501791,
+ 'test_total': 10000}
+2026-12-23:04:04:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:31 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.082942724227905 s
+2026-12-23:04:04:34 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 55,
+ 'test_acc': 0.9238,
+ 'test_correct': 9238,
+ 'test_loss_avg_over_batch': 0.36645706450637383,
+ 'test_loss_sum_over_batch': 28.950108096003532,
+ 'test_total': 10000}
+2026-12-23:04:04:34 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:34 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:54 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.0471510887146 s
+2026-12-23:04:04:58 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 56,
+ 'test_acc': 0.9308,
+ 'test_correct': 9308,
+ 'test_loss_avg_over_batch': 0.3200808988907669,
+ 'test_loss_sum_over_batch': 25.286391012370586,
+ 'test_total': 10000}
+2026-12-23:04:04:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:04:58 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:05:18 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.038825035095215 s
+2026-12-23:04:05:21 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 57,
+ 'test_acc': 0.9293,
+ 'test_correct': 9293,
+ 'test_loss_avg_over_batch': 0.332543864468985,
+ 'test_loss_sum_over_batch': 26.270965293049812,
+ 'test_total': 10000}
+2026-12-23:04:05:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:05:21 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:05:41 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.06583523750305 s
+2026-12-23:04:05:44 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 58,
+ 'test_acc': 0.9335,
+ 'test_correct': 9335,
+ 'test_loss_avg_over_batch': 0.3216268184441554,
+ 'test_loss_sum_over_batch': 25.40851865708828,
+ 'test_total': 10000}
+2026-12-23:04:05:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:05:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:04 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.041942596435547 s
+2026-12-23:04:06:07 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 59,
+ 'test_acc': 0.931,
+ 'test_correct': 9310,
+ 'test_loss_avg_over_batch': 0.311640969465805,
+ 'test_loss_sum_over_batch': 24.619636587798595,
+ 'test_total': 10000}
+2026-12-23:04:06:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:08 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:28 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.02583408355713 s
+2026-12-23:04:06:31 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 60,
+ 'test_acc': 0.9319,
+ 'test_correct': 9319,
+ 'test_loss_avg_over_batch': 0.31342827241066135,
+ 'test_loss_sum_over_batch': 24.760833520442247,
+ 'test_total': 10000}
+2026-12-23:04:06:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:31 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:51 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.98076891899109 s
+2026-12-23:04:06:54 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 61,
+ 'test_acc': 0.9348,
+ 'test_correct': 9348,
+ 'test_loss_avg_over_batch': 0.3104797065069404,
+ 'test_loss_sum_over_batch': 24.52789681404829,
+ 'test_total': 10000}
+2026-12-23:04:06:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:06:54 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:07:14 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.987168312072754 s
+2026-12-23:04:07:17 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 62,
+ 'test_acc': 0.9325,
+ 'test_correct': 9325,
+ 'test_loss_avg_over_batch': 0.3079409996354127,
+ 'test_loss_sum_over_batch': 24.327338971197605,
+ 'test_total': 10000}
+2026-12-23:04:07:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:07:17 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:07:37 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.03226661682129 s
+2026-12-23:04:07:40 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 63,
+ 'test_acc': 0.9342,
+ 'test_correct': 9342,
+ 'test_loss_avg_over_batch': 0.30463381752937657,
+ 'test_loss_sum_over_batch': 24.066071584820747,
+ 'test_total': 10000}
+2026-12-23:04:07:40 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:07:41 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:02 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 21.175554752349854 s
+2026-12-23:04:08:05 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 64,
+ 'test_acc': 0.9357,
+ 'test_correct': 9357,
+ 'test_loss_avg_over_batch': 0.305601279192333,
+ 'test_loss_sum_over_batch': 24.142501056194305,
+ 'test_total': 10000}
+2026-12-23:04:08:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:25 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.02782940864563 s
+2026-12-23:04:08:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 65,
+ 'test_acc': 0.9349,
+ 'test_correct': 9349,
+ 'test_loss_avg_over_batch': 0.30404126285752164,
+ 'test_loss_sum_over_batch': 24.01925976574421,
+ 'test_total': 10000}
+2026-12-23:04:08:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:48 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.026798248291016 s
+2026-12-23:04:08:51 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 66,
+ 'test_acc': 0.9344,
+ 'test_correct': 9344,
+ 'test_loss_avg_over_batch': 0.30552116592850864,
+ 'test_loss_sum_over_batch': 24.136172108352184,
+ 'test_total': 10000}
+2026-12-23:04:08:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:08:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:09:11 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.02866220474243 s
+2026-12-23:04:09:15 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 67,
+ 'test_acc': 0.9351,
+ 'test_correct': 9351,
+ 'test_loss_avg_over_batch': 0.3045013858170449,
+ 'test_loss_sum_over_batch': 24.055609479546547,
+ 'test_total': 10000}
+2026-12-23:04:09:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:09:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:09:35 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.01831603050232 s
+2026-12-23:04:09:38 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 68,
+ 'test_acc': 0.9343,
+ 'test_correct': 9343,
+ 'test_loss_avg_over_batch': 0.3001472628852235,
+ 'test_loss_sum_over_batch': 23.711633767932653,
+ 'test_total': 10000}
+2026-12-23:04:09:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:09:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:09:58 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.978548765182495 s
+2026-12-23:04:10:01 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 69,
+ 'test_acc': 0.9348,
+ 'test_correct': 9348,
+ 'test_loss_avg_over_batch': 0.29489691126384315,
+ 'test_loss_sum_over_batch': 23.296855989843607,
+ 'test_total': 10000}
+2026-12-23:04:10:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:10:01 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:10:21 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.977041244506836 s
+2026-12-23:04:10:24 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 70,
+ 'test_acc': 0.9365,
+ 'test_correct': 9365,
+ 'test_loss_avg_over_batch': 0.29505100657668293,
+ 'test_loss_sum_over_batch': 23.309029519557953,
+ 'test_total': 10000}
+2026-12-23:04:10:24 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:10:24 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:10:44 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.99195098876953 s
+2026-12-23:04:10:47 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 71,
+ 'test_acc': 0.9362,
+ 'test_correct': 9362,
+ 'test_loss_avg_over_batch': 0.28879941872592213,
+ 'test_loss_sum_over_batch': 22.81515407934785,
+ 'test_total': 10000}
+2026-12-23:04:10:47 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:10:48 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:07 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.958345413208008 s
+2026-12-23:04:11:11 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 72,
+ 'test_acc': 0.9369,
+ 'test_correct': 9369,
+ 'test_loss_avg_over_batch': 0.28870698677588114,
+ 'test_loss_sum_over_batch': 22.80785195529461,
+ 'test_total': 10000}
+2026-12-23:04:11:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:11 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:31 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.990869522094727 s
+2026-12-23:04:11:34 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 73,
+ 'test_acc': 0.9367,
+ 'test_correct': 9367,
+ 'test_loss_avg_over_batch': 0.2913154215092146,
+ 'test_loss_sum_over_batch': 23.013918299227953,
+ 'test_total': 10000}
+2026-12-23:04:11:34 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:34 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:54 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.981515645980835 s
+2026-12-23:04:11:57 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 74,
+ 'test_acc': 0.9365,
+ 'test_correct': 9365,
+ 'test_loss_avg_over_batch': 0.28898070804491827,
+ 'test_loss_sum_over_batch': 22.829475935548544,
+ 'test_total': 10000}
+2026-12-23:04:11:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:11:57 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:12:17 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.957797288894653 s
+2026-12-23:04:12:20 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 75,
+ 'test_acc': 0.9358,
+ 'test_correct': 9358,
+ 'test_loss_avg_over_batch': 0.2914667744425279,
+ 'test_loss_sum_over_batch': 23.0258751809597,
+ 'test_total': 10000}
+2026-12-23:04:12:20 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:12:20 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:12:40 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.953089237213135 s
+2026-12-23:04:12:43 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 76,
+ 'test_acc': 0.9362,
+ 'test_correct': 9362,
+ 'test_loss_avg_over_batch': 0.28696868714841106,
+ 'test_loss_sum_over_batch': 22.670526284724474,
+ 'test_total': 10000}
+2026-12-23:04:12:43 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:12:44 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:03 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.951725006103516 s
+2026-12-23:04:13:07 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 77,
+ 'test_acc': 0.937,
+ 'test_correct': 9370,
+ 'test_loss_avg_over_batch': 0.2857958398570743,
+ 'test_loss_sum_over_batch': 22.577871348708868,
+ 'test_total': 10000}
+2026-12-23:04:13:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:07 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:27 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.96899962425232 s
+2026-12-23:04:13:30 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 78,
+ 'test_acc': 0.9375,
+ 'test_correct': 9375,
+ 'test_loss_avg_over_batch': 0.2824520289520674,
+ 'test_loss_sum_over_batch': 22.313710287213326,
+ 'test_total': 10000}
+2026-12-23:04:13:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:30 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:50 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.985153913497925 s
+2026-12-23:04:13:53 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 79,
+ 'test_acc': 0.9375,
+ 'test_correct': 9375,
+ 'test_loss_avg_over_batch': 0.2823992428853165,
+ 'test_loss_sum_over_batch': 22.30954018794,
+ 'test_total': 10000}
+2026-12-23:04:13:53 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:13:53 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:14:13 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.97292971611023 s
+2026-12-23:04:14:16 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 80,
+ 'test_acc': 0.9368,
+ 'test_correct': 9368,
+ 'test_loss_avg_over_batch': 0.28394537242247336,
+ 'test_loss_sum_over_batch': 22.431684421375394,
+ 'test_total': 10000}
+2026-12-23:04:14:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:14:16 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:14:36 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.946006059646606 s
+2026-12-23:04:14:39 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 81,
+ 'test_acc': 0.9385,
+ 'test_correct': 9385,
+ 'test_loss_avg_over_batch': 0.2824295826161964,
+ 'test_loss_sum_over_batch': 22.311937026679516,
+ 'test_total': 10000}
+2026-12-23:04:14:39 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:14:40 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:14:59 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.9426372051239 s
+2026-12-23:04:15:03 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 82,
+ 'test_acc': 0.9383,
+ 'test_correct': 9383,
+ 'test_loss_avg_over_batch': 0.2809276183760619,
+ 'test_loss_sum_over_batch': 22.19328185170889,
+ 'test_total': 10000}
+2026-12-23:04:15:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:15:03 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:15:23 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.957573413848877 s
+2026-12-23:04:15:26 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 83,
+ 'test_acc': 0.9388,
+ 'test_correct': 9388,
+ 'test_loss_avg_over_batch': 0.2823576297186598,
+ 'test_loss_sum_over_batch': 22.306252747774124,
+ 'test_total': 10000}
+2026-12-23:04:15:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:15:26 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:15:47 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.945000171661377 s
+2026-12-23:04:15:50 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 84,
+ 'test_acc': 0.9387,
+ 'test_correct': 9387,
+ 'test_loss_avg_over_batch': 0.279021809797121,
+ 'test_loss_sum_over_batch': 22.04272297397256,
+ 'test_total': 10000}
+2026-12-23:04:15:50 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:15:50 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:16:10 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.961482286453247 s
+2026-12-23:04:16:13 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 85,
+ 'test_acc': 0.9378,
+ 'test_correct': 9378,
+ 'test_loss_avg_over_batch': 0.2804595099974282,
+ 'test_loss_sum_over_batch': 22.15630128979683,
+ 'test_total': 10000}
+2026-12-23:04:16:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:16:13 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:16:33 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.010576009750366 s
+2026-12-23:04:16:36 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 86,
+ 'test_acc': 0.9389,
+ 'test_correct': 9389,
+ 'test_loss_avg_over_batch': 0.27988518067175827,
+ 'test_loss_sum_over_batch': 22.110929273068905,
+ 'test_total': 10000}
+2026-12-23:04:16:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:16:36 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:16:56 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.989141702651978 s
+2026-12-23:04:16:59 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 87,
+ 'test_acc': 0.9377,
+ 'test_correct': 9377,
+ 'test_loss_avg_over_batch': 0.2778775701417199,
+ 'test_loss_sum_over_batch': 21.95232804119587,
+ 'test_total': 10000}
+2026-12-23:04:16:59 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:17:00 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:17:19 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.978103637695312 s
+2026-12-23:04:17:23 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 88,
+ 'test_acc': 0.9387,
+ 'test_correct': 9387,
+ 'test_loss_avg_over_batch': 0.27921573086818563,
+ 'test_loss_sum_over_batch': 22.058042738586664,
+ 'test_total': 10000}
+2026-12-23:04:17:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:17:23 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:17:43 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 20.00014352798462 s
+2026-12-23:04:17:46 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 89,
+ 'test_acc': 0.9383,
+ 'test_correct': 9383,
+ 'test_loss_avg_over_batch': 0.27877835278646856,
+ 'test_loss_sum_over_batch': 22.023489870131016,
+ 'test_total': 10000}
+2026-12-23:04:17:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:17:46 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:06 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.95309829711914 s
+2026-12-23:04:18:09 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 90,
+ 'test_acc': 0.9373,
+ 'test_correct': 9373,
+ 'test_loss_avg_over_batch': 0.27691057494169546,
+ 'test_loss_sum_over_batch': 21.875935420393944,
+ 'test_total': 10000}
+2026-12-23:04:18:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:09 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:29 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.955987215042114 s
+2026-12-23:04:18:32 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 91,
+ 'test_acc': 0.9387,
+ 'test_correct': 9387,
+ 'test_loss_avg_over_batch': 0.27970822386537925,
+ 'test_loss_sum_over_batch': 22.09694968536496,
+ 'test_total': 10000}
+2026-12-23:04:18:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:32 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:52 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.978471279144287 s
+2026-12-23:04:18:55 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 92,
+ 'test_acc': 0.9376,
+ 'test_correct': 9376,
+ 'test_loss_avg_over_batch': 0.2783041165410718,
+ 'test_loss_sum_over_batch': 21.98602520674467,
+ 'test_total': 10000}
+2026-12-23:04:18:55 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:18:56 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:19:15 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.96620225906372 s
+2026-12-23:04:19:19 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 93,
+ 'test_acc': 0.938,
+ 'test_correct': 9380,
+ 'test_loss_avg_over_batch': 0.2779601398336736,
+ 'test_loss_sum_over_batch': 21.958851046860218,
+ 'test_total': 10000}
+2026-12-23:04:19:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:19:19 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:19:39 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.956140518188477 s
+2026-12-23:04:19:42 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 94,
+ 'test_acc': 0.9381,
+ 'test_correct': 9381,
+ 'test_loss_avg_over_batch': 0.27964831332239926,
+ 'test_loss_sum_over_batch': 22.09221675246954,
+ 'test_total': 10000}
+2026-12-23:04:19:42 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:19:42 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:02 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.945735454559326 s
+2026-12-23:04:20:05 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 95,
+ 'test_acc': 0.9376,
+ 'test_correct': 9376,
+ 'test_loss_avg_over_batch': 0.279654392147366,
+ 'test_loss_sum_over_batch': 22.092696979641914,
+ 'test_total': 10000}
+2026-12-23:04:20:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:05 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:25 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.994986534118652 s
+2026-12-23:04:20:28 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 96,
+ 'test_acc': 0.9375,
+ 'test_correct': 9375,
+ 'test_loss_avg_over_batch': 0.27862694057859955,
+ 'test_loss_sum_over_batch': 22.011528305709362,
+ 'test_total': 10000}
+2026-12-23:04:20:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:28 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:48 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.95524835586548 s
+2026-12-23:04:20:51 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 97,
+ 'test_acc': 0.9377,
+ 'test_correct': 9377,
+ 'test_loss_avg_over_batch': 0.2783064843167233,
+ 'test_loss_sum_over_batch': 21.986212261021137,
+ 'test_total': 10000}
+2026-12-23:04:20:51 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:20:52 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:21:11 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.91172695159912 s
+2026-12-23:04:21:15 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 98,
+ 'test_acc': 0.9376,
+ 'test_correct': 9376,
+ 'test_loss_avg_over_batch': 0.2794394153111343,
+ 'test_loss_sum_over_batch': 22.07571380957961,
+ 'test_total': 10000}
+2026-12-23:04:21:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:21:15 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()
+2026-12-23:04:21:34 [INFO    ] [trainer_cls.py:1253] one epoch training part done, use time = 19.96715807914734 s
+2026-12-23:04:21:38 [INFO    ] [trainer_cls.py:65] {'batch': 390,
+ 'epoch': 99,
+ 'test_acc': 0.9384,
+ 'test_correct': 9384,
+ 'test_loss_avg_over_batch': 0.27824027666562723,
+ 'test_loss_sum_over_batch': 21.98098185658455,
+ 'test_total': 10000}
+2026-12-23:04:21:38 [DEBUG   ] [trainer_cls.py:72] return df with np.nan and None converted by str()

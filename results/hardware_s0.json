@@ -1,0 +1,12 @@
+{
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "cpu_count": 4,
+ "commit": "f02e3534645f0ee63d6848653062cd6c0d6c400d",
+ "mode": "full"
+}

@@ -1,0 +1,1 @@
+python attack/prototype.py --yaml_path ./config/attack/prototype/cifar10.yaml --random_seed 1 --amp True --num_workers 2 --save_folder_name clean_s1

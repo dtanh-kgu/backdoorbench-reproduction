@@ -1,0 +1,1 @@
+python defense/clp.py --result_file badnet_p1_s0 --dataset cifar10 --yaml_path ./config/defense/clp/cifar10.yaml --random_seed 0 --num_workers 2

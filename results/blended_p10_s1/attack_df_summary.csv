@@ -1,0 +1,4 @@
+,epoch,batch,train_epoch_loss_avg_over_batch,train_acc,train_acc_clean_only,train_asr_bd_only,train_ra_bd_only,clean_test_loss_avg_over_batch,bd_test_loss_avg_over_batch,test_acc,test_asr,test_ra
+last,99,390,0.001000074910907409,0.9999599358974359,0.9999554843304843,1.0,0.10196314102564102,0.2984140122521527,0.002546209741787709,0.9352,0.9991111111111111,0.0008888888888888889
+valid_max,99,390,1.4349206284070626,0.9999799679487179,0.9999777446420226,1.0,0.20416750150270488,1.3648431497284128,1.0103622179635814,0.9354,1.0,0.154
+exist_nan_value,False,False,False,False,False,False,False,False,False,False,False,False

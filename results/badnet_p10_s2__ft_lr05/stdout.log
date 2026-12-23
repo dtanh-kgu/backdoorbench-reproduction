@@ -1,0 +1,2244 @@
+WARNING:root:save_path MUST have 'record' in its abspath, and data_path in attack result MUST have 'data' in its path
+WARNING:root:save_path MUST have 'record' in its abspath, and data_path in attack result MUST have 'data' in its path
+INFO:root:{'amp': True,
+ 'batch_size': 256,
+ 'checkpoint_load': None,
+ 'checkpoint_save': 'record/badnet_p10_s2/defense/ft/checkpoint/',
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda',
+ 'epochs': 100,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'index': None,
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'log': 'record/badnet_p10_s2/defense/ft/log/',
+ 'lr': 0.05,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'prefetch': False,
+ 'random_seed': 2,
+ 'ratio': 0.05,
+ 'result_file': 'badnet_p10_s2',
+ 'save_path': 'record/badnet_p10_s2/defense/ft/',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['defense/ft.py',
+                   '--result_file',
+                   'badnet_p10_s2',
+                   '--dataset',
+                   'cifar10',
+                   '--yaml_path',
+                   './config/defense/ft/cifar10.yaml',
+                   '--random_seed',
+                   '2',
+                   '--num_workers',
+                   '2',
+                   '--lr',
+                   '0.05'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/defense/ft/cifar10.yaml'}
+2026-12-23:11:43:02 [INFO    ] [ft.py:170] {'amp': True,
+ 'batch_size': 256,
+ 'checkpoint_load': None,
+ 'checkpoint_save': 'record/badnet_p10_s2/defense/ft/checkpoint/',
+ 'client_optimizer': 'sgd',
+ 'dataset': 'cifar10',
+ 'dataset_path': './data/cifar10',
+ 'device': 'cuda',
+ 'epochs': 100,
+ 'frequency_save': 0,
+ 'img_size': (32, 32, 3),
+ 'index': None,
+ 'input_channel': 3,
+ 'input_height': 32,
+ 'input_width': 32,
+ 'log': 'record/badnet_p10_s2/defense/ft/log/',
+ 'lr': 0.05,
+ 'lr_scheduler': 'CosineAnnealingLR',
+ 'model': 'preactresnet18',
+ 'non_blocking': True,
+ 'num_classes': 10,
+ 'num_workers': 2,
+ 'pin_memory': True,
+ 'prefetch': False,
+ 'random_seed': 2,
+ 'ratio': 0.05,
+ 'result_file': 'badnet_p10_s2',
+ 'save_path': 'record/badnet_p10_s2/defense/ft/',
+ 'sgd_momentum': 0.9,
+ 'terminal_info': ['defense/ft.py',
+                   '--result_file',
+                   'badnet_p10_s2',
+                   '--dataset',
+                   'cifar10',
+                   '--yaml_path',
+                   './config/defense/ft/cifar10.yaml',
+                   '--random_seed',
+                   '2',
+                   '--num_workers',
+                   '2',
+                   '--lr',
+                   '0.05'],
+ 'wd': 0.0005,
+ 'yaml_path': './config/defense/ft/cifar10.yaml'}
+INFO:root:{'git hash': None,
+ 'last 3 log': 'commit f02e3534645f0ee63d6848653062cd6c0d6c400d\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Fri Jul 4 16:28:38 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '\n'
+               'commit b54631eb8884abc4e6c4653a579eddd6161c7ab5\n'
+               'Author: Hongrui CHEN '
+               '<75762846+CHR-ray@users.noreply.github.com>\n'
+               'Date:   Thu Mar 27 15:35:44 2025 +0800\n'
+               '\n'
+               '    Update install.sh\n'
+               '\n'
+               'commit 990c17304ef40b33e5193dd0c6adc964d6f8b077\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Thu Mar 20 10:36:56 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '    \n'
+               '    update web link',
+ 'status': 'HEAD detached at f02e353\n'
+           'Changes not staged for commit:\n'
+           '  (use "git add <file>..." to update what will be committed)\n'
+           '  (use "git restore <file>..." to discard changes in working '
+           'directory)\n'
+           '\tmodified:   defense/anp.py\n'
+           '\tmodified:   defense/clp.py\n'
+           '\tmodified:   defense/fp.py\n'
+           '\tmodified:   defense/ft-sam.py\n'
+           '\tmodified:   defense/ft.py\n'
+           '\tmodified:   utils/save_load_attack.py\n'
+           '\tmodified:   utils/trainer_cls.py\n'
+           '\n'
+           'Untracked files:\n'
+           '  (use "git add <file>..." to include in what will be committed)\n'
+           '\tattack/__pycache__/\n'
+           '\tdata/\n'
+           '\tdefense/__pycache__/\n'
+           '\tmodels/__pycache__/\n'
+           '\trecord/badnet_p10_s2/\n'
+           '\trecord/badnet_p1_s2/\n'
+           '\trecord/blended_p10_s2/\n'
+           '\trecord/blended_p1_s2/\n'
+           '\trecord/clean_s2/\n'
+           '\tutils/__pycache__/\n'
+           '\tutils/aggregate_block/__pycache__/\n'
+           '\tutils/bd_img_transform/__pycache__/\n'
+           '\tutils/bd_label_transform/__pycache__/\n'
+           '\tutils/defense_utils/anp/__pycache__/\n'
+           '\tutils/defense_utils/anp/anp_model/__pycache__/\n'
+           '\n'
+           'no changes added to commit (use "git add" and/or "git commit -a")'}
+2026-12-23:11:43:02 [INFO    ] [ft.py:173] {'git hash': None,
+ 'last 3 log': 'commit f02e3534645f0ee63d6848653062cd6c0d6c400d\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Fri Jul 4 16:28:38 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '\n'
+               'commit b54631eb8884abc4e6c4653a579eddd6161c7ab5\n'
+               'Author: Hongrui CHEN '
+               '<75762846+CHR-ray@users.noreply.github.com>\n'
+               'Date:   Thu Mar 27 15:35:44 2025 +0800\n'
+               '\n'
+               '    Update install.sh\n'
+               '\n'
+               'commit 990c17304ef40b33e5193dd0c6adc964d6f8b077\n'
+               'Author: SCLBD <90437772+SCLBD@users.noreply.github.com>\n'
+               'Date:   Thu Mar 20 10:36:56 2025 +0800\n'
+               '\n'
+               '    Update README.md\n'
+               '    \n'
+               '    update web link',
+ 'status': 'HEAD detached at f02e353\n'
+           'Changes not staged for commit:\n'
+           '  (use "git add <file>..." to update what will be committed)\n'
+           '  (use "git restore <file>..." to discard changes in working '
+           'directory)\n'
+           '\tmodified:   defense/anp.py\n'
+           '\tmodified:   defense/clp.py\n'
+           '\tmodified:   defense/fp.py\n'
+           '\tmodified:   defense/ft-sam.py\n'
+           '\tmodified:   defense/ft.py\n'
+           '\tmodified:   utils/save_load_attack.py\n'
+           '\tmodified:   utils/trainer_cls.py\n'
+           '\n'
+           'Untracked files:\n'
+           '  (use "git add <file>..." to include in what will be committed)\n'
+           '\tattack/__pycache__/\n'
+           '\tdata/\n'
+           '\tdefense/__pycache__/\n'
+           '\tmodels/__pycache__/\n'
+           '\trecord/badnet_p10_s2/\n'
+           '\trecord/badnet_p1_s2/\n'
+           '\trecord/blended_p10_s2/\n'
+           '\trecord/blended_p1_s2/\n'
+           '\trecord/clean_s2/\n'
+           '\tutils/__pycache__/\n'
+           '\tutils/aggregate_block/__pycache__/\n'
+           '\tutils/bd_img_transform/__pycache__/\n'
+           '\tutils/bd_label_transform/__pycache__/\n'
+           '\tutils/defense_utils/anp/__pycache__/\n'
+           '\tutils/defense_utils/anp/anp_model/__pycache__/\n'
+           '\n'
+           'no changes added to commit (use "git add" and/or "git commit -a")'}
+INFO:root:save file format is .png
+2026-12-23:11:43:02 [INFO    ] [bd_dataset_v2.py:133] save file format is .png
+INFO:root:Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+2026-12-23:11:43:02 [INFO    ] [trainer_cls.py:972] Do NOT set the settings/parameters attr manually after you start training!
+You may break the relationship between them.
+loading...
+loading...
+INFO:root:('epoch_now:0, '
+ 'batch_now:0self.amp:True,self.criterion:CrossEntropyLoss(),self.optimizer:SGD '
+ '(\n'
+ 'Parameter Group 0\n'
+ '    dampening: 0\n'
+ '    differentiable: False\n'
+ '    foreach: None\n'
+ '    fused: None\n'
+ '    initial_lr: 0.05\n'
+ '    lr: 0.05\n'
+ '    maximize: False\n'
+ '    momentum: 0.9\n'
+ '    nesterov: False\n'
+ '    weight_decay: 0.0005\n'
+ "),self.scheduler:{'T_max': 100, 'eta_min': 0.0, 'base_lrs': [0.05], "
+ "'last_epoch': 0, '_step_count': 1, '_is_initial': False, "
+ "'_get_lr_called_within_step': False, '_last_lr': "
+ "[0.05]},self.scaler:{'scale': 65536.0, 'growth_factor': 2.0, "
+ "'backoff_factor': 0.5, 'growth_interval': 2000, '_growth_tracker': 0})")
+2026-12-23:11:43:02 [INFO    ] [trainer_cls.py:1030] ('epoch_now:0, '
+ 'batch_now:0self.amp:True,self.criterion:CrossEntropyLoss(),self.optimizer:SGD '
+ '(\n'
+ 'Parameter Group 0\n'
+ '    dampening: 0\n'
+ '    differentiable: False\n'
+ '    foreach: None\n'
+ '    fused: None\n'
+ '    initial_lr: 0.05\n'
+ '    lr: 0.05\n'
+ '    maximize: False\n'
+ '    momentum: 0.9\n'
+ '    nesterov: False\n'
+ '    weight_decay: 0.0005\n'
+ "),self.scheduler:{'T_max': 100, 'eta_min': 0.0, 'base_lrs': [0.05], "
+ "'last_epoch': 0, '_step_count': 1, '_is_initial': False, "
+ "'_get_lr_called_within_step': False, '_last_lr': "
+ "[0.05]},self.scaler:{'scale': 65536.0, 'growth_factor': 2.0, "
+ "'backoff_factor': 0.5, 'growth_interval': 2000, '_growth_tracker': 0})")
+INFO:root:one epoch training part done, use time = 2.006164073944092 s
+2026-12-23:11:43:04 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 2.006164073944092 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 55.74313078986274,
+ 'clean_test_loss_avg_over_batch': 117.51924343109131,
+ 'epoch': 0,
+ 'test_acc': 0.1468,
+ 'test_asr': 0.08466666666666667,
+ 'test_ra': 0.11133333333333334,
+ 'train_acc': 0.8364,
+ 'train_epoch_loss_avg_over_batch': 0.8046095181256533}
+2026-12-23:11:43:12 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 55.74313078986274,
+ 'clean_test_loss_avg_over_batch': 117.51924343109131,
+ 'epoch': 0,
+ 'test_acc': 0.1468,
+ 'test_asr': 0.08466666666666667,
+ 'test_ra': 0.11133333333333334,
+ 'train_acc': 0.8364,
+ 'train_epoch_loss_avg_over_batch': 0.8046095181256533}
+INFO:root:one epoch training part done, use time = 1.1622493267059326 s
+2026-12-23:11:43:14 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1622493267059326 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 23.215614901648628,
+ 'clean_test_loss_avg_over_batch': 22.632498836517335,
+ 'epoch': 1,
+ 'test_acc': 0.1988,
+ 'test_asr': 0.11155555555555556,
+ 'test_ra': 0.19033333333333333,
+ 'train_acc': 0.5624,
+ 'train_epoch_loss_avg_over_batch': 1.3613369107246398}
+2026-12-23:11:43:22 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 23.215614901648628,
+ 'clean_test_loss_avg_over_batch': 22.632498836517335,
+ 'epoch': 1,
+ 'test_acc': 0.1988,
+ 'test_asr': 0.11155555555555556,
+ 'test_ra': 0.19033333333333333,
+ 'train_acc': 0.5624,
+ 'train_epoch_loss_avg_over_batch': 1.3613369107246398}
+INFO:root:one epoch training part done, use time = 1.1415541172027588 s
+2026-12-23:11:43:24 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1415541172027588 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.892731573846605,
+ 'clean_test_loss_avg_over_batch': 2.440998595952988,
+ 'epoch': 2,
+ 'test_acc': 0.5356,
+ 'test_asr': 0.0961111111111111,
+ 'test_ra': 0.5055555555555555,
+ 'train_acc': 0.6316,
+ 'train_epoch_loss_avg_over_batch': 1.0433641791343689}
+2026-12-23:11:43:32 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.892731573846605,
+ 'clean_test_loss_avg_over_batch': 2.440998595952988,
+ 'epoch': 2,
+ 'test_acc': 0.5356,
+ 'test_asr': 0.0961111111111111,
+ 'test_ra': 0.5055555555555555,
+ 'train_acc': 0.6316,
+ 'train_epoch_loss_avg_over_batch': 1.0433641791343689}
+INFO:root:one epoch training part done, use time = 1.1787481307983398 s
+2026-12-23:11:43:34 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1787481307983398 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.064642363124424,
+ 'clean_test_loss_avg_over_batch': 1.786718988418579,
+ 'epoch': 3,
+ 'test_acc': 0.5349,
+ 'test_asr': 0.04733333333333333,
+ 'test_ra': 0.52,
+ 'train_acc': 0.7168,
+ 'train_epoch_loss_avg_over_batch': 0.8113017976284027}
+2026-12-23:11:43:43 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.064642363124424,
+ 'clean_test_loss_avg_over_batch': 1.786718988418579,
+ 'epoch': 3,
+ 'test_acc': 0.5349,
+ 'test_asr': 0.04733333333333333,
+ 'test_ra': 0.52,
+ 'train_acc': 0.7168,
+ 'train_epoch_loss_avg_over_batch': 0.8113017976284027}
+INFO:root:one epoch training part done, use time = 1.1772410869598389 s
+2026-12-23:11:43:44 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1772410869598389 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 5.0962422953711615,
+ 'clean_test_loss_avg_over_batch': 1.1281637609004975,
+ 'epoch': 4,
+ 'test_acc': 0.6443,
+ 'test_asr': 0.09288888888888888,
+ 'test_ra': 0.6135555555555555,
+ 'train_acc': 0.794,
+ 'train_epoch_loss_avg_over_batch': 0.6180067539215088}
+2026-12-23:11:43:53 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 5.0962422953711615,
+ 'clean_test_loss_avg_over_batch': 1.1281637609004975,
+ 'epoch': 4,
+ 'test_acc': 0.6443,
+ 'test_asr': 0.09288888888888888,
+ 'test_ra': 0.6135555555555555,
+ 'train_acc': 0.794,
+ 'train_epoch_loss_avg_over_batch': 0.6180067539215088}
+INFO:root:one epoch training part done, use time = 1.1718621253967285 s
+2026-12-23:11:43:54 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1718621253967285 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.076509674390157,
+ 'clean_test_loss_avg_over_batch': 0.8102880194783211,
+ 'epoch': 5,
+ 'test_acc': 0.7364,
+ 'test_asr': 0.03788888888888889,
+ 'test_ra': 0.729,
+ 'train_acc': 0.8288,
+ 'train_epoch_loss_avg_over_batch': 0.47907599806785583}
+2026-12-23:11:44:03 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.076509674390157,
+ 'clean_test_loss_avg_over_batch': 0.8102880194783211,
+ 'epoch': 5,
+ 'test_acc': 0.7364,
+ 'test_asr': 0.03788888888888889,
+ 'test_ra': 0.729,
+ 'train_acc': 0.8288,
+ 'train_epoch_loss_avg_over_batch': 0.47907599806785583}
+INFO:root:one epoch training part done, use time = 1.1998889446258545 s
+2026-12-23:11:44:05 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1998889446258545 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.269540548324585,
+ 'clean_test_loss_avg_over_batch': 0.9393815025687218,
+ 'epoch': 6,
+ 'test_acc': 0.7114,
+ 'test_asr': 0.008777777777777778,
+ 'test_ra': 0.7241111111111111,
+ 'train_acc': 0.8644,
+ 'train_epoch_loss_avg_over_batch': 0.37837154865264894}
+2026-12-23:11:44:13 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.269540548324585,
+ 'clean_test_loss_avg_over_batch': 0.9393815025687218,
+ 'epoch': 6,
+ 'test_acc': 0.7114,
+ 'test_asr': 0.008777777777777778,
+ 'test_ra': 0.7241111111111111,
+ 'train_acc': 0.8644,
+ 'train_epoch_loss_avg_over_batch': 0.37837154865264894}
+INFO:root:one epoch training part done, use time = 1.1462445259094238 s
+2026-12-23:11:44:15 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1462445259094238 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.602874543931749,
+ 'clean_test_loss_avg_over_batch': 0.7686702370643616,
+ 'epoch': 7,
+ 'test_acc': 0.7496,
+ 'test_asr': 0.026444444444444444,
+ 'test_ra': 0.7456666666666667,
+ 'train_acc': 0.886,
+ 'train_epoch_loss_avg_over_batch': 0.3337991535663605}
+2026-12-23:11:44:23 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 7.602874543931749,
+ 'clean_test_loss_avg_over_batch': 0.7686702370643616,
+ 'epoch': 7,
+ 'test_acc': 0.7496,
+ 'test_asr': 0.026444444444444444,
+ 'test_ra': 0.7456666666666667,
+ 'train_acc': 0.886,
+ 'train_epoch_loss_avg_over_batch': 0.3337991535663605}
+INFO:root:one epoch training part done, use time = 1.1443469524383545 s
+2026-12-23:11:44:25 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1443469524383545 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 8.231565846337212,
+ 'clean_test_loss_avg_over_batch': 0.8766521096229554,
+ 'epoch': 8,
+ 'test_acc': 0.7302,
+ 'test_asr': 0.019666666666666666,
+ 'test_ra': 0.7276666666666667,
+ 'train_acc': 0.8888,
+ 'train_epoch_loss_avg_over_batch': 0.3017218828201294}
+2026-12-23:11:44:34 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 8.231565846337212,
+ 'clean_test_loss_avg_over_batch': 0.8766521096229554,
+ 'epoch': 8,
+ 'test_acc': 0.7302,
+ 'test_asr': 0.019666666666666666,
+ 'test_ra': 0.7276666666666667,
+ 'train_acc': 0.8888,
+ 'train_epoch_loss_avg_over_batch': 0.3017218828201294}
+INFO:root:one epoch training part done, use time = 1.1796882152557373 s
+2026-12-23:11:44:35 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1796882152557373 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.278770605723063,
+ 'clean_test_loss_avg_over_batch': 1.0829343691468238,
+ 'epoch': 9,
+ 'test_acc': 0.7253,
+ 'test_asr': 0.04455555555555556,
+ 'test_ra': 0.7142222222222222,
+ 'train_acc': 0.9092,
+ 'train_epoch_loss_avg_over_batch': 0.2552355840802193}
+2026-12-23:11:44:44 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.278770605723063,
+ 'clean_test_loss_avg_over_batch': 1.0829343691468238,
+ 'epoch': 9,
+ 'test_acc': 0.7253,
+ 'test_asr': 0.04455555555555556,
+ 'test_ra': 0.7142222222222222,
+ 'train_acc': 0.9092,
+ 'train_epoch_loss_avg_over_batch': 0.2552355840802193}
+INFO:root:one epoch training part done, use time = 1.177511215209961 s
+2026-12-23:11:44:45 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.177511215209961 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 8.367452038658989,
+ 'clean_test_loss_avg_over_batch': 0.873864808678627,
+ 'epoch': 10,
+ 'test_acc': 0.7635,
+ 'test_asr': 0.04522222222222222,
+ 'test_ra': 0.7522222222222222,
+ 'train_acc': 0.906,
+ 'train_epoch_loss_avg_over_batch': 0.25545485615730285}
+2026-12-23:11:44:54 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 8.367452038658989,
+ 'clean_test_loss_avg_over_batch': 0.873864808678627,
+ 'epoch': 10,
+ 'test_acc': 0.7635,
+ 'test_asr': 0.04522222222222222,
+ 'test_ra': 0.7522222222222222,
+ 'train_acc': 0.906,
+ 'train_epoch_loss_avg_over_batch': 0.25545485615730285}
+INFO:root:one epoch training part done, use time = 1.1643474102020264 s
+2026-12-23:11:44:55 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1643474102020264 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.700409200456408,
+ 'clean_test_loss_avg_over_batch': 0.8757712982594967,
+ 'epoch': 11,
+ 'test_acc': 0.7577,
+ 'test_asr': 0.01911111111111111,
+ 'test_ra': 0.7694444444444445,
+ 'train_acc': 0.9364,
+ 'train_epoch_loss_avg_over_batch': 0.203453953564167}
+2026-12-23:11:45:04 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.700409200456408,
+ 'clean_test_loss_avg_over_batch': 0.8757712982594967,
+ 'epoch': 11,
+ 'test_acc': 0.7577,
+ 'test_asr': 0.01911111111111111,
+ 'test_ra': 0.7694444444444445,
+ 'train_acc': 0.9364,
+ 'train_epoch_loss_avg_over_batch': 0.203453953564167}
+INFO:root:one epoch training part done, use time = 1.2039239406585693 s
+2026-12-23:11:45:06 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2039239406585693 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 10.887813727060953,
+ 'clean_test_loss_avg_over_batch': 0.8784964323043823,
+ 'epoch': 12,
+ 'test_acc': 0.7704,
+ 'test_asr': 0.015,
+ 'test_ra': 0.7753333333333333,
+ 'train_acc': 0.9464,
+ 'train_epoch_loss_avg_over_batch': 0.15526007637381553}
+2026-12-23:11:45:14 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 10.887813727060953,
+ 'clean_test_loss_avg_over_batch': 0.8784964323043823,
+ 'epoch': 12,
+ 'test_acc': 0.7704,
+ 'test_asr': 0.015,
+ 'test_ra': 0.7753333333333333,
+ 'train_acc': 0.9464,
+ 'train_epoch_loss_avg_over_batch': 0.15526007637381553}
+INFO:root:one epoch training part done, use time = 1.177393913269043 s
+2026-12-23:11:45:16 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.177393913269043 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.362280421786839,
+ 'clean_test_loss_avg_over_batch': 1.0219227612018584,
+ 'epoch': 13,
+ 'test_acc': 0.7478,
+ 'test_asr': 0.04111111111111111,
+ 'test_ra': 0.7337777777777778,
+ 'train_acc': 0.954,
+ 'train_epoch_loss_avg_over_batch': 0.13191649094223976}
+2026-12-23:11:45:24 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.362280421786839,
+ 'clean_test_loss_avg_over_batch': 1.0219227612018584,
+ 'epoch': 13,
+ 'test_acc': 0.7478,
+ 'test_asr': 0.04111111111111111,
+ 'test_ra': 0.7337777777777778,
+ 'train_acc': 0.954,
+ 'train_epoch_loss_avg_over_batch': 0.13191649094223976}
+INFO:root:one epoch training part done, use time = 1.2131390571594238 s
+2026-12-23:11:45:26 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2131390571594238 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.735492494371202,
+ 'clean_test_loss_avg_over_batch': 1.1594747871160507,
+ 'epoch': 14,
+ 'test_acc': 0.7391,
+ 'test_asr': 0.013666666666666667,
+ 'test_ra': 0.7421111111111112,
+ 'train_acc': 0.954,
+ 'train_epoch_loss_avg_over_batch': 0.1258773386478424}
+2026-12-23:11:45:35 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.735492494371202,
+ 'clean_test_loss_avg_over_batch': 1.1594747871160507,
+ 'epoch': 14,
+ 'test_acc': 0.7391,
+ 'test_asr': 0.013666666666666667,
+ 'test_ra': 0.7421111111111112,
+ 'train_acc': 0.954,
+ 'train_epoch_loss_avg_over_batch': 0.1258773386478424}
+INFO:root:one epoch training part done, use time = 1.186657190322876 s
+2026-12-23:11:45:36 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.186657190322876 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.311616632673475,
+ 'clean_test_loss_avg_over_batch': 0.9700186952948571,
+ 'epoch': 15,
+ 'test_acc': 0.7737,
+ 'test_asr': 0.009777777777777778,
+ 'test_ra': 0.7824444444444445,
+ 'train_acc': 0.9568,
+ 'train_epoch_loss_avg_over_batch': 0.12305586487054825}
+2026-12-23:11:45:45 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.311616632673475,
+ 'clean_test_loss_avg_over_batch': 0.9700186952948571,
+ 'epoch': 15,
+ 'test_acc': 0.7737,
+ 'test_asr': 0.009777777777777778,
+ 'test_ra': 0.7824444444444445,
+ 'train_acc': 0.9568,
+ 'train_epoch_loss_avg_over_batch': 0.12305586487054825}
+INFO:root:one epoch training part done, use time = 1.1594607830047607 s
+2026-12-23:11:45:47 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1594607830047607 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.602646933661568,
+ 'clean_test_loss_avg_over_batch': 1.6480852842330933,
+ 'epoch': 16,
+ 'test_acc': 0.6981,
+ 'test_asr': 0.06877777777777777,
+ 'test_ra': 0.6828888888888889,
+ 'train_acc': 0.9568,
+ 'train_epoch_loss_avg_over_batch': 0.10919258631765842}
+2026-12-23:11:45:55 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.602646933661568,
+ 'clean_test_loss_avg_over_batch': 1.6480852842330933,
+ 'epoch': 16,
+ 'test_acc': 0.6981,
+ 'test_asr': 0.06877777777777777,
+ 'test_ra': 0.6828888888888889,
+ 'train_acc': 0.9568,
+ 'train_epoch_loss_avg_over_batch': 0.10919258631765842}
+INFO:root:one epoch training part done, use time = 1.1523737907409668 s
+2026-12-23:11:45:57 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1523737907409668 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.814368221494886,
+ 'clean_test_loss_avg_over_batch': 1.0283559158444404,
+ 'epoch': 17,
+ 'test_acc': 0.7641,
+ 'test_asr': 0.04133333333333333,
+ 'test_ra': 0.7642222222222222,
+ 'train_acc': 0.9604,
+ 'train_epoch_loss_avg_over_batch': 0.11254620775580407}
+2026-12-23:11:46:06 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 9.814368221494886,
+ 'clean_test_loss_avg_over_batch': 1.0283559158444404,
+ 'epoch': 17,
+ 'test_acc': 0.7641,
+ 'test_asr': 0.04133333333333333,
+ 'test_ra': 0.7642222222222222,
+ 'train_acc': 0.9604,
+ 'train_epoch_loss_avg_over_batch': 0.11254620775580407}
+INFO:root:one epoch training part done, use time = 1.181952714920044 s
+2026-12-23:11:46:07 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.181952714920044 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.557138390011257,
+ 'clean_test_loss_avg_over_batch': 0.9519358791410923,
+ 'epoch': 18,
+ 'test_acc': 0.7747,
+ 'test_asr': 0.021777777777777778,
+ 'test_ra': 0.7706666666666667,
+ 'train_acc': 0.9652,
+ 'train_epoch_loss_avg_over_batch': 0.0969691164791584}
+2026-12-23:11:46:16 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.557138390011257,
+ 'clean_test_loss_avg_over_batch': 0.9519358791410923,
+ 'epoch': 18,
+ 'test_acc': 0.7747,
+ 'test_asr': 0.021777777777777778,
+ 'test_ra': 0.7706666666666667,
+ 'train_acc': 0.9652,
+ 'train_epoch_loss_avg_over_batch': 0.0969691164791584}
+INFO:root:one epoch training part done, use time = 1.1749424934387207 s
+2026-12-23:11:46:17 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1749424934387207 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 10.427426709069145,
+ 'clean_test_loss_avg_over_batch': 1.0712958514690398,
+ 'epoch': 19,
+ 'test_acc': 0.7691,
+ 'test_asr': 0.03711111111111111,
+ 'test_ra': 0.7693333333333333,
+ 'train_acc': 0.9744,
+ 'train_epoch_loss_avg_over_batch': 0.08255645483732224}
+2026-12-23:11:46:26 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 10.427426709069145,
+ 'clean_test_loss_avg_over_batch': 1.0712958514690398,
+ 'epoch': 19,
+ 'test_acc': 0.7691,
+ 'test_asr': 0.03711111111111111,
+ 'test_ra': 0.7693333333333333,
+ 'train_acc': 0.9744,
+ 'train_epoch_loss_avg_over_batch': 0.08255645483732224}
+INFO:root:one epoch training part done, use time = 1.163437843322754 s
+2026-12-23:11:46:28 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.163437843322754 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.488328986697727,
+ 'clean_test_loss_avg_over_batch': 1.1712400123476983,
+ 'epoch': 20,
+ 'test_acc': 0.7685,
+ 'test_asr': 0.03233333333333333,
+ 'test_ra': 0.7664444444444445,
+ 'train_acc': 0.9772,
+ 'train_epoch_loss_avg_over_batch': 0.06626139655709266}
+2026-12-23:11:46:36 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.488328986697727,
+ 'clean_test_loss_avg_over_batch': 1.1712400123476983,
+ 'epoch': 20,
+ 'test_acc': 0.7685,
+ 'test_asr': 0.03233333333333333,
+ 'test_ra': 0.7664444444444445,
+ 'train_acc': 0.9772,
+ 'train_epoch_loss_avg_over_batch': 0.06626139655709266}
+INFO:root:one epoch training part done, use time = 1.170799732208252 s
+2026-12-23:11:46:38 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.170799732208252 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.352079523934258,
+ 'clean_test_loss_avg_over_batch': 1.1975526973605155,
+ 'epoch': 21,
+ 'test_acc': 0.7687,
+ 'test_asr': 0.01988888888888889,
+ 'test_ra': 0.7703333333333333,
+ 'train_acc': 0.9748,
+ 'train_epoch_loss_avg_over_batch': 0.0756122499704361}
+2026-12-23:11:46:47 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.352079523934258,
+ 'clean_test_loss_avg_over_batch': 1.1975526973605155,
+ 'epoch': 21,
+ 'test_acc': 0.7687,
+ 'test_asr': 0.01988888888888889,
+ 'test_ra': 0.7703333333333333,
+ 'train_acc': 0.9748,
+ 'train_epoch_loss_avg_over_batch': 0.0756122499704361}
+INFO:root:one epoch training part done, use time = 1.1623852252960205 s
+2026-12-23:11:46:48 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1623852252960205 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.198261499404907,
+ 'clean_test_loss_avg_over_batch': 0.9688473872840404,
+ 'epoch': 22,
+ 'test_acc': 0.7908,
+ 'test_asr': 0.022333333333333334,
+ 'test_ra': 0.789,
+ 'train_acc': 0.978,
+ 'train_epoch_loss_avg_over_batch': 0.0679972380399704}
+2026-12-23:11:46:57 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.198261499404907,
+ 'clean_test_loss_avg_over_batch': 0.9688473872840404,
+ 'epoch': 22,
+ 'test_acc': 0.7908,
+ 'test_asr': 0.022333333333333334,
+ 'test_ra': 0.789,
+ 'train_acc': 0.978,
+ 'train_epoch_loss_avg_over_batch': 0.0679972380399704}
+INFO:root:one epoch training part done, use time = 1.1509575843811035 s
+2026-12-23:11:46:58 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1509575843811035 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.596695025761923,
+ 'clean_test_loss_avg_over_batch': 1.0314584136009217,
+ 'epoch': 23,
+ 'test_acc': 0.7866,
+ 'test_asr': 0.020666666666666667,
+ 'test_ra': 0.7884444444444444,
+ 'train_acc': 0.9812,
+ 'train_epoch_loss_avg_over_batch': 0.0517071483656764}
+2026-12-23:11:47:07 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.596695025761923,
+ 'clean_test_loss_avg_over_batch': 1.0314584136009217,
+ 'epoch': 23,
+ 'test_acc': 0.7866,
+ 'test_asr': 0.020666666666666667,
+ 'test_ra': 0.7884444444444444,
+ 'train_acc': 0.9812,
+ 'train_epoch_loss_avg_over_batch': 0.0517071483656764}
+INFO:root:one epoch training part done, use time = 1.150541067123413 s
+2026-12-23:11:47:08 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.150541067123413 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.948104672961765,
+ 'clean_test_loss_avg_over_batch': 1.0680757008492947,
+ 'epoch': 24,
+ 'test_acc': 0.7877,
+ 'test_asr': 0.042333333333333334,
+ 'test_ra': 0.7778888888888889,
+ 'train_acc': 0.9832,
+ 'train_epoch_loss_avg_over_batch': 0.04729765374213457}
+2026-12-23:11:47:17 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.948104672961765,
+ 'clean_test_loss_avg_over_batch': 1.0680757008492947,
+ 'epoch': 24,
+ 'test_acc': 0.7877,
+ 'test_asr': 0.042333333333333334,
+ 'test_ra': 0.7778888888888889,
+ 'train_acc': 0.9832,
+ 'train_epoch_loss_avg_over_batch': 0.04729765374213457}
+INFO:root:one epoch training part done, use time = 1.174360752105713 s
+2026-12-23:11:47:19 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.174360752105713 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.936920510398018,
+ 'clean_test_loss_avg_over_batch': 1.0484555155038833,
+ 'epoch': 25,
+ 'test_acc': 0.7895,
+ 'test_asr': 0.021666666666666667,
+ 'test_ra': 0.7901111111111111,
+ 'train_acc': 0.9872,
+ 'train_epoch_loss_avg_over_batch': 0.038982927426695825}
+2026-12-23:11:47:27 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.936920510398018,
+ 'clean_test_loss_avg_over_batch': 1.0484555155038833,
+ 'epoch': 25,
+ 'test_acc': 0.7895,
+ 'test_asr': 0.021666666666666667,
+ 'test_ra': 0.7901111111111111,
+ 'train_acc': 0.9872,
+ 'train_epoch_loss_avg_over_batch': 0.038982927426695825}
+INFO:root:one epoch training part done, use time = 1.1904098987579346 s
+2026-12-23:11:47:29 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1904098987579346 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.484098672866821,
+ 'clean_test_loss_avg_over_batch': 0.9658490929752588,
+ 'epoch': 26,
+ 'test_acc': 0.7988,
+ 'test_asr': 0.028777777777777777,
+ 'test_ra': 0.7936666666666666,
+ 'train_acc': 0.9892,
+ 'train_epoch_loss_avg_over_batch': 0.0337909959256649}
+2026-12-23:11:47:37 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 12.484098672866821,
+ 'clean_test_loss_avg_over_batch': 0.9658490929752588,
+ 'epoch': 26,
+ 'test_acc': 0.7988,
+ 'test_asr': 0.028777777777777777,
+ 'test_ra': 0.7936666666666666,
+ 'train_acc': 0.9892,
+ 'train_epoch_loss_avg_over_batch': 0.0337909959256649}
+INFO:root:one epoch training part done, use time = 1.2617807388305664 s
+2026-12-23:11:47:39 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2617807388305664 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.946399397320217,
+ 'clean_test_loss_avg_over_batch': 1.1628763362765313,
+ 'epoch': 27,
+ 'test_acc': 0.7815,
+ 'test_asr': 0.03611111111111111,
+ 'test_ra': 0.7727777777777778,
+ 'train_acc': 0.9904,
+ 'train_epoch_loss_avg_over_batch': 0.028097462933510543}
+2026-12-23:11:47:48 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.946399397320217,
+ 'clean_test_loss_avg_over_batch': 1.1628763362765313,
+ 'epoch': 27,
+ 'test_acc': 0.7815,
+ 'test_asr': 0.03611111111111111,
+ 'test_ra': 0.7727777777777778,
+ 'train_acc': 0.9904,
+ 'train_epoch_loss_avg_over_batch': 0.028097462933510543}
+INFO:root:one epoch training part done, use time = 1.146440029144287 s
+2026-12-23:11:47:50 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.146440029144287 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.943452093336317,
+ 'clean_test_loss_avg_over_batch': 1.0117281705141068,
+ 'epoch': 28,
+ 'test_acc': 0.8011,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8024444444444444,
+ 'train_acc': 0.9896,
+ 'train_epoch_loss_avg_over_batch': 0.027820295840501785}
+2026-12-23:11:47:58 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.943452093336317,
+ 'clean_test_loss_avg_over_batch': 1.0117281705141068,
+ 'epoch': 28,
+ 'test_acc': 0.8011,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8024444444444444,
+ 'train_acc': 0.9896,
+ 'train_epoch_loss_avg_over_batch': 0.027820295840501785}
+INFO:root:one epoch training part done, use time = 1.1736493110656738 s
+2026-12-23:11:48:00 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1736493110656738 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 15.764904843436348,
+ 'clean_test_loss_avg_over_batch': 1.2393349960446358,
+ 'epoch': 29,
+ 'test_acc': 0.7715,
+ 'test_asr': 0.004888888888888889,
+ 'test_ra': 0.7885555555555556,
+ 'train_acc': 0.9896,
+ 'train_epoch_loss_avg_over_batch': 0.028110452741384507}
+2026-12-23:11:48:08 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 15.764904843436348,
+ 'clean_test_loss_avg_over_batch': 1.2393349960446358,
+ 'epoch': 29,
+ 'test_acc': 0.7715,
+ 'test_asr': 0.004888888888888889,
+ 'test_ra': 0.7885555555555556,
+ 'train_acc': 0.9896,
+ 'train_epoch_loss_avg_over_batch': 0.028110452741384507}
+INFO:root:one epoch training part done, use time = 1.1613411903381348 s
+2026-12-23:11:48:10 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1613411903381348 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.079016182157728,
+ 'clean_test_loss_avg_over_batch': 1.2621010541915894,
+ 'epoch': 30,
+ 'test_acc': 0.7731,
+ 'test_asr': 0.02688888888888889,
+ 'test_ra': 0.7653333333333333,
+ 'train_acc': 0.9888,
+ 'train_epoch_loss_avg_over_batch': 0.036345976032316686}
+2026-12-23:11:48:19 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.079016182157728,
+ 'clean_test_loss_avg_over_batch': 1.2621010541915894,
+ 'epoch': 30,
+ 'test_acc': 0.7731,
+ 'test_asr': 0.02688888888888889,
+ 'test_ra': 0.7653333333333333,
+ 'train_acc': 0.9888,
+ 'train_epoch_loss_avg_over_batch': 0.036345976032316686}
+INFO:root:one epoch training part done, use time = 1.1549291610717773 s
+2026-12-23:11:48:20 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1549291610717773 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.113344960742527,
+ 'clean_test_loss_avg_over_batch': 1.3050468415021896,
+ 'epoch': 31,
+ 'test_acc': 0.765,
+ 'test_asr': 0.059111111111111114,
+ 'test_ra': 0.752,
+ 'train_acc': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.0303809548728168}
+2026-12-23:11:48:29 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 11.113344960742527,
+ 'clean_test_loss_avg_over_batch': 1.3050468415021896,
+ 'epoch': 31,
+ 'test_acc': 0.765,
+ 'test_asr': 0.059111111111111114,
+ 'test_ra': 0.752,
+ 'train_acc': 0.988,
+ 'train_epoch_loss_avg_over_batch': 0.0303809548728168}
+INFO:root:one epoch training part done, use time = 1.1706602573394775 s
+2026-12-23:11:48:30 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1706602573394775 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.123811456892225,
+ 'clean_test_loss_avg_over_batch': 0.9498478896915913,
+ 'epoch': 32,
+ 'test_acc': 0.8066,
+ 'test_asr': 0.021222222222222222,
+ 'test_ra': 0.8103333333333333,
+ 'train_acc': 0.9924,
+ 'train_epoch_loss_avg_over_batch': 0.026977693568915127}
+2026-12-23:11:48:39 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.123811456892225,
+ 'clean_test_loss_avg_over_batch': 0.9498478896915913,
+ 'epoch': 32,
+ 'test_acc': 0.8066,
+ 'test_asr': 0.021222222222222222,
+ 'test_ra': 0.8103333333333333,
+ 'train_acc': 0.9924,
+ 'train_epoch_loss_avg_over_batch': 0.026977693568915127}
+INFO:root:one epoch training part done, use time = 1.1705913543701172 s
+2026-12-23:11:48:41 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1705913543701172 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.0018716123369,
+ 'clean_test_loss_avg_over_batch': 1.0613842099905013,
+ 'epoch': 33,
+ 'test_acc': 0.8021,
+ 'test_asr': 0.014444444444444444,
+ 'test_ra': 0.8056666666666666,
+ 'train_acc': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.015801019174978136}
+2026-12-23:11:48:49 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.0018716123369,
+ 'clean_test_loss_avg_over_batch': 1.0613842099905013,
+ 'epoch': 33,
+ 'test_acc': 0.8021,
+ 'test_asr': 0.014444444444444444,
+ 'test_ra': 0.8056666666666666,
+ 'train_acc': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.015801019174978136}
+INFO:root:one epoch training part done, use time = 1.1565587520599365 s
+2026-12-23:11:48:51 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1565587520599365 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.158251682917276,
+ 'clean_test_loss_avg_over_batch': 1.1384156532818452,
+ 'epoch': 34,
+ 'test_acc': 0.7892,
+ 'test_asr': 0.03255555555555555,
+ 'test_ra': 0.7815555555555556,
+ 'train_acc': 0.9968,
+ 'train_epoch_loss_avg_over_batch': 0.011844077426940203}
+2026-12-23:11:49:00 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.158251682917276,
+ 'clean_test_loss_avg_over_batch': 1.1384156532818452,
+ 'epoch': 34,
+ 'test_acc': 0.7892,
+ 'test_asr': 0.03255555555555555,
+ 'test_ra': 0.7815555555555556,
+ 'train_acc': 0.9968,
+ 'train_epoch_loss_avg_over_batch': 0.011844077426940203}
+INFO:root:one epoch training part done, use time = 1.1609818935394287 s
+2026-12-23:11:49:01 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1609818935394287 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.084151162041557,
+ 'clean_test_loss_avg_over_batch': 0.9343886479735375,
+ 'epoch': 35,
+ 'test_acc': 0.8128,
+ 'test_asr': 0.02311111111111111,
+ 'test_ra': 0.8092222222222222,
+ 'train_acc': 0.9936,
+ 'train_epoch_loss_avg_over_batch': 0.016652290150523184}
+2026-12-23:11:49:10 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.084151162041557,
+ 'clean_test_loss_avg_over_batch': 0.9343886479735375,
+ 'epoch': 35,
+ 'test_acc': 0.8128,
+ 'test_asr': 0.02311111111111111,
+ 'test_ra': 0.8092222222222222,
+ 'train_acc': 0.9936,
+ 'train_epoch_loss_avg_over_batch': 0.016652290150523184}
+INFO:root:one epoch training part done, use time = 1.2004330158233643 s
+2026-12-23:11:49:12 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2004330158233643 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.795447137620714,
+ 'clean_test_loss_avg_over_batch': 1.0304517239332198,
+ 'epoch': 36,
+ 'test_acc': 0.8112,
+ 'test_asr': 0.026333333333333334,
+ 'test_ra': 0.807,
+ 'train_acc': 0.9936,
+ 'train_epoch_loss_avg_over_batch': 0.015347361890599131}
+2026-12-23:11:49:20 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.795447137620714,
+ 'clean_test_loss_avg_over_batch': 1.0304517239332198,
+ 'epoch': 36,
+ 'test_acc': 0.8112,
+ 'test_asr': 0.026333333333333334,
+ 'test_ra': 0.807,
+ 'train_acc': 0.9936,
+ 'train_epoch_loss_avg_over_batch': 0.015347361890599131}
+INFO:root:one epoch training part done, use time = 1.1586124897003174 s
+2026-12-23:11:49:22 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1586124897003174 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.345841778649223,
+ 'clean_test_loss_avg_over_batch': 1.0375740021467208,
+ 'epoch': 37,
+ 'test_acc': 0.8051,
+ 'test_asr': 0.03188888888888889,
+ 'test_ra': 0.8001111111111111,
+ 'train_acc': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.013409476075321437}
+2026-12-23:11:49:31 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.345841778649223,
+ 'clean_test_loss_avg_over_batch': 1.0375740021467208,
+ 'epoch': 37,
+ 'test_acc': 0.8051,
+ 'test_asr': 0.03188888888888889,
+ 'test_ra': 0.8001111111111111,
+ 'train_acc': 0.996,
+ 'train_epoch_loss_avg_over_batch': 0.013409476075321437}
+INFO:root:one epoch training part done, use time = 1.1506648063659668 s
+2026-12-23:11:49:32 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1506648063659668 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.46005482143826,
+ 'clean_test_loss_avg_over_batch': 1.0075277268886567,
+ 'epoch': 38,
+ 'test_acc': 0.8125,
+ 'test_asr': 0.017333333333333333,
+ 'test_ra': 0.8138888888888889,
+ 'train_acc': 0.9928,
+ 'train_epoch_loss_avg_over_batch': 0.017591359559446573}
+2026-12-23:11:49:41 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.46005482143826,
+ 'clean_test_loss_avg_over_batch': 1.0075277268886567,
+ 'epoch': 38,
+ 'test_acc': 0.8125,
+ 'test_asr': 0.017333333333333333,
+ 'test_ra': 0.8138888888888889,
+ 'train_acc': 0.9928,
+ 'train_epoch_loss_avg_over_batch': 0.017591359559446573}
+INFO:root:one epoch training part done, use time = 1.1907339096069336 s
+2026-12-23:11:49:42 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1907339096069336 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.141627629597982,
+ 'clean_test_loss_avg_over_batch': 0.9770336590707303,
+ 'epoch': 39,
+ 'test_acc': 0.8151,
+ 'test_asr': 0.020888888888888887,
+ 'test_ra': 0.8147777777777778,
+ 'train_acc': 0.9976,
+ 'train_epoch_loss_avg_over_batch': 0.009275682037696242}
+2026-12-23:11:49:51 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 14.141627629597982,
+ 'clean_test_loss_avg_over_batch': 0.9770336590707303,
+ 'epoch': 39,
+ 'test_acc': 0.8151,
+ 'test_asr': 0.020888888888888887,
+ 'test_ra': 0.8147777777777778,
+ 'train_acc': 0.9976,
+ 'train_epoch_loss_avg_over_batch': 0.009275682037696242}
+INFO:root:one epoch training part done, use time = 1.1775455474853516 s
+2026-12-23:11:49:53 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1775455474853516 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.30119808514913,
+ 'clean_test_loss_avg_over_batch': 0.9862483829259873,
+ 'epoch': 40,
+ 'test_acc': 0.8174,
+ 'test_asr': 0.029666666666666668,
+ 'test_ra': 0.8096666666666666,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.005604300904087723}
+2026-12-23:11:50:02 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.30119808514913,
+ 'clean_test_loss_avg_over_batch': 0.9862483829259873,
+ 'epoch': 40,
+ 'test_acc': 0.8174,
+ 'test_asr': 0.029666666666666668,
+ 'test_ra': 0.8096666666666666,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.005604300904087723}
+INFO:root:one epoch training part done, use time = 1.1643455028533936 s
+2026-12-23:11:50:03 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1643455028533936 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.299427350362143,
+ 'clean_test_loss_avg_over_batch': 1.0139539197087288,
+ 'epoch': 41,
+ 'test_acc': 0.8178,
+ 'test_asr': 0.033,
+ 'test_ra': 0.812,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.00802711360156536}
+2026-12-23:11:50:12 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.299427350362143,
+ 'clean_test_loss_avg_over_batch': 1.0139539197087288,
+ 'epoch': 41,
+ 'test_acc': 0.8178,
+ 'test_asr': 0.033,
+ 'test_ra': 0.812,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.00802711360156536}
+INFO:root:one epoch training part done, use time = 1.1614696979522705 s
+2026-12-23:11:50:13 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1614696979522705 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.144460492663914,
+ 'clean_test_loss_avg_over_batch': 0.9568527124822139,
+ 'epoch': 42,
+ 'test_acc': 0.8143,
+ 'test_asr': 0.033777777777777775,
+ 'test_ra': 0.8063333333333333,
+ 'train_acc': 0.9976,
+ 'train_epoch_loss_avg_over_batch': 0.009450775501318277}
+2026-12-23:11:50:22 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.144460492663914,
+ 'clean_test_loss_avg_over_batch': 0.9568527124822139,
+ 'epoch': 42,
+ 'test_acc': 0.8143,
+ 'test_asr': 0.033777777777777775,
+ 'test_ra': 0.8063333333333333,
+ 'train_acc': 0.9976,
+ 'train_epoch_loss_avg_over_batch': 0.009450775501318277}
+INFO:root:one epoch training part done, use time = 1.1552913188934326 s
+2026-12-23:11:50:24 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1552913188934326 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.5164332124922,
+ 'clean_test_loss_avg_over_batch': 0.9699006289243698,
+ 'epoch': 43,
+ 'test_acc': 0.8174,
+ 'test_asr': 0.029555555555555557,
+ 'test_ra': 0.814,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.006827382300980389}
+2026-12-23:11:50:33 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.5164332124922,
+ 'clean_test_loss_avg_over_batch': 0.9699006289243698,
+ 'epoch': 43,
+ 'test_acc': 0.8174,
+ 'test_asr': 0.029555555555555557,
+ 'test_ra': 0.814,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.006827382300980389}
+INFO:root:one epoch training part done, use time = 1.189774513244629 s
+2026-12-23:11:50:34 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.189774513244629 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.170526769426134,
+ 'clean_test_loss_avg_over_batch': 0.9873839005827904,
+ 'epoch': 44,
+ 'test_acc': 0.814,
+ 'test_asr': 0.035111111111111114,
+ 'test_ra': 0.8054444444444444,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.005810682941228151}
+2026-12-23:11:50:43 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.170526769426134,
+ 'clean_test_loss_avg_over_batch': 0.9873839005827904,
+ 'epoch': 44,
+ 'test_acc': 0.814,
+ 'test_asr': 0.035111111111111114,
+ 'test_ra': 0.8054444444444444,
+ 'train_acc': 0.9984,
+ 'train_epoch_loss_avg_over_batch': 0.005810682941228151}
+INFO:root:one epoch training part done, use time = 1.2281839847564697 s
+2026-12-23:11:50:45 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2281839847564697 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.637653006447685,
+ 'clean_test_loss_avg_over_batch': 0.9562842793762684,
+ 'epoch': 45,
+ 'test_acc': 0.8194,
+ 'test_asr': 0.026111111111111113,
+ 'test_ra': 0.8135555555555556,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.003911506989970804}
+2026-12-23:11:50:53 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.637653006447685,
+ 'clean_test_loss_avg_over_batch': 0.9562842793762684,
+ 'epoch': 45,
+ 'test_acc': 0.8194,
+ 'test_asr': 0.026111111111111113,
+ 'test_ra': 0.8135555555555556,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.003911506989970804}
+INFO:root:one epoch training part done, use time = 1.1539781093597412 s
+2026-12-23:11:50:55 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1539781093597412 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.75890302658081,
+ 'clean_test_loss_avg_over_batch': 0.9821621119976044,
+ 'epoch': 46,
+ 'test_acc': 0.8206,
+ 'test_asr': 0.024555555555555556,
+ 'test_ra': 0.8183333333333334,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.004024003993254155}
+2026-12-23:11:51:04 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.75890302658081,
+ 'clean_test_loss_avg_over_batch': 0.9821621119976044,
+ 'epoch': 46,
+ 'test_acc': 0.8206,
+ 'test_asr': 0.024555555555555556,
+ 'test_ra': 0.8183333333333334,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.004024003993254155}
+INFO:root:one epoch training part done, use time = 1.1486353874206543 s
+2026-12-23:11:51:05 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1486353874206543 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.938949584960938,
+ 'clean_test_loss_avg_over_batch': 0.9252740681171417,
+ 'epoch': 47,
+ 'test_acc': 0.8265,
+ 'test_asr': 0.02288888888888889,
+ 'test_ra': 0.8242222222222222,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0034778567496687174}
+2026-12-23:11:51:14 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.938949584960938,
+ 'clean_test_loss_avg_over_batch': 0.9252740681171417,
+ 'epoch': 47,
+ 'test_acc': 0.8265,
+ 'test_asr': 0.02288888888888889,
+ 'test_ra': 0.8242222222222222,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0034778567496687174}
+INFO:root:one epoch training part done, use time = 1.1538057327270508 s
+2026-12-23:11:51:15 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1538057327270508 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.972210619184706,
+ 'clean_test_loss_avg_over_batch': 0.9594947308301925,
+ 'epoch': 48,
+ 'test_acc': 0.8258,
+ 'test_asr': 0.023666666666666666,
+ 'test_ra': 0.8206666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.002031599299516529}
+2026-12-23:11:51:24 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.972210619184706,
+ 'clean_test_loss_avg_over_batch': 0.9594947308301925,
+ 'epoch': 48,
+ 'test_acc': 0.8258,
+ 'test_asr': 0.023666666666666666,
+ 'test_ra': 0.8206666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.002031599299516529}
+INFO:root:one epoch training part done, use time = 1.1602745056152344 s
+2026-12-23:11:51:26 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1602745056152344 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.794012202156914,
+ 'clean_test_loss_avg_over_batch': 0.9114166729152202,
+ 'epoch': 49,
+ 'test_acc': 0.827,
+ 'test_asr': 0.026555555555555554,
+ 'test_ra': 0.8211111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0026122454088181256}
+2026-12-23:11:51:34 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.794012202156914,
+ 'clean_test_loss_avg_over_batch': 0.9114166729152202,
+ 'epoch': 49,
+ 'test_acc': 0.827,
+ 'test_asr': 0.026555555555555554,
+ 'test_ra': 0.8211111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0026122454088181256}
+INFO:root:one epoch training part done, use time = 1.1794493198394775 s
+2026-12-23:11:51:36 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1794493198394775 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.551061974631416,
+ 'clean_test_loss_avg_over_batch': 0.9361072465777397,
+ 'epoch': 50,
+ 'test_acc': 0.8224,
+ 'test_asr': 0.028777777777777777,
+ 'test_ra': 0.816,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0036339047364890575}
+2026-12-23:11:51:44 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.551061974631416,
+ 'clean_test_loss_avg_over_batch': 0.9361072465777397,
+ 'epoch': 50,
+ 'test_acc': 0.8224,
+ 'test_asr': 0.028777777777777777,
+ 'test_ra': 0.816,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0036339047364890575}
+INFO:root:one epoch training part done, use time = 1.167043924331665 s
+2026-12-23:11:51:46 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.167043924331665 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.624767065048218,
+ 'clean_test_loss_avg_over_batch': 0.9432523496448993,
+ 'epoch': 51,
+ 'test_acc': 0.8189,
+ 'test_asr': 0.02822222222222222,
+ 'test_ra': 0.8131111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.001513030572095886}
+2026-12-23:11:51:55 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.624767065048218,
+ 'clean_test_loss_avg_over_batch': 0.9432523496448993,
+ 'epoch': 51,
+ 'test_acc': 0.8189,
+ 'test_asr': 0.02822222222222222,
+ 'test_ra': 0.8131111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.001513030572095886}
+INFO:root:one epoch training part done, use time = 1.1741728782653809 s
+2026-12-23:11:51:56 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1741728782653809 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.55487150616116,
+ 'clean_test_loss_avg_over_batch': 0.9048888094723224,
+ 'epoch': 52,
+ 'test_acc': 0.8261,
+ 'test_asr': 0.02677777777777778,
+ 'test_ra': 0.822,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0031788893276825545}
+2026-12-23:11:52:05 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.55487150616116,
+ 'clean_test_loss_avg_over_batch': 0.9048888094723224,
+ 'epoch': 52,
+ 'test_acc': 0.8261,
+ 'test_asr': 0.02677777777777778,
+ 'test_ra': 0.822,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.0031788893276825545}
+INFO:root:one epoch training part done, use time = 1.176828384399414 s
+2026-12-23:11:52:07 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.176828384399414 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.50909415880839,
+ 'clean_test_loss_avg_over_batch': 0.9606020793318748,
+ 'epoch': 53,
+ 'test_acc': 0.8246,
+ 'test_asr': 0.02666666666666667,
+ 'test_ra': 0.8207777777777778,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0023058844031766056}
+2026-12-23:11:52:15 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.50909415880839,
+ 'clean_test_loss_avg_over_batch': 0.9606020793318748,
+ 'epoch': 53,
+ 'test_acc': 0.8246,
+ 'test_asr': 0.02666666666666667,
+ 'test_ra': 0.8207777777777778,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0023058844031766056}
+INFO:root:one epoch training part done, use time = 1.1570701599121094 s
+2026-12-23:11:52:17 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1570701599121094 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.554526143603855,
+ 'clean_test_loss_avg_over_batch': 0.9494491636753082,
+ 'epoch': 54,
+ 'test_acc': 0.8266,
+ 'test_asr': 0.026444444444444444,
+ 'test_ra': 0.8227777777777778,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.002422164659947157}
+2026-12-23:11:52:25 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.554526143603855,
+ 'clean_test_loss_avg_over_batch': 0.9494491636753082,
+ 'epoch': 54,
+ 'test_acc': 0.8266,
+ 'test_asr': 0.026444444444444444,
+ 'test_ra': 0.8227777777777778,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.002422164659947157}
+INFO:root:one epoch training part done, use time = 1.1852633953094482 s
+2026-12-23:11:52:27 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1852633953094482 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.627825842963325,
+ 'clean_test_loss_avg_over_batch': 0.9623974710702896,
+ 'epoch': 55,
+ 'test_acc': 0.8281,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8241111111111111,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.002656415046658367}
+2026-12-23:11:52:36 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.627825842963325,
+ 'clean_test_loss_avg_over_batch': 0.9623974710702896,
+ 'epoch': 55,
+ 'test_acc': 0.8281,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8241111111111111,
+ 'train_acc': 0.9992,
+ 'train_epoch_loss_avg_over_batch': 0.002656415046658367}
+INFO:root:one epoch training part done, use time = 1.178316593170166 s
+2026-12-23:11:52:37 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.178316593170166 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.588623815112644,
+ 'clean_test_loss_avg_over_batch': 0.9066863030195236,
+ 'epoch': 56,
+ 'test_acc': 0.8284,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8254444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0013076903414912522}
+2026-12-23:11:52:46 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.588623815112644,
+ 'clean_test_loss_avg_over_batch': 0.9066863030195236,
+ 'epoch': 56,
+ 'test_acc': 0.8284,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8254444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0013076903414912522}
+INFO:root:one epoch training part done, use time = 1.1400494575500488 s
+2026-12-23:11:52:47 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1400494575500488 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.703460852305094,
+ 'clean_test_loss_avg_over_batch': 0.9057211168110371,
+ 'epoch': 57,
+ 'test_acc': 0.8295,
+ 'test_asr': 0.02411111111111111,
+ 'test_ra': 0.8258888888888889,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.002391096670180559}
+2026-12-23:11:52:56 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.703460852305094,
+ 'clean_test_loss_avg_over_batch': 0.9057211168110371,
+ 'epoch': 57,
+ 'test_acc': 0.8295,
+ 'test_asr': 0.02411111111111111,
+ 'test_ra': 0.8258888888888889,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.002391096670180559}
+INFO:root:one epoch training part done, use time = 1.1766161918640137 s
+2026-12-23:11:52:58 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1766161918640137 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.665101581149631,
+ 'clean_test_loss_avg_over_batch': 0.9080128118395805,
+ 'epoch': 58,
+ 'test_acc': 0.8297,
+ 'test_asr': 0.02322222222222222,
+ 'test_ra': 0.8265555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011009312816895544}
+2026-12-23:11:53:06 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.665101581149631,
+ 'clean_test_loss_avg_over_batch': 0.9080128118395805,
+ 'epoch': 58,
+ 'test_acc': 0.8297,
+ 'test_asr': 0.02322222222222222,
+ 'test_ra': 0.8265555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0011009312816895544}
+INFO:root:one epoch training part done, use time = 1.1734802722930908 s
+2026-12-23:11:53:08 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1734802722930908 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.649873124228584,
+ 'clean_test_loss_avg_over_batch': 0.8966259703040123,
+ 'epoch': 59,
+ 'test_acc': 0.8287,
+ 'test_asr': 0.02388888888888889,
+ 'test_ra': 0.8254444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0010775985254440456}
+2026-12-23:11:53:16 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.649873124228584,
+ 'clean_test_loss_avg_over_batch': 0.8966259703040123,
+ 'epoch': 59,
+ 'test_acc': 0.8287,
+ 'test_asr': 0.02388888888888889,
+ 'test_ra': 0.8254444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0010775985254440456}
+INFO:root:one epoch training part done, use time = 1.1963276863098145 s
+2026-12-23:11:53:18 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1963276863098145 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.746252616246542,
+ 'clean_test_loss_avg_over_batch': 0.9010870069265365,
+ 'epoch': 60,
+ 'test_acc': 0.83,
+ 'test_asr': 0.024,
+ 'test_ra': 0.826,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008053503697738051}
+2026-12-23:11:53:27 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.746252616246542,
+ 'clean_test_loss_avg_over_batch': 0.9010870069265365,
+ 'epoch': 60,
+ 'test_acc': 0.83,
+ 'test_asr': 0.024,
+ 'test_ra': 0.826,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008053503697738051}
+INFO:root:one epoch training part done, use time = 1.17844820022583 s
+2026-12-23:11:53:28 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.17844820022583 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.667802572250366,
+ 'clean_test_loss_avg_over_batch': 0.9060753300786019,
+ 'epoch': 61,
+ 'test_acc': 0.8309,
+ 'test_asr': 0.024555555555555556,
+ 'test_ra': 0.8273333333333334,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012456496129743754}
+2026-12-23:11:53:37 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.667802572250366,
+ 'clean_test_loss_avg_over_batch': 0.9060753300786019,
+ 'epoch': 61,
+ 'test_acc': 0.8309,
+ 'test_asr': 0.024555555555555556,
+ 'test_ra': 0.8273333333333334,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0012456496129743754}
+INFO:root:one epoch training part done, use time = 1.1524302959442139 s
+2026-12-23:11:53:38 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1524302959442139 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.589273744159275,
+ 'clean_test_loss_avg_over_batch': 0.9140403226017952,
+ 'epoch': 62,
+ 'test_acc': 0.8311,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8276666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007384216878563166}
+2026-12-23:11:53:47 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.589273744159275,
+ 'clean_test_loss_avg_over_batch': 0.9140403226017952,
+ 'epoch': 62,
+ 'test_acc': 0.8311,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8276666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007384216878563166}
+INFO:root:one epoch training part done, use time = 1.1596975326538086 s
+2026-12-23:11:53:49 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1596975326538086 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.65376549296909,
+ 'clean_test_loss_avg_over_batch': 0.9125899851322175,
+ 'epoch': 63,
+ 'test_acc': 0.8303,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8265555555555556,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0011540886014699935}
+2026-12-23:11:53:57 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.65376549296909,
+ 'clean_test_loss_avg_over_batch': 0.9125899851322175,
+ 'epoch': 63,
+ 'test_acc': 0.8303,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8265555555555556,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0011540886014699935}
+INFO:root:one epoch training part done, use time = 1.1620430946350098 s
+2026-12-23:11:53:59 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1620430946350098 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.6037208504147,
+ 'clean_test_loss_avg_over_batch': 0.8975251853466034,
+ 'epoch': 64,
+ 'test_acc': 0.8311,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8272222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007508241687901318}
+2026-12-23:11:54:08 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.6037208504147,
+ 'clean_test_loss_avg_over_batch': 0.8975251853466034,
+ 'epoch': 64,
+ 'test_acc': 0.8311,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8272222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007508241687901318}
+INFO:root:one epoch training part done, use time = 1.14054274559021 s
+2026-12-23:11:54:09 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.14054274559021 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.57326242658827,
+ 'clean_test_loss_avg_over_batch': 0.8800686482340098,
+ 'epoch': 65,
+ 'test_acc': 0.8304,
+ 'test_asr': 0.026333333333333334,
+ 'test_ra': 0.8262222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000829529418842867}
+2026-12-23:11:54:18 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.57326242658827,
+ 'clean_test_loss_avg_over_batch': 0.8800686482340098,
+ 'epoch': 65,
+ 'test_acc': 0.8304,
+ 'test_asr': 0.026333333333333334,
+ 'test_ra': 0.8262222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000829529418842867}
+INFO:root:one epoch training part done, use time = 1.15804123878479 s
+2026-12-23:11:54:19 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.15804123878479 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.616702265209621,
+ 'clean_test_loss_avg_over_batch': 0.9058085441589355,
+ 'epoch': 66,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.026222222222222223,
+ 'test_ra': 0.8262222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007261365477461368}
+2026-12-23:11:54:28 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.616702265209621,
+ 'clean_test_loss_avg_over_batch': 0.9058085441589355,
+ 'epoch': 66,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.026222222222222223,
+ 'test_ra': 0.8262222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007261365477461368}
+INFO:root:one epoch training part done, use time = 1.1643109321594238 s
+2026-12-23:11:54:30 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1643109321594238 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.522963841756185,
+ 'clean_test_loss_avg_over_batch': 0.8834406644105911,
+ 'epoch': 67,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.025666666666666667,
+ 'test_ra': 0.826,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008017800049856305}
+2026-12-23:11:54:38 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.522963841756185,
+ 'clean_test_loss_avg_over_batch': 0.8834406644105911,
+ 'epoch': 67,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.025666666666666667,
+ 'test_ra': 0.826,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008017800049856305}
+INFO:root:one epoch training part done, use time = 1.24422287940979 s
+2026-12-23:11:54:40 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.24422287940979 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.590616994433933,
+ 'clean_test_loss_avg_over_batch': 0.9014632031321526,
+ 'epoch': 68,
+ 'test_acc': 0.8324,
+ 'test_asr': 0.025444444444444443,
+ 'test_ra': 0.8268888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008133453608024866}
+2026-12-23:11:54:49 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.590616994433933,
+ 'clean_test_loss_avg_over_batch': 0.9014632031321526,
+ 'epoch': 68,
+ 'test_acc': 0.8324,
+ 'test_asr': 0.025444444444444443,
+ 'test_ra': 0.8268888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008133453608024866}
+INFO:root:one epoch training part done, use time = 1.178175449371338 s
+2026-12-23:11:54:50 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.178175449371338 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.645908117294312,
+ 'clean_test_loss_avg_over_batch': 0.897118404507637,
+ 'epoch': 69,
+ 'test_acc': 0.8325,
+ 'test_asr': 0.02422222222222222,
+ 'test_ra': 0.8273333333333334,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007129604520741851}
+2026-12-23:11:54:59 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.645908117294312,
+ 'clean_test_loss_avg_over_batch': 0.897118404507637,
+ 'epoch': 69,
+ 'test_acc': 0.8325,
+ 'test_asr': 0.02422222222222222,
+ 'test_ra': 0.8273333333333334,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007129604520741851}
+INFO:root:one epoch training part done, use time = 1.141437292098999 s
+2026-12-23:11:55:00 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.141437292098999 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.519047975540161,
+ 'clean_test_loss_avg_over_batch': 0.907023012638092,
+ 'epoch': 70,
+ 'test_acc': 0.8334,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8274444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009337831055745482}
+2026-12-23:11:55:09 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.519047975540161,
+ 'clean_test_loss_avg_over_batch': 0.907023012638092,
+ 'epoch': 70,
+ 'test_acc': 0.8334,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8274444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009337831055745482}
+INFO:root:one epoch training part done, use time = 1.1397628784179688 s
+2026-12-23:11:55:10 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1397628784179688 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.62592559390598,
+ 'clean_test_loss_avg_over_batch': 0.9207811579108238,
+ 'epoch': 71,
+ 'test_acc': 0.8323,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8287777777777777,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0014860808500088752}
+2026-12-23:11:55:19 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.62592559390598,
+ 'clean_test_loss_avg_over_batch': 0.9207811579108238,
+ 'epoch': 71,
+ 'test_acc': 0.8323,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8287777777777777,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0014860808500088752}
+INFO:root:one epoch training part done, use time = 1.1804814338684082 s
+2026-12-23:11:55:21 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1804814338684082 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.48015276590983,
+ 'clean_test_loss_avg_over_batch': 0.8808650642633438,
+ 'epoch': 72,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8286666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007692330982536077}
+2026-12-23:11:55:30 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.48015276590983,
+ 'clean_test_loss_avg_over_batch': 0.8808650642633438,
+ 'epoch': 72,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8286666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007692330982536077}
+INFO:root:one epoch training part done, use time = 1.3612174987792969 s
+2026-12-23:11:55:31 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.3612174987792969 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.489340941111246,
+ 'clean_test_loss_avg_over_batch': 0.9052193343639374,
+ 'epoch': 73,
+ 'test_acc': 0.8324,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8281111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0016638471221085637}
+2026-12-23:11:55:40 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.489340941111246,
+ 'clean_test_loss_avg_over_batch': 0.9052193343639374,
+ 'epoch': 73,
+ 'test_acc': 0.8324,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8281111111111111,
+ 'train_acc': 0.9996,
+ 'train_epoch_loss_avg_over_batch': 0.0016638471221085637}
+INFO:root:one epoch training part done, use time = 1.1762504577636719 s
+2026-12-23:11:55:42 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1762504577636719 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.54070324367947,
+ 'clean_test_loss_avg_over_batch': 0.8798684909939766,
+ 'epoch': 74,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8285555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000920112174935639}
+2026-12-23:11:55:51 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.54070324367947,
+ 'clean_test_loss_avg_over_batch': 0.8798684909939766,
+ 'epoch': 74,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8285555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000920112174935639}
+INFO:root:one epoch training part done, use time = 1.1624598503112793 s
+2026-12-23:11:55:52 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1624598503112793 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.52908017900255,
+ 'clean_test_loss_avg_over_batch': 0.9039518728852272,
+ 'epoch': 75,
+ 'test_acc': 0.8328,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8284444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008175632625352591}
+2026-12-23:11:56:01 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.52908017900255,
+ 'clean_test_loss_avg_over_batch': 0.9039518728852272,
+ 'epoch': 75,
+ 'test_acc': 0.8328,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8284444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0008175632625352591}
+INFO:root:one epoch training part done, use time = 1.1497364044189453 s
+2026-12-23:11:56:03 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1497364044189453 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.51711294386122,
+ 'clean_test_loss_avg_over_batch': 0.876264876127243,
+ 'epoch': 76,
+ 'test_acc': 0.8333,
+ 'test_asr': 0.024777777777777777,
+ 'test_ra': 0.8287777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007935711066238583}
+2026-12-23:11:56:11 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.51711294386122,
+ 'clean_test_loss_avg_over_batch': 0.876264876127243,
+ 'epoch': 76,
+ 'test_acc': 0.8333,
+ 'test_asr': 0.024777777777777777,
+ 'test_ra': 0.8287777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007935711066238583}
+INFO:root:one epoch training part done, use time = 1.179673433303833 s
+2026-12-23:11:56:13 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.179673433303833 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.502005020777384,
+ 'clean_test_loss_avg_over_batch': 0.8670812129043043,
+ 'epoch': 77,
+ 'test_acc': 0.8325,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8284444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007415710599161685}
+2026-12-23:11:56:22 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.502005020777384,
+ 'clean_test_loss_avg_over_batch': 0.8670812129043043,
+ 'epoch': 77,
+ 'test_acc': 0.8325,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8284444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007415710599161685}
+INFO:root:one epoch training part done, use time = 1.182051420211792 s
+2026-12-23:11:56:23 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.182051420211792 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.401417864693535,
+ 'clean_test_loss_avg_over_batch': 0.8814446687698364,
+ 'epoch': 78,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8282222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007629199943039566}
+2026-12-23:11:56:32 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.401417864693535,
+ 'clean_test_loss_avg_over_batch': 0.8814446687698364,
+ 'epoch': 78,
+ 'test_acc': 0.8321,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8282222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007629199943039566}
+INFO:root:one epoch training part done, use time = 1.167210340499878 s
+2026-12-23:11:56:34 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.167210340499878 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.437875005933973,
+ 'clean_test_loss_avg_over_batch': 0.8800092115998268,
+ 'epoch': 79,
+ 'test_acc': 0.8327,
+ 'test_asr': 0.025555555555555557,
+ 'test_ra': 0.828,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007162051449995487}
+2026-12-23:11:56:42 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.437875005933973,
+ 'clean_test_loss_avg_over_batch': 0.8800092115998268,
+ 'epoch': 79,
+ 'test_acc': 0.8327,
+ 'test_asr': 0.025555555555555557,
+ 'test_ra': 0.828,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007162051449995487}
+INFO:root:one epoch training part done, use time = 1.1498980522155762 s
+2026-12-23:11:56:44 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1498980522155762 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.49451568391588,
+ 'clean_test_loss_avg_over_batch': 0.8861098244786263,
+ 'epoch': 80,
+ 'test_acc': 0.8334,
+ 'test_asr': 0.024777777777777777,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007059491181280464}
+2026-12-23:11:56:52 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.49451568391588,
+ 'clean_test_loss_avg_over_batch': 0.8861098244786263,
+ 'epoch': 80,
+ 'test_acc': 0.8334,
+ 'test_asr': 0.024777777777777777,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007059491181280464}
+INFO:root:one epoch training part done, use time = 1.1561369895935059 s
+2026-12-23:11:56:54 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1561369895935059 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.479795853296915,
+ 'clean_test_loss_avg_over_batch': 0.8687683559954167,
+ 'epoch': 81,
+ 'test_acc': 0.8341,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8282222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006257948349229992}
+2026-12-23:11:57:03 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.479795853296915,
+ 'clean_test_loss_avg_over_batch': 0.8687683559954167,
+ 'epoch': 81,
+ 'test_acc': 0.8341,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8282222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006257948349229992}
+INFO:root:one epoch training part done, use time = 1.2106637954711914 s
+2026-12-23:11:57:04 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2106637954711914 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.38051766819424,
+ 'clean_test_loss_avg_over_batch': 0.891973315179348,
+ 'epoch': 82,
+ 'test_acc': 0.8328,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8278888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000495593500090763}
+2026-12-23:11:57:13 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.38051766819424,
+ 'clean_test_loss_avg_over_batch': 0.891973315179348,
+ 'epoch': 82,
+ 'test_acc': 0.8328,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8278888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000495593500090763}
+INFO:root:one epoch training part done, use time = 1.2113354206085205 s
+2026-12-23:11:57:15 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.2113354206085205 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.387392282485962,
+ 'clean_test_loss_avg_over_batch': 0.8697230093181133,
+ 'epoch': 83,
+ 'test_acc': 0.834,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8286666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006349666247842834}
+2026-12-23:11:57:23 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.387392282485962,
+ 'clean_test_loss_avg_over_batch': 0.8697230093181133,
+ 'epoch': 83,
+ 'test_acc': 0.834,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8286666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006349666247842834}
+INFO:root:one epoch training part done, use time = 1.1853961944580078 s
+2026-12-23:11:57:25 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1853961944580078 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.511637926101685,
+ 'clean_test_loss_avg_over_batch': 0.8817874118685722,
+ 'epoch': 84,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006111927883466706}
+2026-12-23:11:57:34 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.511637926101685,
+ 'clean_test_loss_avg_over_batch': 0.8817874118685722,
+ 'epoch': 84,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006111927883466706}
+INFO:root:one epoch training part done, use time = 1.14971923828125 s
+2026-12-23:11:57:35 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.14971923828125 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.513242695066664,
+ 'clean_test_loss_avg_over_batch': 0.8773807361721992,
+ 'epoch': 85,
+ 'test_acc': 0.8333,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.829,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006606603536056354}
+2026-12-23:11:57:44 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.513242695066664,
+ 'clean_test_loss_avg_over_batch': 0.8773807361721992,
+ 'epoch': 85,
+ 'test_acc': 0.8333,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.829,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006606603536056354}
+INFO:root:one epoch training part done, use time = 1.153275966644287 s
+2026-12-23:11:57:45 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.153275966644287 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.454860501819187,
+ 'clean_test_loss_avg_over_batch': 0.8926101461052894,
+ 'epoch': 86,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8292222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000590393238235265}
+2026-12-23:11:57:54 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.454860501819187,
+ 'clean_test_loss_avg_over_batch': 0.8926101461052894,
+ 'epoch': 86,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8292222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000590393238235265}
+INFO:root:one epoch training part done, use time = 1.161353349685669 s
+2026-12-23:11:57:56 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.161353349685669 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.511718591054281,
+ 'clean_test_loss_avg_over_batch': 0.9005125686526299,
+ 'epoch': 87,
+ 'test_acc': 0.834,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8295555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006637675454840064}
+2026-12-23:11:58:04 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.511718591054281,
+ 'clean_test_loss_avg_over_batch': 0.9005125686526299,
+ 'epoch': 87,
+ 'test_acc': 0.834,
+ 'test_asr': 0.024444444444444446,
+ 'test_ra': 0.8295555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006637675454840064}
+INFO:root:one epoch training part done, use time = 1.172302007675171 s
+2026-12-23:11:58:06 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.172302007675171 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.478566726048788,
+ 'clean_test_loss_avg_over_batch': 0.8885113939642906,
+ 'epoch': 88,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8294444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000801219034474343}
+2026-12-23:11:58:15 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.478566726048788,
+ 'clean_test_loss_avg_over_batch': 0.8885113939642906,
+ 'epoch': 88,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.024666666666666667,
+ 'test_ra': 0.8294444444444444,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.000801219034474343}
+INFO:root:one epoch training part done, use time = 1.177051305770874 s
+2026-12-23:11:58:16 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.177051305770874 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.427529202567207,
+ 'clean_test_loss_avg_over_batch': 0.8912523642182351,
+ 'epoch': 89,
+ 'test_acc': 0.833,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006078903563320637}
+2026-12-23:11:58:25 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.427529202567207,
+ 'clean_test_loss_avg_over_batch': 0.8912523642182351,
+ 'epoch': 89,
+ 'test_acc': 0.833,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006078903563320637}
+INFO:root:one epoch training part done, use time = 1.1601479053497314 s
+2026-12-23:11:58:26 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1601479053497314 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.43203682369656,
+ 'clean_test_loss_avg_over_batch': 0.8873519212007522,
+ 'epoch': 90,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8298888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009567115863319487}
+2026-12-23:11:58:35 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.43203682369656,
+ 'clean_test_loss_avg_over_batch': 0.8873519212007522,
+ 'epoch': 90,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8298888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009567115863319487}
+INFO:root:one epoch training part done, use time = 1.154658317565918 s
+2026-12-23:11:58:36 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.154658317565918 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.43689751625061,
+ 'clean_test_loss_avg_over_batch': 0.9083133667707444,
+ 'epoch': 91,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8292222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009997429326176644}
+2026-12-23:11:58:45 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.43689751625061,
+ 'clean_test_loss_avg_over_batch': 0.9083133667707444,
+ 'epoch': 91,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8292222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0009997429326176644}
+INFO:root:one epoch training part done, use time = 1.1518921852111816 s
+2026-12-23:11:58:47 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1518921852111816 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.425571468141344,
+ 'clean_test_loss_avg_over_batch': 0.8687691129744053,
+ 'epoch': 92,
+ 'test_acc': 0.834,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8295555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006737271731253713}
+2026-12-23:11:58:56 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.425571468141344,
+ 'clean_test_loss_avg_over_batch': 0.8687691129744053,
+ 'epoch': 92,
+ 'test_acc': 0.834,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8295555555555556,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006737271731253713}
+INFO:root:one epoch training part done, use time = 1.151970624923706 s
+2026-12-23:11:58:57 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.151970624923706 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.4753962887658,
+ 'clean_test_loss_avg_over_batch': 0.874521104991436,
+ 'epoch': 93,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025222222222222222,
+ 'test_ra': 0.8296666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007503198692575097}
+2026-12-23:11:59:06 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.4753962887658,
+ 'clean_test_loss_avg_over_batch': 0.874521104991436,
+ 'epoch': 93,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025222222222222222,
+ 'test_ra': 0.8296666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007503198692575097}
+INFO:root:one epoch training part done, use time = 1.1499018669128418 s
+2026-12-23:11:59:07 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1499018669128418 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.436799155341255,
+ 'clean_test_loss_avg_over_batch': 0.8832433819770813,
+ 'epoch': 94,
+ 'test_acc': 0.8338,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8302222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006023180321790278}
+2026-12-23:11:59:16 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.436799155341255,
+ 'clean_test_loss_avg_over_batch': 0.8832433819770813,
+ 'epoch': 94,
+ 'test_acc': 0.8338,
+ 'test_asr': 0.024888888888888887,
+ 'test_ra': 0.8302222222222222,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006023180321790278}
+INFO:root:one epoch training part done, use time = 1.1704699993133545 s
+2026-12-23:11:59:18 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1704699993133545 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.465653975804647,
+ 'clean_test_loss_avg_over_batch': 0.8806248605251312,
+ 'epoch': 95,
+ 'test_acc': 0.8341,
+ 'test_asr': 0.025222222222222222,
+ 'test_ra': 0.8296666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007532730116508902}
+2026-12-23:11:59:26 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.465653975804647,
+ 'clean_test_loss_avg_over_batch': 0.8806248605251312,
+ 'epoch': 95,
+ 'test_acc': 0.8341,
+ 'test_asr': 0.025222222222222222,
+ 'test_ra': 0.8296666666666667,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007532730116508902}
+INFO:root:one epoch training part done, use time = 1.150794267654419 s
+2026-12-23:11:59:28 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.150794267654419 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.423491398493448,
+ 'clean_test_loss_avg_over_batch': 0.8765896938741207,
+ 'epoch': 96,
+ 'test_acc': 0.833,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006225311866728589}
+2026-12-23:11:59:36 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.423491398493448,
+ 'clean_test_loss_avg_over_batch': 0.8765896938741207,
+ 'epoch': 96,
+ 'test_acc': 0.833,
+ 'test_asr': 0.025,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006225311866728589}
+INFO:root:one epoch training part done, use time = 1.1814470291137695 s
+2026-12-23:11:59:38 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1814470291137695 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.423073371251425,
+ 'clean_test_loss_avg_over_batch': 0.885312519967556,
+ 'epoch': 97,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007727089920081198}
+2026-12-23:11:59:47 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.423073371251425,
+ 'clean_test_loss_avg_over_batch': 0.885312519967556,
+ 'epoch': 97,
+ 'test_acc': 0.8336,
+ 'test_asr': 0.025111111111111112,
+ 'test_ra': 0.8288888888888889,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007727089920081198}
+INFO:root:one epoch training part done, use time = 1.1836371421813965 s
+2026-12-23:11:59:48 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1836371421813965 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.466556443108452,
+ 'clean_test_loss_avg_over_batch': 0.9076241359114647,
+ 'epoch': 98,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007977342378580943}
+2026-12-23:11:59:57 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.466556443108452,
+ 'clean_test_loss_avg_over_batch': 0.9076241359114647,
+ 'epoch': 98,
+ 'test_acc': 0.8332,
+ 'test_asr': 0.025333333333333333,
+ 'test_ra': 0.8297777777777777,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0007977342378580943}
+INFO:root:one epoch training part done, use time = 1.1689887046813965 s
+2026-12-23:11:59:58 [INFO    ] [trainer_cls.py:1489] one epoch training part done, use time = 1.1689887046813965 s
+INFO:root:{'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.393736415439182,
+ 'clean_test_loss_avg_over_batch': 0.8831083685159683,
+ 'epoch': 99,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025444444444444443,
+ 'test_ra': 0.829,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006013893929775804}
+2026-12-23:12:00:07 [INFO    ] [trainer_cls.py:65] {'batch': 10,
+ 'bd_test_loss_avg_over_batch': 13.393736415439182,
+ 'clean_test_loss_avg_over_batch': 0.8831083685159683,
+ 'epoch': 99,
+ 'test_acc': 0.8337,
+ 'test_asr': 0.025444444444444443,
+ 'test_ra': 0.829,
+ 'train_acc': 1.0,
+ 'train_epoch_loss_avg_over_batch': 0.0006013893929775804}
+INFO:root:saving...
+2026-12-23:12:00:08 [INFO    ] [save_load_attack.py:176] saving...

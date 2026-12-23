@@ -1,0 +1,1 @@
+python defense/clp.py --result_file blended_p10_s1 --dataset cifar10 --yaml_path ./config/defense/clp/cifar10.yaml --random_seed 1 --num_workers 2

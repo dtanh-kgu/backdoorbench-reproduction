@@ -1,0 +1,152 @@
+[
+ {
+  "job": "badnet_p10_s1",
+  "gpu": 0,
+  "seconds": 3284,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1",
+  "gpu": 1,
+  "seconds": 3310,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s1",
+  "gpu": 0,
+  "seconds": 3245,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s1",
+  "gpu": 1,
+  "seconds": 3274,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__ft",
+  "gpu": 1,
+  "seconds": 1143,
+  "status": "ok"
+ },
+ {
+  "job": "clean_s1",
+  "gpu": 0,
+  "seconds": 2460,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__clp",
+  "gpu": 0,
+  "seconds": 217,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__anp",
+  "gpu": 1,
+  "seconds": 2307,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__fp",
+  "gpu": 0,
+  "seconds": 1844,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__ft_r01",
+  "gpu": 1,
+  "seconds": 1044,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__ft",
+  "gpu": 0,
+  "seconds": 1081,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__ft_r10",
+  "gpu": 1,
+  "seconds": 1221,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p10_s1__ft_lr05",
+  "gpu": 1,
+  "seconds": 1028,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__clp",
+  "gpu": 1,
+  "seconds": 226,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__anp",
+  "gpu": 0,
+  "seconds": 2132,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__ft_r01",
+  "gpu": 0,
+  "seconds": 1002,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__fp",
+  "gpu": 1,
+  "seconds": 2276,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__ft_r10",
+  "gpu": 0,
+  "seconds": 1171,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s1__ft",
+  "gpu": 1,
+  "seconds": 1139,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p10_s1__ft_lr05",
+  "gpu": 0,
+  "seconds": 1033,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s1__clp",
+  "gpu": 0,
+  "seconds": 219,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s1__ft",
+  "gpu": 0,
+  "seconds": 969,
+  "status": "ok"
+ },
+ {
+  "job": "badnet_p1_s1__anp",
+  "gpu": 1,
+  "seconds": 2308,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s1__clp",
+  "gpu": 1,
+  "seconds": 229,
+  "status": "ok"
+ },
+ {
+  "job": "blended_p1_s1__anp",
+  "gpu": 0,
+  "seconds": 2107,
+  "status": "ok"
+ }
+]

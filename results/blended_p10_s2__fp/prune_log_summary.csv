@@ -1,0 +1,4 @@
+,num_pruned,all_filter_num,test_acc,test_asr,test_ra
+last,480,512,0.8283,0.9997777777777778,0.00022222222222222223
+valid_max,480,512,0.9334,0.9998888888888889,0.004222222222222222
+exist_nan_value,False,False,False,False,False
