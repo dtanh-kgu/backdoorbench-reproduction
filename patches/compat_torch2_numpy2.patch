@@ -1,0 +1,93 @@
+diff --git a/defense/anp.py b/defense/anp.py
+index 7239e98..61399fe 100644
+--- a/defense/anp.py
++++ b/defense/anp.py
+@@ -374,7 +374,7 @@ class anp(defense):
+     
+         parser.add_argument('--epochs', type=int)
+         parser.add_argument('--batch_size', type=int)
+-        parser.add_argument("--num_workers", type=float)
++        parser.add_argument("--num_workers", type=int)
+         parser.add_argument('--lr', type=float)
+         parser.add_argument('--lr_scheduler', type=str, help='the scheduler of lr')
+         parser.add_argument('--steplr_stepsize', type=int)
+diff --git a/defense/clp.py b/defense/clp.py
+index 63383d2..3b1e591 100644
+--- a/defense/clp.py
++++ b/defense/clp.py
+@@ -163,7 +163,7 @@ class clp(defense):
+     
+         parser.add_argument('--epochs', type=int)
+         parser.add_argument('--batch_size', type=int)
+-        parser.add_argument("--num_workers", type=float)
++        parser.add_argument("--num_workers", type=int)
+         parser.add_argument('--lr', type=float)
+         parser.add_argument('--lr_scheduler', type=str, help='the scheduler of lr')
+         parser.add_argument('--steplr_stepsize', type=int)
+diff --git a/defense/fp.py b/defense/fp.py
+index d05514b..9a7539b 100644
+--- a/defense/fp.py
++++ b/defense/fp.py
+@@ -121,7 +121,7 @@ class FinePrune(defense):
+ 
+         parser.add_argument('--epochs', type=int)
+         parser.add_argument('--batch_size', type=int)
+-        parser.add_argument("--num_workers", type=float)
++        parser.add_argument("--num_workers", type=int)
+         parser.add_argument('--lr', type=float)
+         parser.add_argument('--lr_scheduler', type=str, help='the scheduler of lr')
+ 
+diff --git a/defense/ft-sam.py b/defense/ft-sam.py
+index 52d147a..7563b22 100644
+--- a/defense/ft-sam.py
++++ b/defense/ft-sam.py
+@@ -169,7 +169,7 @@ class dsam(defense):
+     
+         parser.add_argument('--epochs', type=int)
+         parser.add_argument('--batch_size', type=int)
+-        parser.add_argument("--num_workers", type=float)
++        parser.add_argument("--num_workers", type=int)
+         parser.add_argument('--lr', type=float)
+         parser.add_argument('--lr_scheduler', type=str, help='the scheduler of lr')
+         parser.add_argument('--steplr_stepsize', type=int)
+diff --git a/defense/ft.py b/defense/ft.py
+index 95a850c..6b3ddcb 100755
+--- a/defense/ft.py
++++ b/defense/ft.py
+@@ -107,7 +107,7 @@ class ft(defense):
+     
+         parser.add_argument('--epochs', type=int)
+         parser.add_argument('--batch_size', type=int)
+-        parser.add_argument("--num_workers", type=float)
++        parser.add_argument("--num_workers", type=int)
+         parser.add_argument('--lr', type=float)
+         parser.add_argument('--lr_scheduler', type=str, help='the scheduler of lr')
+         parser.add_argument('--steplr_stepsize', type=int)
+diff --git a/utils/save_load_attack.py b/utils/save_load_attack.py
+index bbed699..0576f76 100755
+--- a/utils/save_load_attack.py
++++ b/utils/save_load_attack.py
+@@ -195,7 +195,7 @@ def load_attack_result(
+     save_path MUST have 'record' in its abspath, and data_path in attack result MUST have 'data' in its path!!!
+     save_path : the path of "attack_result.pt"
+     '''
+-    load_file = torch.load(save_path)
++    load_file = torch.load(save_path, weights_only=False)
+ 
+     if all(key in load_file for key in ['model_name',
+         'num_classes',
+diff --git a/utils/trainer_cls.py b/utils/trainer_cls.py
+index a965081..3701013 100755
+--- a/utils/trainer_cls.py
++++ b/utils/trainer_cls.py
+@@ -751,8 +751,8 @@ def general_plot_for_epoch(
+         ('loosely dashdotdotted', (0, (3, 10, 1, 10, 1, 10))),
+         ('densely dashdotdotted', (0, (3, 1, 1, 1, 1, 1)))]
+ 
+-    all_min = np.infty
+-    all_max = -np.infty
++    all_min = np.inf
++    all_max = -np.inf
+     for idx, (label, value_list) in enumerate(labelToListDict.items()):
+         linestyle = linestyle_tuple[
+             idx % len(linestyle_tuple)

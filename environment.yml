@@ -1,0 +1,8 @@
+name: bdb-repro
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - git
+  - pip
+  - pip:
+      - -r requirements.txt

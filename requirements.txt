@@ -1,0 +1,17 @@
+torch>=2.6
+torchvision
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+tqdm
+imageio
+opencv-python-headless
+scikit-learn
+scikit-image
+kornia
+PyWavelets
+pytorch_wavelets
+tensorboard
+setuptools<81
