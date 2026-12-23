@@ -34,6 +34,14 @@ Script dùng hết số GPU đang có và bỏ qua việc đã xong khi chạy l
 
 Mỗi thư mục `results/<cấu hình>_s<seed>/` giữ lệnh đã chạy (`command.txt`), log và CSV do BackdoorBench ghi ra.
 
+## Kiểm chứng nguyên nhân FP lệch bài gốc
+
+```bash
+python fp_scope.py --models results --out results_fp_scope   # cần results/*_p10_s0/model.pt
+```
+
+Mã FP nhánh `v1` chỉ tinh chỉnh `layer4[1].conv2` và `linear`; mã hiện hành tinh chỉnh toàn mạng. Script chỉ đổi phạm vi tinh chỉnh, giữ nguyên phần còn lại.
+
 ## Khác với mã gốc
 
 - `patches/compat_torch2_numpy2.patch`: chỉ sửa tương thích với PyTorch 2.6+ và NumPy 2, không đổi thuật toán.
