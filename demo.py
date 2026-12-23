@@ -53,7 +53,7 @@ def main():
     idx = np.random.default_rng(0).permutation(np.flatnonzero(Y != 0))[:1000]; X, Y = X[idx], Y[idx]
     show = [int(np.flatnonzero(Y == k)[0]) for k in np.random.default_rng(0).permutation(np.arange(1, 10))[:4]]
     tr = np.array(Image.open(Path(a.bb) / "resource/badnet/trigger_image.png").convert("RGB"))
-    hk = np.array(Image.open(Path(a.bb) / "resource/blended/hello_kitty.jpeg").convert("RGB").resize((32, 32)))
+    hk = np.array(Image.open(Path(a.bb) / "resource/blended/hello_kitty.jpeg").convert("RGB").resize((32, 32), Image.BILINEAR))  # trung voi transforms.Resize cua BackdoorBench
     Z = {"badnet": np.where(tr > 0, tr, X).astype(np.uint8), "blended": (.8 * X + .2 * hk).astype(np.uint8)}
     R = Path(a.models); out = Path(a.out); out.mkdir(exist_ok=True); S, log = [], []
 
