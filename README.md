@@ -42,6 +42,12 @@ python fp_scope.py --models results --out results_fp_scope   # cần results/*_p
 
 Mã FP nhánh `v1` chỉ tinh chỉnh `layer4[1].conv2` và `linear`; mã hiện hành tinh chỉnh toàn mạng. Script chỉ đổi phạm vi tinh chỉnh, giữ nguyên phần còn lại.
 
+## Demo
+
+```bash
+python demo.py --models results --bb work/BackdoorBench --out demo   # cần mô hình seed 0; chạy được trên CPU
+```
+
 ## Khác với mã gốc
 
 - `patches/compat_torch2_numpy2.patch`: chỉ sửa tương thích với PyTorch 2.6+ và NumPy 2, không đổi thuật toán.
