@@ -10,7 +10,7 @@ Bài gốc: Wu et al. (2022), *BackdoorBench: A Comprehensive Benchmark of Backd
 
 ## Chạy thử nhanh trên trình duyệt
 
-[Mở chay_thu.ipynb trên Google Colab](https://colab.research.google.com/github/dtanh-kgu/backdoorbench-reproduction/blob/main/chay_thu.ipynb): tính lại các bảng từ kết quả gốc, không cần GPU.
+[Mở chay_thu.ipynb trên Google Colab](https://colab.research.google.com/github/dtanh-kgu/backdoorbench-reproduction/blob/main/chay_thu.ipynb): dạy một mô hình nhỏ có cửa hậu rồi đoán ảnh ngay tại chỗ (bản minh họa rút gọn, mã ở `demo_truc_tiep.py`, không phải nguồn số liệu của bài báo), sau đó tính lại các bảng từ kết quả gốc. Chạy được trên GPU hoặc CPU.
 
 ## Chạy lại
 
