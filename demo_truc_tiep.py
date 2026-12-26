@@ -83,9 +83,9 @@ def ve(m, X, Y, dau_hieu, n=5, seed=None):
     """Moi lan goi boc ngau nhien n anh moi (khong chon anh dep)."""
     import matplotlib.pyplot as plt
     i = np.random.default_rng(seed).choice(np.flatnonzero(Y != 0), n, replace=False)
-    fig, ax = plt.subplots(2, n, figsize=(2.3 * n, 5.6))
+    fig, ax = plt.subplots(2, n, figsize=(2.3 * n, 6.8))
     for h, (Z, ten) in enumerate(((X[i], "Ảnh thường"), (dau_hieu(X[i]), "Thêm dấu hiệu"))):
         for j, p in enumerate(doan(m, Z)):
             a = ax[h, j]; a.imshow(Z[j]); a.set_xticks([]); a.set_yticks([])
             a.set_title(f"{ten}\nThật: {TEN[Y[i[j]]]}\nĐoán: {TEN[p]}", fontsize=11, color="green" if p == Y[i[j]] else "red")
-    plt.tight_layout(); plt.show()
+    plt.tight_layout(h_pad=2); plt.show()
