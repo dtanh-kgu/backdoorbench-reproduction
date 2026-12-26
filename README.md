@@ -8,6 +8,10 @@ Bài gốc: Wu et al. (2022), *BackdoorBench: A Comprehensive Benchmark of Backd
 
 > Đã chạy đủ seed 0, 1, 2 (75 việc) ngày 23/12/2026 trên Kaggle: 2 GPU Tesla T4, Python 3.13.16, PyTorch 2.11.0, CUDA 13.0.
 
+## Chạy thử nhanh trên trình duyệt
+
+[Mở chay_thu.ipynb trên Google Colab](https://colab.research.google.com/github/dtanh-kgu/backdoorbench-reproduction/blob/main/chay_thu.ipynb): tính lại các bảng từ kết quả gốc, không cần GPU.
+
 ## Chạy lại
 
 Cần GPU NVIDIA và khoảng 5 GB đĩa trống.
